@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -15,6 +15,21 @@
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/story.json"
+    },
+    {
+      "id": "panchatantra_monkey_crocodile",
+      "titleEn": "The Monkey and the Crocodile",
+      "titleHi": "बंदर और मगरमच्छ",
+      "titleHinglish": "Bandar aur Magarmachh",
+      "category": "Panchatantra",
+      "lengthType": "short",
+      "ageRange": "3-8",
+      "durationMinutes": 3,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/story.json"
     }
   ]
 }

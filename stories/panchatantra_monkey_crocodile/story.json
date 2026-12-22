@@ -1,0 +1,107 @@
+{
+  "id": "panchatantra_monkey_crocodile",
+  "category": "Panchatantra",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "titleEn": "The Monkey and the Crocodile",
+  "titleHi": "बंदर और मगरमच्छ",
+  "titleHinglish": "Bandar aur Magarmachh",
+  "moralEn": "Presence of mind and quick thinking can save you from any danger.",
+  "moralHi": "संकट के समय सूझबूझ और समझदारी से हर मुसीबत से बचा जा सकता है।",
+  "moralHinglish": "Sankat ke samay soojhboojh aur samajhdaari se har museebat se bacha ja sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "On the bank of a sparkling blue river stood a tall jamun tree. A cheerful little monkey lived on its branches and ate sweet purple berries every day.",
+      "textHi": "एक चमचमाती नीली नदी के किनारे जामुन का एक ऊँचा पेड़ था। उसकी डालियों पर एक खुशमिजाज़ छोटा बंदर रहता था और रोज़ मीठे जामुन खाता था।",
+      "textHinglish": "Ek chamchamati neeli nadi ke kinare jamun ka ek ooncha ped tha. Uski daaliyon par ek khushmizaaj chhota bandar rehta tha aur roz meethe jamun khaata tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One day, a friendly crocodile swam up to the shore. The kind monkey tossed down sweet jamuns, and soon they became the very best of friends!",
+      "textHi": "एक दिन एक मगरमच्छ तैरता हुआ किनारे पर आया। दयालु बंदर ने उसे मीठे जामुन दिए, और जल्द ही दोनों बहुत अच्छे दोस्त बन गए!",
+      "textHinglish": "Ek din ek magarmachh tairta hua kinare par aaya. Dayalu bandar ne use meethe jamun diye, aur jald hi dono bahut acche dost ban gaye!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "The crocodile took some berries home for his wife. She loved them, but she grew greedy and demanded, 'Bring me the monkey's sweet heart for dinner!'",
+      "textHi": "मगरमच्छ कुछ जामुन घर अपनी पत्नी के लिए ले गया। उसे वे बहुत पसंद आए, लेकिन वह लालची हो गई और बोली, 'मुझे रात के खाने में बंदर का मीठा दिल चाहिए!'",
+      "textHinglish": "Magarmachh kuch jamun ghar apni patni ke liye le gaya. Use weh bahut pasand aaye, lekin woh laalchi ho gayi aur boli, 'Mujhe raat ke khaane mein bandar ka meetha dil chahiye!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Reluctantly, the crocodile invited the monkey for a ride across the river. Halfway through the deep water, he confessed his wife's wicked plan!",
+      "textHi": "ना चाहते हुए भी मगरमच्छ ने बंदर को नदी की सैर के लिए बुलाया। गहरे पानी के बीच पहुँचकर उसने अपनी पत्नी की चालाकी बता दी!",
+      "textHinglish": "Na chaahte hue bhi magarmachh ne bandar ko nadi ki sair ke liye bulaya. Gehre paani ke beech pahunchkar usne apni patni ki chaalaaki bata di!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "The clever monkey stayed calm and smiled, 'Oh! I left my heart safely up on the jamun tree! Let's swim back right away to get it!'",
+      "textHi": "चतुर बंदर शांत रहा और मुस्कुराकर बोला, 'अरे! मैं तो अपना दिल जामुन के पेड़ पर ही छोड़ आया हूँ! चलो जल्दी वापस तैरकर उसे ले आते हैं!'",
+      "textHinglish": "Chatur bandar shaant raha aur muskurakar bola, 'Are! Main toh apna dil jamun ke ped par hi chhod aaya hoon! Chalo jaldi wapas tairkar use le aate hain!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "As soon as they reached the shore, the monkey leaped high up into the tree! He laughed safely from the branches and never trusted the crocodile again.",
+      "textHi": "किनारे पहुँचते ही बंदर उछलकर ऊँचे पेड़ पर चढ़ गया! वह डालियों से सुरक्षित हँसने लगा और उसने फिर कभी मगरमच्छ पर भरोसा नहीं किया।",
+      "textHinglish": "Kinare pahunchte hi bandar uchhalkar oonche ped par chadh gaya! Woh daaliyon se surakshit hansne laga aur usne phir kabhi magarmachh par bharosa nahin kiya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What fruit did the monkey share with the crocodile?",
+      "questionHi": "बंदर ने मगरमच्छ को कौन सा फल दिया?",
+      "optionsEn": ["Sweet Jamuns", "Yellow Bananas", "Green Mangoes"],
+      "optionsHi": ["मीठे जामुन", "पीले केले", "हरे आम"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Where did the clever monkey say he left his heart?",
+      "questionHi": "चतुर बंदर ने अपना दिल कहाँ छोड़ा होना बताया?",
+      "optionsEn": ["In the river", "Up on the jamun tree", "In a cave"],
+      "optionsHi": ["नदी में", "जामुन के पेड़ पर", "एक गुफा में"],
+      "correctIndex": 1
+    },
+    {
+      "questionEn": "What helped the monkey escape safely?",
+      "questionHi": "बंदर को सुरक्षित बचने में किस चीज़ ने मदद की?",
+      "optionsEn": ["Quick thinking", "Running fast", "Shouting loudly"],
+      "optionsHi": ["सूझबूझ और समझदारी", "तेज़ दौड़ना", "ज़ोर से चिल्लाना"],
+      "correctIndex": 0
+    }
+  ]
+}
