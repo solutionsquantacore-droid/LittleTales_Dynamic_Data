@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "stories": [
+    {
+      "id": "panchatantra_clever_rabbit",
+      "titleEn": "The Clever Rabbit and the Lion",
+      "titleHi": "चालाक खरगोश और शेर",
+      "titleHinglish": "Chalaak Khargosh aur Sher",
+      "category": "Panchatantra",
+      "lengthType": "short",
+      "ageRange": "3-8",
+      "durationMinutes": 3,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/story.json"
+    }
+  ]
+}

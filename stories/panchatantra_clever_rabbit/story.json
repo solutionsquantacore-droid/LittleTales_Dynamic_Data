@@ -1,0 +1,131 @@
+{
+  "id": "panchatantra_clever_rabbit",
+  "category": "Panchatantra",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "titleEn": "The Clever Rabbit and the Lion",
+  "titleHi": "चालाक खरगोश और शेर",
+  "titleHinglish": "Chalaak Khargosh aur Sher",
+  "moralEn": "Wisdom is stronger than brute strength.",
+  "moralHi": "बुद्धि बल से बड़ी होती है।",
+  "moralHinglish": "Buddhi bal se badi hoti hai.",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Once upon a time, a proud and fierce lion lived in a lush green forest. Every day, he roared loudly and frightened all the little animals.",
+      "textHi": "एक समय की बात है, एक घने हरे जंगल में एक घमंडी और भयानक शेर रहता था। वह रोज़ ज़ोर से दहाड़ता और सभी छोटे जानवरों को डराता था।",
+      "textHinglish": "Ek samay ki baat hai, ek ghane hare jangal mein ek ghamandi aur bhayanak sher rehta tha. Woh roz zor se dahadta aur sabhi chhote jaanwaron ko darata tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One morning, the animals gathered together. They promised to send one animal to the lion's den each day so the rest could live in peace.",
+      "textHi": "एक सुबह सभी जानवर इकट्ठा हुए। उन्होंने वादा किया कि वे हर दिन एक जानवर को शेर की गुफा में भेजेंगे ताकि बाकी सब शांति से रह सकें।",
+      "textHinglish": "Ek subah sabhi jaanwar ikattha hue. Unhone vaada kiya ki weh har din ek jaanwar ko sher ki gufa mein bhejenge taaki baaki sab shaanti se reh sakein."
+    },
+    {
+      "sceneId": 3,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Soon, it was a tiny white rabbit's turn. He walked very slowly on purpose and thought of a clever plan along the way.",
+      "textHi": "जल्द ही एक छोटे से सफ़ेद खरगोश की बारी आई। वह जानबूझकर बहुत धीरे-धीरे चला और रास्ते में उसने एक चालाक योजना बनाई।",
+      "textHinglish": "Jald hi ek chhote se safed khargosh ki baari aayi. Woh jaanboojhkar bahut dheere-dheere chala aur raaste mein usne ek chalaak yojana banayi."
+    },
+    {
+      "sceneId": 4,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "The hungry lion roared in anger, 'Why are you so late?' The rabbit bowed politely and said, 'Another big lion stopped me on the road!'",
+      "textHi": "भूखा शेर गुस्से से दहाड़ा, 'तुम इतनी देर से क्यों आए?' खरगोश ने विनम्रता से झुककर कहा, 'रास्ते में एक दूसरे बड़े शेर ने मुझे रोक लिया था!'",
+      "textHinglish": "Bhookha sher gusse se dahada, 'Tum itni der se kyon aaye?' Khargosh ne vinamrata se jhukkar kaha, 'Raaste mein ek doosre bade sher ne mujhe rok liya tha!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "The rabbit led him to a deep stone well. When the lion peered inside, he saw his own reflection in the water, thought it was another lion, and jumped right in!",
+      "textHi": "खरगोश उसे एक गहरे पत्थर के कुएं के पास ले गया। जब शेर ने अंदर झाँका, तो उसे पानी में अपनी ही परछाईं दिखी। उसने उसे दूसरा शेर समझा और कुएं में कूद गया!",
+      "textHinglish": "Khargosh use ek gehre patthar ke kuen ke paas le gaya. Jab sher ne andar jhaanka, toh use paani mein apni hi parchhaai dikhi. Usne use doosra sher samjha aur kuen mein kood gaya!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "The clever rabbit hopped back happily to tell his friends. From that day on, all the animals lived safely and peacefully in the forest.",
+      "textHi": "चालाक खरगोश खुशी-खुशी उछलते हुए अपने दोस्तों को बताने वापस गया। उस दिन के बाद से जंगल के सभी जानवर सुरक्षित और शांति से रहने लगे।",
+      "textHinglish": "Chalaak khargosh khushi-khushi uchhalte hue apne doston ko batane wapas gaya. Us din ke baad se jangal ke sabhi jaanwar surakshit aur shaanti se rehne lage."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Who thought of the clever plan?",
+      "questionHi": "चालाक योजना किसने बनाई?",
+      "optionsEn": [
+        "The Little Rabbit",
+        "The Proud Lion",
+        "The Elephant"
+      ],
+      "optionsHi": [
+        "छोटा खरगोश",
+        "घमंडी शेर",
+        "हाथी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did the lion see inside the well?",
+      "questionHi": "शेर ने कुएं के अंदर क्या देखा?",
+      "optionsEn": [
+        "A golden treasure",
+        "His own reflection",
+        "A big fish"
+      ],
+      "optionsHi": [
+        "सोने का खज़ाना",
+        "अपनी ही परछाईं",
+        "एक बड़ी मछली"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "questionEn": "What is the moral of the story?",
+      "questionHi": "इस कहानी से हमें क्या सीख मिलती है?",
+      "optionsEn": [
+        "Wisdom is stronger than strength",
+        "Always shout loudly",
+        "Never share with friends"
+      ],
+      "optionsHi": [
+        "बुद्धि बल से बड़ी होती है",
+        "हमेशा ज़ोर से चिल्लाओ",
+        "दोस्तों से कुछ मत बाँटो"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a"
+}
