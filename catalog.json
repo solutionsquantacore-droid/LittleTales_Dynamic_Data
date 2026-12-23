@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -27,7 +27,7 @@
       "durationMinutes": 3,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/story.json"
     }
