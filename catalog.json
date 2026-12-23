@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -30,6 +30,21 @@
       "version": 4,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/story.json"
+    },
+    {
+      "id": "panchatantra_blue_jackal",
+      "titleEn": "The Blue Jackal",
+      "titleHi": "नीला सियार",
+      "titleHinglish": "Neela Siyaar",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/story.json"
     }
   ]
 }

@@ -1,0 +1,151 @@
+{
+  "id": "panchatantra_blue_jackal",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "titleEn": "The Blue Jackal",
+  "titleHi": "नीला सियार",
+  "titleHinglish": "Neela Siyaar",
+  "moralEn": "Truth always comes out; be proud of who you really are.",
+  "moralHi": "सच्चाई हमेशा सामने आ जाती है; आप जैसे हैं, उसी पर गर्व करें।",
+  "moralHinglish": "Sachchaai hamesha saamne aa jaati hai; aap jaise hain, usi par garv karein.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Once upon a time, a hungry jackal named Chandarava wandered out of the forest into a quiet village in search of food.",
+      "textHi": "एक समय की बात है, चंदरवा नाम का एक भूखा सियार खाने की तलाश में जंगल से निकलकर एक शांत गाँव में आ गया।",
+      "textHinglish": "Ek samay ki baat hai, Chandarava naam ka ek bhookha siyaar khaane ki talaash mein jangal se nikalkar ek shaant gaanv mein aa gaya."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Suddenly, the village dogs spotted him and began barking loudly! Frightened, the jackal ran as fast as he could through the narrow lanes.",
+      "textHi": "अचानक गाँव के कुत्तों ने उसे देख लिया और ज़ोर-ज़ोर से भौंकने लगे! डर के मारे सियार तंग गलियों में जितनी तेज़ भाग सकता था, भागा।",
+      "textHinglish": "Achanak gaanv ke kutton ne use dekh liya aur zor-zor se bhaunkne lage! Dar ke maare siyaar tang galiyon mein jitni tez bhaag sakta tha, bhaaga."
+    },
+    {
+      "sceneId": 3,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "To hide from the dogs, he leaped into a washerman's yard—and splash! He tumbled straight into a giant tub filled with bright blue indigo dye!",
+      "textHi": "कुत्तों से छिपने के लिए वह एक धोबी के आँगन में कूद गया—और छपाक! वह सीधे नीले रंग से भरे एक बड़े टब में जा गिरा!",
+      "textHinglish": "Kutton se chhipne ke liye woh ek dhobi ke aangan mein kood gaya—aur chhapaak! Woh seedhe neele rang se bhare ek bade tub mein ja gira!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "pan_left",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "When the dogs ran away, Chandarava climbed out and trotted back into the forest. From head to tail, he was glowing bright royal blue!",
+      "textHi": "जब कुत्ते चले गए, तो चंदरवा बाहर निकला और जंगल में लौट आया। सिर से पूँछ तक वह चमकीले शाही नीले रंग का हो गया था!",
+      "textHinglish": "Jab kutte chale gaye, toh Chandarava baahar nikla aur jangal mein laut aaya. Sir se poonchh tak woh chamkeele shaahi neele rang ka ho gaya tha!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "All the jungle animals—even the mighty lion and the tall elephant—stared in amazement. They had never seen a blue creature before!",
+      "textHi": "जंगल के सभी जानवर—यहाँ तक कि ताकतवर शेर और बड़ा हाथी भी—हैरानी से उसे देखने लगे। उन्होंने पहले कभी ऐसा नीला जीव नहीं देखा था!",
+      "textHinglish": "Jangal ke sabhi jaanwar—yahaan tak ki taakatwar sher aur bada haathi bhi—hairaani se use dekhne lage. Unhone pehle kabhi aisa neela jeev nahin dekha tha!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Seeing their fear, the clever jackal declared proudly, 'I have been sent from the sky to be the new King of the Forest!'",
+      "textHi": "उनका डर देखकर चालाक सियार ने गर्व से कहा, 'मुझे आसमान से जंगल का नया राजा बनाकर भेजा गया है!'",
+      "textHinglish": "Unka dar dekhkar chalaak siyaar ne garv se kaha, 'Mujhe aasmaan se jangal ka naya raaja banakar bheja gaya hai!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_out",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "The animals crowned him king! The lion became his minister, and the deer brought him fresh fruits every day. But the proud king chased away all the other jackals.",
+      "textHi": "जानवरों ने उसे राजा बना दिया! शेर उसका मंत्री बना और हिरण रोज़ उसके लिए ताज़े फल लाते। लेकिन घमंडी राजा ने बाकी सभी सियारों को जंगल से भगा दिया।",
+      "textHinglish": "Jaanwaron ne use raaja bana diya! Sher uska mantri bana aur hiran roz uske liye taaze phal laate. Lekin ghamandi raaja ne baaki sabhi siyaaron ko jangal se bhaga diya."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "One full-moon night, a pack of jackals began howling in the distance: 'Hooooowl!' Hearing his old family, Chandarava forgot he was pretending to be king!",
+      "textHi": "एक पूर्णिमा की रात, दूर से सियारों के झुंड की आवाज आई: 'हुआँ-हुआँ!' अपने पुराने परिवार की आवाज़ सुनकर चंदरवा भूल गया कि वह राजा होने का नाटक कर रहा है!",
+      "textHinglish": "Ek poornima ki raat, door se siyaaron ke jhund ki aawaaz aayi: 'Huaan-huaan!' Apne puraane parivaar ki aawaaz sunkar Chandarava bhool gaya ki woh raaja hone ka naatak kar raha hai!"
+    },
+    {
+      "sceneId": 9,
+      "motion": "pan_left",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_9.jpg",
+      "audioEnFile": "audio/en/scene_9.m4a",
+      "audioHiFile": "audio/hi/scene_9.m4a",
+      "textEn": "He jumped up on his royal throne and howled back loudly, 'Hooooowl!' The lion and the animals gasped—their blue king was just an ordinary jackal!",
+      "textHi": "वह अपने शाही सिंहासन पर उछल पड़ा और ज़ोर से बोल उठा, 'हुआँ-हुआँ!' शेर और सभी जानवर चौंक गए—उनका नीला राजा तो बस एक साधारण सियार था!",
+      "textHinglish": "Woh apne shaahi singhasan par uchhal pada aur zor se bol utha, 'Huaan-huaan!' Sher aur sabhi jaanwar chaunk gaye—unka neela raaja toh bas ek saadhaaran siyaar tha!"
+    },
+    {
+      "sceneId": 10,
+      "motion": "zoom_out",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_10.jpg",
+      "audioEnFile": "audio/en/scene_10.m4a",
+      "audioHiFile": "audio/hi/scene_10.m4a",
+      "textEn": "Chandarava ran away into the night as the rain washed off his blue dye. Soon, he apologized to his jackal friends and learned to be happy just as he was.",
+      "textHi": "बारिश में उसका नीला रंग धुल गया और चंदरवा रात में भाग गया। जल्द ही उसने अपने सियार दोस्तों से माफ़ी माँगी और जैसे था, वैसे ही खुश रहना सीख लिया।",
+      "textHinglish": "Baarish mein uska neela rang dhul gaya aur Chandarava raat mein bhaag gaya. Jald hi usne apne siyaar doston se maafi maangi aur jaise tha, waise hi khush rehna seekh liya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "How did the jackal turn bright blue?",
+      "questionHi": "सियार चमकीले नीले रंग का कैसे हुआ?",
+      "optionsEn": ["He painted himself", "He fell into a tub of blue dye", "He ate blue berries"],
+      "optionsHi": ["उसने खुद को रंगा", "वह नीले रंग के टब में गिर गया", "उसने नीले जामुन खाए"],
+      "correctIndex": 1
+    },
+    {
+      "questionEn": "What gave away the blue jackal's secret?",
+      "questionHi": "नीले सियार का राज़ कैसे खुला?",
+      "optionsEn": ["He howled at the moon", "He lost his crown", "He fell asleep"],
+      "optionsHi": ["वह चाँद को देखकर हुआँ-हुआँ करने लगा", "उसका मुकुट गिर गया", "वह सो गया"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What is the moral of the story?",
+      "questionHi": "इस कहानी से हमें क्या सीख मिलती है?",
+      "optionsEn": ["Truth always comes out", "Pretend to be someone else", "Chase away your friends"],
+      "optionsHi": ["सच्चाई हमेशा सामने आ जाती है", "दूसरों की नकल करो", "अपने दोस्तों को भगा दो"],
+      "correctIndex": 0
+    }
+  ]
+}
