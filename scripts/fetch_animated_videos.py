@@ -29,7 +29,7 @@ except Exception:
     pass
 
 OUTPUT_FILE = os.getenv("OUTPUT_FILE", "videos.json")
-PER_QUERY_LIMIT = int(os.getenv("PER_QUERY_LIMIT", "12"))
+PER_QUERY_LIMIT = int(os.getenv("PER_QUERY_LIMIT", "20"))
 MIN_DURATION_SEC = 90      # skip < 1.5 min Shorts
 MAX_DURATION_SEC = 1800    # skip > 30 min long compilations
 
@@ -38,9 +38,14 @@ SEARCH_QUERIES = [
     {"query": "animated bedtime stories for kids in english", "lang": "en", "category": "Bedtime Tales"},
     {"query": "panchatantra animated stories in english", "lang": "en", "category": "Panchatantra"},
     {"query": "akbar birbal animated stories in english", "lang": "en", "category": "Akbar & Birbal"},
+    {"query": "aesop fables animated stories for kids english", "lang": "en", "category": "Moral Stories"},
+    {"query": "fairy tales animated stories for kids english", "lang": "en", "category": "Fairy Tales"},
+    {"query": "tenali raman animated stories in english", "lang": "en", "category": "Tenali Rama"},
     {"query": "hindi kahaniya animated moral stories for kids", "lang": "hi", "category": "Moral Stories"},
     {"query": "panchatantra stories in hindi animated", "lang": "hi", "category": "Panchatantra"},
     {"query": "bedtime stories in hindi for kids animated", "lang": "hi", "category": "Bedtime Tales"},
+    {"query": "akbar birbal animated stories in hindi", "lang": "hi", "category": "Akbar & Birbal"},
+    {"query": "jadui kahaniya hindi animated stories for kids", "lang": "hi", "category": "Fairy Tales"},
 ]
 
 BLOCKED_KEYWORDS = {

@@ -30,7 +30,7 @@ jobs:
       - name: Fetch Curated Animated Story Videos
         env:
           OUTPUT_FILE: 'videos.json'
-          PER_QUERY_LIMIT: '12'
+          PER_QUERY_LIMIT: '20'
         run: python scripts/fetch_animated_videos.py
 
       - name: Commit and Push videos.json
