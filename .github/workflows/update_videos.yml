@@ -1,0 +1,42 @@
+name: Fetch and Update Animated Story Videos
+
+on:
+  schedule:
+    # Runs daily at 06:00 UTC (11:30 AM IST)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-videos:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install yt-dlp deep-translator certifi
+
+      - name: Fetch Curated Animated Story Videos
+        env:
+          OUTPUT_FILE: 'videos.json'
+          PER_QUERY_LIMIT: '12'
+        run: python scripts/fetch_animated_videos.py
+
+      - name: Commit and Push videos.json
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Automated: Update animated YouTube videos.json [skip ci]"
+          file_pattern: "videos.json"
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "github-actions[bot]@users.noreply.github.com"
