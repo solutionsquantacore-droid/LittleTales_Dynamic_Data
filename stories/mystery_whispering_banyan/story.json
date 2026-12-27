@@ -1,0 +1,107 @@
+{
+  "id": "mystery_whispering_banyan",
+  "category": "Mystery",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "titleEn": "The Secret of the Whispering Banyan",
+  "titleHi": "फुसफुसाते बरगद का रहस्य",
+  "titleHinglish": "Phusphusaate Bargad ka Rahasya",
+  "moralEn": "When we listen closely to nature with kindness, we discover wonders worth protecting.",
+  "moralHi": "जब हम प्यार से प्रकृति की आवाज़ सुनते हैं, तो हमें अनमोल चमत्कार दिखाई देते हैं।",
+  "moralHinglish": "Jab hum pyaar se prakriti ki aawaaz sunte hain, toh humein anmol chamatkar dikhai dete hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "At the edge of Meera's village stood a giant, ancient banyan tree. Whenever the evening breeze blew, soft whispers floated down from its hanging roots.",
+      "textHi": "मीरा के गाँव के किनारे एक बहुत बड़ा और पुराना बरगद का पेड़ था। जब भी शाम की हवा चलती, उसकी जटाओं से धीमी-धीमी फुसफुसाहट सुनाई देती थी।",
+      "textHinglish": "Meera ke gaanv ke kinare ek bahut bada aur purana bargad ka ped tha. Jab bhi shaam ki hawa chalti, uski jataon se dheemi-dheemi phusphusahat sunai deti thi."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Everyone else stayed away after sunset, but Meera and her little brother Kabir were curious. Carrying a warm lantern, they tiptoed toward the banyan.",
+      "textHi": "सूरज ढलने के बाद सब वहाँ जाने से डरते थे, पर मीरा और उसका छोटा भाई कबीर बहुत उत्सुक थे। एक लालटेन लेकर दोनों दबे पाँव बरगद के पास गए।",
+      "textHinglish": "Suraj dhalne ke baad sab wahan jaane se darte the, par Meera aur uska chhota bhai Kabir bahut utsuk the. Ek lalten lekar dono dabe paanv bargad ke paas gaye."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Near the mossy trunk, they spotted tiny glowing footprints dusted with golden pollen! The trail curved right inside a hollow doorway between two thick roots.",
+      "textHi": "काई लगे तने के पास उन्हें सुनहरे पराग से बने छोटे-छोटे चमकते पैरों के निशान दिखे! यह रास्ता दो मोटी जड़ों के बीच एक खोखले दरवाज़े के अंदर जाता था।",
+      "textHinglish": "Kaai lage tane ke paas unhein sunahre paraag se bane chhote-chhote chamakte pairon ke nishaan dikhe! Yeh rasta do moti jadon ke beech ek khokhle darwaze ke andar jaata tha."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Peeking inside, they gasped! Dozens of fireflies lit up a cozy wooden hollow where three fluffy baby owls were practicing soft hoots with their mother.",
+      "textHi": "अंदर झाँकते ही दोनों दंग रह गए! दर्जनों जुगनू एक आरामदायक खोह को रोशन कर रहे थे, जहाँ तीन नन्हे उल्लू अपनी माँ के साथ बोलना सीख रहे थे।",
+      "textHinglish": "Andar jhaankte hi dono dang reh gaye! Darjanon jugnu ek aaramdayak khoh ko roshan kar rahe the, jahan teen nanhe ullu apni maa ke saath bolna seekh rahe the."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Nearby sat a hedgehog family and a tiny squirrel nibbling berries. The 'whispers' were just the gentle chatter of the forest's nighttime friends!",
+      "textHi": "पास ही एक साही परिवार और एक नन्ही गिलहरी बेर कुतर रहे थे। वे 'फुसफुसाहटें' तो बस जंगल के रात वाले दोस्तों की प्यारी बातें थीं!",
+      "textHinglish": "Paas hi ek saahi parivaar aur ek nanhi gilhari ber kutar rahe the. Weh 'phusphusaahatein' toh bas jangal ke raat wale doston ki pyaari baatein thin!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Meera and Kabir promised to keep the sanctuary safe. Every week they left bowls of fresh water by the roots and smiled as the banyan whispered thank you.",
+      "textHi": "मीरा और कबीर ने इस घर को सुरक्षित रखने का वादा किया। हर हफ्ते वे जड़ों के पास ताज़ा पानी रखते और बरगद की मीठी फुसफुसाहट सुनकर मुस्कुराते।",
+      "textHinglish": "Meera aur Kabir ne is ghar ko surakshit rakhne ka vaada kiya. Har hafte weh jadon ke paas taaza paani rakhte aur bargad ki meethi phusphusahat sunkar muskuraate."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What led Meera and Kabir inside the banyan tree?",
+      "questionHi": "मीरा और कबीर को बरगद के पेड़ के अंदर क्या ले गया?",
+      "optionsEn": ["Glowing pollen footprints", "A loud whistle", "A red balloon"],
+      "optionsHi": ["चमकते पराग के पैरों के निशान", "एक तेज़ सीटी", "एक लाल गुब्बारा"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who was making the whispering sounds inside the hollow?",
+      "questionHi": "पेड़ की खोह के अंदर फुसफुसाहट की आवाज़ कौन कर रहा था?",
+      "optionsEn": ["Baby owls and forest animals", "Strong wind machines", "Village drummers"],
+      "optionsHi": ["नन्हे उल्लू और जंगल के जानवर", "तेज़ हवा की मशीन", "गाँव के ढोल वाले"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Meera and Kabir help their new friends?",
+      "questionHi": "मीरा और कबीर ने अपने नए दोस्तों की मदद कैसे की?",
+      "optionsEn": ["By leaving fresh water safely", "By cutting branches", "By shouting loudly"],
+      "optionsHi": ["ताज़ा पानी रखकर और सुरक्षा करके", "डालियाँ काटकर", "ज़ोर से चिल्लाकर"],
+      "correctIndex": 0
+    }
+  ]
+}

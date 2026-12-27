@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -45,6 +45,81 @@
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/story.json"
+    },
+    {
+      "id": "mystery_whispering_banyan",
+      "titleEn": "The Secret of the Whispering Banyan",
+      "titleHi": "फुसफुसाते बरगद का रहस्य",
+      "titleHinglish": "Phusphusaate Bargad ka Rahasya",
+      "category": "Mystery",
+      "lengthType": "short",
+      "ageRange": "4-9",
+      "durationMinutes": 4,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_whispering_banyan/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_whispering_banyan/story.json"
+    },
+    {
+      "id": "festival_cheeku_midnight_laddu",
+      "titleEn": "Chef Cheeku’s Midnight Laddu",
+      "titleHi": "शेफ़ चीकू के आधी रात के लड्डू",
+      "titleHinglish": "Chef Cheeku ke Aadhi Raat ke Laddu",
+      "category": "Humor",
+      "lengthType": "short",
+      "ageRange": "3-8",
+      "durationMinutes": 3,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/festival_cheeku_midnight_laddu/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/festival_cheeku_midnight_laddu/story.json"
+    },
+    {
+      "id": "adventure_detective_bunny_rainbow",
+      "titleEn": "Detective Bunny & the Missing Rainbow",
+      "titleHi": "जासूस बन्नी और गायब इंद्रधनुष",
+      "titleHinglish": "Jasoos Bunny aur Gayab Indradhanush",
+      "category": "Adventure",
+      "lengthType": "short",
+      "ageRange": "3-8",
+      "durationMinutes": 4,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_detective_bunny_rainbow/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_detective_bunny_rainbow/story.json"
+    },
+    {
+      "id": "bedtime_cloud_forgot_rain",
+      "titleEn": "The Little Cloud Who Forgot How to Rain",
+      "titleHi": "नन्हा बादल जो बरसना भूल गया",
+      "titleHinglish": "Nanha Baadal Jo Barasna Bhool Gaya",
+      "category": "Bedtime",
+      "lengthType": "short",
+      "ageRange": "3-7",
+      "durationMinutes": 3,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/bedtime_cloud_forgot_rain/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/bedtime_cloud_forgot_rain/story.json"
+    },
+    {
+      "id": "science_tinku_cardboard_rocket",
+      "titleEn": "Tinku’s Cardboard Rocket",
+      "titleHi": "टिंकू का गत्ते का रॉकेट",
+      "titleHinglish": "Tinku ka Gatte ka Rocket",
+      "category": "Science",
+      "lengthType": "short",
+      "ageRange": "4-9",
+      "durationMinutes": 4,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/science_tinku_cardboard_rocket/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/science_tinku_cardboard_rocket/story.json"
     }
   ]
 }

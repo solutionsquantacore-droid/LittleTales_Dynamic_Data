@@ -1,0 +1,107 @@
+{
+  "id": "festival_cheeku_midnight_laddu",
+  "category": "Humor",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "titleEn": "Chef Cheeku’s Midnight Laddu",
+  "titleHi": "शेफ़ चीकू के आधी रात के लड्डू",
+  "titleHinglish": "Chef Cheeku ke Aadhi Raat ke Laddu",
+  "moralEn": "A little mess is okay when you clean up together and share what you make with love.",
+  "moralHi": "जब हम मिलकर सफ़ाई करें और प्यार से बाँटकर खाएं, तो थोड़ी-सी गड़बड़ी भी मज़ेदार बन जाती है।",
+  "moralHinglish": "Jab hum milkar safaai karein aur pyaar se baantkar khaayein, toh thodi-si gadbadi bhi mazedaar ban jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "On Diwali eve, Dadi's kitchen smelled like roasted cardamom and warm ghee. Outside the window, Cheeku the squirrel twitched his nose in delight.",
+      "textHi": "दिवाली की पूर्व संध्या पर दादी की रसोई से इलायची और देसी घी की खुशबू आ रही थी। खिड़की के बाहर बैठा चीकू गिलहरी खुशी से नाक सिकोड़ने लगा।",
+      "textHinglish": "Diwali ki poorv sandhya par Dadi ki rasoi se ilaaychi aur desi ghee ki khushboo aa rahi thi. Khidki ke baahar baitha Cheeku gilhari khushi se naak sikodne laga."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "When everyone went to sleep, Cheeku tiptoed inside wearing a tiny paper chef hat. 'Tonight, I will surprise Dadi with the biggest laddu ever!' he whispered.",
+      "textHi": "जब सब सो गए, तो चीकू कागज़ की छोटी शेफ़ टोपी पहनकर अंदर आया। 'आज रात मैं दादी को सबसे बड़ा लड्डू बनाकर सरप्राइज़ दूँगा!' वह धीरे से बोला।",
+      "textHinglish": "Jab sab so gaye, toh Cheeku kaagaz ki chhoti chef topi pehankar andar aaya. 'Aaj raat main Dadi ko sabse bada laddu banakar surprise doonga!' woh dheere se bola."
+    },
+    {
+      "sceneId": 3,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Whoops! Cheeku tugged the jar of gram flour too hard—POOF! A golden cloud of flour burst across the counter, turning Cheeku into a tiny snowman!",
+      "textHi": "अरे बाप रे! चीकू ने बेसन का डिब्बा ज़ोर से खींचा और फुर्र! पूरे स्लैब पर सुनहरे आटे का बादल छा गया, और चीकू खुद एक छोटा स्नोमैन बन गया!",
+      "textHinglish": "Are baap re! Cheeku ne besan ka dibba zor se kheenchha aur phurr! Poore slab par sunahre aate ka baadal chha gaya, aur Cheeku khud ek chhota snowman ban gaya!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Hearng a sneeze, Dadi walked in with a torch—and burst out laughing! Instead of scolding him, she tied on a tiny apron and said, 'Let's roll them together, Chef!'",
+      "textHi": "छींक की आवाज़ सुनकर दादी टॉर्च लेकर आईं—और हँसते-हँसते लोटपोट हो गईं! डाँटने के बजाय उन्होंने कहा, 'चलो छोटे शेफ़, मिलकर लड्डू बनाते हैं!'",
+      "textHinglish": "Chheenk ki aawaaz sunkar Dadi torch lekar aayin—aur hanste-hanste lotpot ho gayin! Daantne ke bajaay unhone kaha, 'Chalo chhote chef, milkar laddu banaate hain!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Together they rolled shiny round laddus studded with almonds and pistachios, then swept every last speck of flour off the floor.",
+      "textHi": "दोनों ने मिलकर बादाम और पिस्ता से सजे गोल-मटोल लड्डू बनाए, और फिर फ़र्श से आटे का एक-एक कण साफ़ कर दिया।",
+      "textHinglish": "Dono ne milkar baadaam aur pista se saje gol-matol laddu banaaye, aur phir farsh se aate ka ek-ek kan saaf kar diya."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Next morning, Cheeku carried a plate of laddus to his bird and rabbit friends. Sharing his sweet creation made Diwali sparkle brighter than ever!",
+      "textHi": "अगली सुबह चीकू ने चिड़ियों और खरगोश दोस्तों को लड्डू की थाली परोसी। प्यार से बाँटकर खाने से दिवाली की चमक और भी बढ़ गई!",
+      "textHinglish": "Agli subah Cheeku ne chidiyon aur khargosh doston ko laddu ki thaali parosi. Pyaar se baantkar khaane se Diwali ki chamak aur bhi badh gayi!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Cheeku want to make for Dadi?",
+      "questionHi": "चीकू दादी के लिए क्या बनाना चाहता था?",
+      "optionsEn": ["A giant laddu", "Mango ice cream", "A cheese sandwich"],
+      "optionsHi": ["एक बहुत बड़ा लड्डू", "आम की आइसक्रीम", "पनीर सैंडविच"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened when Cheeku pulled the flour jar?",
+      "questionHi": "जब चीकू ने बेसन का डिब्बा खींचा तो क्या हुआ?",
+      "optionsEn": ["Flour burst everywhere like snow", "The jar turned into gold", "A bird flew out"],
+      "optionsHi": ["हर तरफ़ बर्फ़ जैसा बेसन उड़ गया", "डिब्बा सोने का बन गया", "एक चिड़िया बाहर उड़ी"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Dadi react when she saw Cheeku?",
+      "questionHi": "चीकू को देखकर दादी ने क्या किया?",
+      "optionsEn": ["She laughed and helped him", "She locked the kitchen", "She went back to sleep"],
+      "optionsHi": ["वह हँसीं और उसकी मदद की", "उन्होंने रसोई बंद कर दी", "वह वापस सोने चली गईं"],
+      "correctIndex": 0
+    }
+  ]
+}

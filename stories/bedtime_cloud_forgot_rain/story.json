@@ -1,0 +1,107 @@
+{
+  "id": "bedtime_cloud_forgot_rain",
+  "category": "Bedtime",
+  "ageRange": "3-7",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "titleEn": "The Little Cloud Who Forgot How to Rain",
+  "titleHi": "नन्हा बादल जो बरसना भूल गया",
+  "titleHinglish": "Nanha Baadal Jo Barasna Bhool Gaya",
+  "moralEn": "You don't have to be loud or huge to help others—gentle kindness is enough.",
+  "moralHi": "दूसरों की मदद करने के लिए बड़ा या तेज़ होना ज़रूरी नहीं—आपकी हल्की-सी दयालुता भी काफ़ी है।",
+  "moralHinglish": "Doosron ki madad karne ke liye bada ya tez hona zaroori nahin—aapki halki-si dayaluta bhi kaafi hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High above a quiet valley floated Pip, a fluffy little cloud. While the big thunderclouds boomed and poured, tiny Pip felt too shy to let go of a single drop.",
+      "textHi": "एक शांत घाटी के ऊपर पिप नाम का एक छोटा, रुई जैसा बादल तैरता था। बड़े बादल गरज-गरजकर बरसते, पर नन्हा पिप शरमाकर एक बूँद भी नहीं गिरा पाता था।",
+      "textHinglish": "Ek shaant ghaati ke upar Pip naam ka ek chhota, rui jaisa baadal tairta tha. Bade baadal garaj-garajkar baraste, par nanha Pip sharmaakar ek boond bhi nahin gira paata tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "'What if my rain isn't loud enough?' Pip worried, drifting gently over the hills. He held his cool raindrops tighter and tighter inside his cottony belly.",
+      "textHi": "'अगर मेरी बारिश तेज़ नहीं हुई तो?' पिप पहाड़ियों के ऊपर बहते हुए सोचता। उसने अपनी ठंडी बूँदों को अपने अंदर और कसकर दबा लिया।",
+      "textHinglish": "'Agar meri baarish tez nahin hui toh?' Pip pahadiyon ke upar behte hue sochta. Usne apni thandi boondon ko apne andar aur kaskar daba liya."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Below him, Pip noticed a small patch of drooping marigold flowers in a sleepy garden. Their petals were dusty and thirsty under the warm evening air.",
+      "textHi": "नीचे उसने एक बगीचे में गेंदे के मुरझाए हुए फूल देखे। शाम की गर्म हवा में उनकी पंखुड़ियाँ सूखी और प्यासी लग रही थीं।",
+      "textHinglish": "Neeche usne ek bageeche mein gende ke murjhaaye hue phool dekhe. Shaam ki garm hawa mein unki pankhudiyan sookhi aur pyaasi lag rahi thin."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "'Excuse me, little cloud,' whispered a tiny ladybug on a leaf. 'We don't need a big storm—just a soft drizzle would feel so nice!'",
+      "textHi": "'सुनो नन्हे बादल,' पत्ते पर बैठी एक छोटी गुबरैली फुसफुसाई। 'हमें बड़े तूफ़ान की ज़रूरत नहीं—बस हल्की-सी फुहार ही बहुत अच्छी लगेगी!'",
+      "textHinglish": "'Suno nanhe baadal,' patte par baithi ek chhoti gubraili phusphusaai. 'Humein bade toofan ki zaroorat nahin—bas halki-si phuhaar hi bahut acchi lagegi!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Pip took a deep breath and relaxed. Plip, plop, pitter-pat! Soft silver raindrops drifted down like a lullaby, kissing every thirsty leaf and petal.",
+      "textHi": "पिप ने गहरी साँस ली और खुद को ढीला छोड़ दिया। टिप, टिप, टप! चाँदी जैसी कोमल बूँदें लोरी की तरह नीचे गिरीं और हर प्यासे फूल को ताज़ा कर दिया।",
+      "textHinglish": "Pip ne gehri saans li aur khud ko dheela chhod diya. Tip, tip, tap! Chaandi jaisi komal boondein lori ki tarah neeche girin aur har pyaase phool ko taaza kar diya."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "The marigolds bloomed bright gold under the rising moon. Pip yawned happily, feeling lighter than ever, and drifted off to sleep among the stars.",
+      "textHi": "उगते चाँद के नीचे गेंदे के फूल सुनहरे खिल उठे। पिप खुशी से हल्का महसूस करते हुए तारों के बीच मीठी नींद सो गया।",
+      "textHinglish": "Ugte chaand ke neeche gende ke phool sunahre khil uthe. Pip khushi se halka mehsoos karte hue taaron ke beech meethi neend so gaya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why didn't Pip rain at first?",
+      "questionHi": "शुरू में पिप बारिश क्यों नहीं कर पा रहा था?",
+      "optionsEn": ["He felt shy and worried", "He had no water at all", "He was chasing airplanes"],
+      "optionsHi": ["वह शर्मा रहा था और चिंतित था", "उसके पास पानी नहीं था", "वह हवाई जहाज़ का पीछा कर रहा था"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who asked Pip for a gentle drizzle?",
+      "questionHi": "पिप से हल्की फुहार की विनती किसने की?",
+      "optionsEn": ["A tiny ladybug by the marigolds", "A roaring lion", "A giant thundercloud"],
+      "optionsHi": ["गेंदे के फूल के पास एक छोटी गुबरैली ने", "एक दहाड़ते शेर ने", "एक बड़े बादल ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Pip feel after helping the garden?",
+      "questionHi": "बगीचे की मदद करने के बाद पिप को कैसा लगा?",
+      "optionsEn": ["Light, happy, and peaceful", "Angry and tired", "Cold and scared"],
+      "optionsHi": ["हल्का, खुश और शांत", "गुस्सा और थका हुआ", "ठंडा और डरा हुआ"],
+      "correctIndex": 0
+    }
+  ]
+}

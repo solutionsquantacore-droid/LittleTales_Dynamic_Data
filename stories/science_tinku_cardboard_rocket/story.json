@@ -1,0 +1,107 @@
+{
+  "id": "science_tinku_cardboard_rocket",
+  "category": "Science",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "titleEn": "Tinku’s Cardboard Rocket",
+  "titleHi": "टिंकू का गत्ते का रॉकेट",
+  "titleHinglish": "Tinku ka Gatte ka Rocket",
+  "moralEn": "Big scientific discoveries always begin with imagination and asking 'What if?'",
+  "moralHi": "बड़ी वैज्ञानिक खोजों की शुरुआत हमेशा कल्पना और 'क्या होगा अगर...' पूछने से होती है।",
+  "moralHinglish": "Badi vaigyanik khojon ki shuruaat hamesha kalpana aur 'Kya hoga agar...' poochhne se hoti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "With an empty cardboard box, shiny foil, and colorful bottle caps, Tinku built a grand spaceship right on his bedroom rug.",
+      "textHi": "एक खाली गत्ते के डिब्बे, चमकदार फ़ॉइल और रंग-बिरंगे ढक्कनों से टिंकू ने अपने कमरे की चटाई पर एक शानदार अंतरिक्ष यान बनाया।",
+      "textHinglish": "Ek khaali gatte ke dibbe, chamakdar foil aur rang-birange dhakkanon se Tinku ne apne kamre ki chataai par ek shaandaar antariksh yaan banaaya."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "He put on his colander space helmet and counted down: 'Three, two, one—BLAST OFF!' Suddenly, the bedroom ceiling melted into a sea of twinkling stars!",
+      "textHi": "उसने अपने सिर पर अंतरिक्ष हेलमेट रखा और उल्टी गिनती शुरू की: 'तीन, दो, एक—ब्लास्ट ऑफ़!' अचानक कमरे की छत चमकते तारों के समंदर में बदल गई!",
+      "textHinglish": "Usne apne sir par antariksh helmet rakha aur ulti ginti shuru ki: 'Teen, do, ek—blast off!' Achanak kamre ki chhat chamakte taaron ke samandar mein badal gayi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Look at the booster flames!' cheered Tinku. He learned that real rockets push gas downward really fast so the rocket zooms upward into space.",
+      "textHi": "'रॉकेट की लपटें देखो!' टिंकू खुश होकर चिल्लाया। उसने समझा कि असली रॉकेट नीचे की तरफ़ तेज़ गैस छोड़ते हैं ताकि वे ऊपर अंतरिक्ष में उड़ सकें।",
+      "textHinglish": "'Rocket ki laptein dekho!' Tinku khush hokar chillaya. Usne samjha ki asli rocket neeche ki taraf tez gas chhodte hain taaki weh upar antariksh mein ud sakein."
+    },
+    {
+      "sceneId": 4,
+      "motion": "pan_left",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Soon Tinku landed on Planet Jelly-Bounce! Because gravity there was super light, one tiny hop sent him floating high above colorful bouncing hills!",
+      "textHi": "जल्द ही टिंकू जेली-बाउंस ग्रह पर उतरा! वहाँ गुरुत्वाकर्षण बहुत कम था, इसलिए एक छोटी-सी छलांग लगाने पर वह रंग-बिरंगी पहाड़ियों के ऊपर तैरने लगा!",
+      "textHinglish": "Jald hi Tinku Jelly-Bounce grah par utara! Wahan gravity bahut kam thi, isliye ek chhoti-si chhalaang lagaane par woh rang-birangi pahadiyon ke upar tairne laga!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "He waved at Saturn's icy rings and sketched constellations in his notebook before steering his cardboard rocket safely back toward Earth.",
+      "textHi": "उसने शनि ग्रह के बर्फीले छल्लों को हाथ हिलाया और अपनी कॉपी में तारामंडलों के चित्र बनाए, फिर सुरक्षित धरती की ओर लौट चला।",
+      "textHinglish": "Usne Shani grah ke barfeele chhallon ko haath hilaya aur apni copy mein taaramandalon ke chitra banaaye, phir surakshit dharti ki or laut chala."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Back on his rug, Tinku smiled at his cardboard ship. Today it flew in his room—and one day, he knew, he might build a real rocket for the stars!",
+      "textHi": "अपनी चटाई पर वापस आकर टिंकू अपने गत्ते के यान को देखकर मुस्कुराया। आज यह उसके कमरे में उड़ा—और एक दिन वह सचमुच तारों तक जाने वाला रॉकेट बनाएगा!",
+      "textHinglish": "Apni chataai par wapas aakar Tinku apne gatte ke yaan ko dekhkar muskuraya. Aaj yeh uske kamre mein uda—aur ek din woh sachmuch taaron tak jaane wala rocket banaayega!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Tinku use to build his rocket?",
+      "questionHi": "टिंकू ने अपना रॉकेट किस चीज़ से बनाया?",
+      "optionsEn": ["Cardboard box, foil, and bottle caps", "Bricks and cement", "Tree logs and mud"],
+      "optionsHi": ["गत्ते का डिब्बा, फ़ॉइल और ढक्कन", "ईंट और सीमेंट", "लकड़ी और मिट्टी"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why could Tinku float so high when he hopped on Planet Jelly-Bounce?",
+      "questionHi": "जेली-बाउंस ग्रह पर कूदने पर टिंकू इतना ऊँचा क्यों तैर पाया?",
+      "optionsEn": ["Because gravity there was very light", "Because he had giant springs", "Because the wind blew him"],
+      "optionsHi": ["क्योंकि वहाँ गुरुत्वाकर्षण बहुत कम था", "क्योंकि उसके पास स्प्रिंग थे", "क्योंकि हवा ने उसे उड़ाया"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How do real rockets push themselves up into space?",
+      "questionHi": "असली रॉकेट ऊपर अंतरिक्ष में कैसे उड़ते हैं?",
+      "optionsEn": ["By pushing gas downward very fast", "By flapping giant wings", "By climbing a tall ladder"],
+      "optionsHi": ["नीचे की तरफ़ तेज़ गैस छोड़कर", "बड़े पंख फड़फड़ाकर", "ऊँची सीढ़ी चढ़कर"],
+      "correctIndex": 0
+    }
+  ]
+}
