@@ -1,0 +1,137 @@
+{
+  "id": "akbar_birbal_honest_clay_pot",
+  "category": "Akbar-Birbal",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "canOpen": false,
+  "titleEn": "Akbar, Birbal, and the Honest Clay Pot",
+  "titleHi": "अकबर, बीरबल और ईमानदार मिट्टी का घड़ा",
+  "titleHinglish": "Akbar, Birbal aur Imaandaar Mitti ka Ghada",
+  "moralEn": "Honesty never hides in the dark—cleverness easily exposes false fear.",
+  "moralHi": "ईमानदारी कभी अंधेरे में नहीं छिपती—चतुराई से हर झूठा डर पकड़ा जाता है।",
+  "moralHinglish": "Imaandaari kabhi andhere mein nahin chhipti—chaturaai se har jhootha dar pakda jaata hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "One morning, a boastful traveler named Chatur arrived in Emperor Akbar's court carrying an ordinary brown clay pot covered with a silk cloth.",
+      "textHi": "एक सुबह चतुर नाम का एक शेखीखोर मुसाफ़िर रेशमी कपड़े से ढका एक साधारण मिट्टी का घड़ा लेकर बादशाह अकबर के दरबार में पहुँचा।",
+      "textHinglish": "Ek subah Chatur naam ka ek shekhikhor musaafir reshmi kapde se dhaka ek saadhaaran mitti ka ghada lekar Baadshah Akbar ke darbaar mein pahuncha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "'Your Majesty!' declared Chatur. 'This is the Magic Truth Pot! Anyone who has ever told a lie will get black soot on their hands if they touch it inside a dark tent!'",
+      "textHi": "'जहाँपनाह!' चतुर ने ऐलान किया। 'यह जादुई सच का घड़ा है! अगर कोई झूठ बोलने वाला अंधेरे तंबू में इसे छुएगा, तो उसके हाथ काले हो जाएंगे!'",
+      "textHinglish": "'Jahaanpanaah!' Chatur ne ailaan kiya. 'Yeh jaadui sach ka ghada hai! Agar koi jhooth bolne waala andhere tamboo mein ise chhuega, toh uske haath kaale ho jaayenge!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Curious, Emperor Akbar agreed to test his royal courtiers—hoping to see if someone had taken a missing pearl necklace. One by one, the ministers stepped inside the dark tent.",
+      "textHi": "उत्सुक होकर बादशाह अकबर ने दरबारियों की परीक्षा लेने की सोची—ताकि खोया हुआ मोतियों का हार मिल सके। एक-एक करके मंत्री अंधेरे तंबू में जाने लगे।",
+      "textHinglish": "Utsuk hokar Baadshah Akbar ne darbaariyon ki pareeksha lene ki sochi—taaki khoya hua motiyon ka haar mil sake. Ek-ek karke mantri andhere tamboo mein jaane lage."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Meanwhile, clever Birbal quietly slipped inside first for just five seconds, smiled knowingly, and rubbed something fragrant onto the clay pot before stepping back out!",
+      "textHi": "इस बीच चतुर बीरबल सबसे पहले पाँच सेकंड के लिए अंदर गए, मुस्कुराए, और बाहर आने से पहले घड़े पर चुपचाप कुछ खुशबूदार चीज़ लगा आए!",
+      "textHinglish": "Is beech chatur Birbal sabse pehle paanch second ke liye andar gaye, muskuraaye, aur baahar aane se pehle ghade par chupchaap kuch khushboodaar cheez laga aaye!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Soon all ten courtiers walked out holding up spotless clean hands! Chatur gasped in surprise, 'Incredible! Everyone here is an angel—not a single hand turned black!'",
+      "textHi": "जल्द ही दसों दरबारी बिल्कुल साफ़ हाथ दिखाते हुए बाहर आए! चतुर हैरान रह गया, 'कमाल है! यहाँ तो सब सच्चे हैं—एक भी हाथ काला नहीं हुआ!'",
+      "textHinglish": "Jald hi daso darbaari bilkul saaf haath dikhaate hue baahar aaye! Chatur hairaan reh gaya, 'Kamaal hai! Yahan toh sab sacche hain—ek bhi haath kaala nahin hua!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "'Not so fast!' smiled Birbal. 'Chatur had actually painted the pot with black charcoal! Anyone who truly touched it got black hands—unless someone was too scared to touch it at all!'",
+      "textHi": "'इतनी जल्दी नहीं!' बीरबल मुस्कुराए। 'चतुर ने घड़े पर काला कोयला मला था! जो इसे छूता, उसका हाथ काला होता—पर किसी ने डर के मारे इसे छुआ ही नहीं!'",
+      "textHinglish": "'Itni jaldi nahin!' Birbal muskuraaye. 'Chatur ne ghade par kaala koyla mala tha! Jo ise chhoota, uska haath kaala hota—par kisi ne dar ke maare ise chhua hi nahin!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Wait—why were everyone's hands clean? Birbal laughed: 'Before they entered, I wiped off the charcoal and rubbed sweet rosewater on the pot! Nine courtiers smelled of roses—only ONE courtier's hands had NO scent at all because he was too guilty to touch it!'",
+      "textHi": "बीरबल ने रहस्य खोला: 'मैंने कोयला पोंछकर घड़े पर गुलाबजल लगा दिया था! नौ मंत्रियों के हाथों से गुलाब की खुशबू आ रही है—सिर्फ़ एक मंत्री के हाथों में कोई खुशबू नहीं है क्योंकि उसने डर से घड़ा छुआ ही नहीं!'",
+      "textHinglish": "Birbal ne rahasya khola: 'Maine koyla ponchhkar ghade par gulaabjal laga diya tha! Nau mantriyon ke haathon se gulaab ki khushboo aa rahi hai—sirf ek mantri ke haathon mein koi khushboo nahin hai kyonki usne dar se ghada chhua hi nahin!'"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Red-faced, the guilty minister confessed and returned the pearl necklace! Emperor Akbar laughed heartily and praised Birbal's brilliant rosewater trick.",
+      "textHi": "शर्मिंदा होकर दोषी मंत्री ने सच मान लिया और मोतियों का हार लौटा दिया! बादशाह अकबर खूब हँसे और बीरबल की गुलाबजल वाली चतुराई की तारीफ़ की।",
+      "textHinglish": "Sharminda hokar doshi mantri ne sach maan liya aur motiyon ka haar lauta diya! Baadshah Akbar khoob hanse aur Birbal ki gulaabjal waali chaturaai ki taareef ki."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Chatur claim his Magic Truth Pot could do?",
+      "questionHi": "चतुर ने अपने जादुई घड़े के बारे में क्या दावा किया?",
+      "optionsEn": ["Turn a liar's hands black in a dark tent", "Grant three wishes", "Cook rice by itself"],
+      "optionsHi": ["अंधेरे तंबू में झूठे के हाथ काले कर देना", "तीन वरदान देना", "अपने आप चावल पकाना"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Birbal secretly rub on the pot?",
+      "questionHi": "बीरबल ने चुपचाप घड़े पर क्या लगाया?",
+      "optionsEn": ["Sweet rosewater after wiping off the charcoal", "Honey and jam", "Green paint"],
+      "optionsHi": ["कोयला पोंछकर मीठा गुलाबजल", "शहद और जैम", "हरा रंग"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Birbal spot the guilty minister?",
+      "questionHi": "बीरबल ने दोषी मंत्री को कैसे पहचाना?",
+      "optionsEn": ["His hands had no rose scent because he was afraid to touch the pot", "He had black soot on his nose", "He dropped the pot"],
+      "optionsHi": ["डर से घड़ा न छूने के कारण उसके हाथों में गुलाब की खुशबू नहीं थी", "उसकी नाक पर कालिख थी", "उसने घड़ा गिरा दिया"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What was returned at the end of the story?",
+      "questionHi": "कहानी के अंत में क्या वापस मिला?",
+      "optionsEn": ["The missing pearl necklace", "A golden sword", "A magic carpet"],
+      "optionsHi": ["खोया हुआ मोतियों का हार", "सोने की तलवार", "जादुई कालीन"],
+      "correctIndex": 0
+    }
+  ]
+}

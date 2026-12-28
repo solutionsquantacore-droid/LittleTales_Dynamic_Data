@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -368,6 +368,86 @@
       "canOpen": false,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_nutty_winter_feast/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_nutty_winter_feast/story.json"
+    },
+    {
+      "id": "fantasy_boy_caught_falling_star",
+      "titleEn": "The Boy Who Caught a Falling Star",
+      "titleHi": "टूटता तारा पकड़ने वाला लड़का",
+      "titleHinglish": "Tootta Taara Pakadne Waala Ladka",
+      "category": "Fantasy",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_boy_caught_falling_star/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_boy_caught_falling_star/story.json"
+    },
+    {
+      "id": "humor_gappu_bubble_hiccups",
+      "titleEn": "Gappu the Elephant’s Giant Bubble Hiccups",
+      "titleHi": "गप्पू हाथी की जादुई बुलबुले वाली हिचकी",
+      "titleHinglish": "Gappu Haathi ki Jaadui Bulbule Waali Hichki",
+      "category": "Humor",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/humor_gappu_bubble_hiccups/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/humor_gappu_bubble_hiccups/story.json"
+    },
+    {
+      "id": "adventure_magic_chalk_rainbow_lane",
+      "titleEn": "The Magic Chalk of Rainbow Lane",
+      "titleHi": "इंद्रधनुष गली की जादुई चॉक",
+      "titleHinglish": "Indradhanush Gali ki Jaadui Chalk",
+      "category": "Adventure",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_magic_chalk_rainbow_lane/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_magic_chalk_rainbow_lane/story.json"
+    },
+    {
+      "id": "akbar_birbal_honest_clay_pot",
+      "titleEn": "Akbar, Birbal, and the Honest Clay Pot",
+      "titleHi": "अकबर, बीरबल और ईमानदार मिट्टी का घड़ा",
+      "titleHinglish": "Akbar, Birbal aur Imaandaar Mitti ka Ghada",
+      "category": "Akbar-Birbal",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/akbar_birbal_honest_clay_pot/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/akbar_birbal_honest_clay_pot/story.json"
+    },
+    {
+      "id": "ocean_bruno_lighthouse_puppy",
+      "titleEn": "Bruno the Lighthouse Puppy",
+      "titleHi": "प्रकाशस्तंभ का बहादुर पिल्ला ब्रूनो",
+      "titleHinglish": "Prakaashstambh ka Bahaadur Pilla Bruno",
+      "category": "Ocean",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/ocean_bruno_lighthouse_puppy/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/ocean_bruno_lighthouse_puppy/story.json"
     }
   ]
 }

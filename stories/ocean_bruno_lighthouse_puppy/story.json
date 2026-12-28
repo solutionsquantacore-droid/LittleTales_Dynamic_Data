@@ -1,0 +1,137 @@
+{
+  "id": "ocean_bruno_lighthouse_puppy",
+  "category": "Ocean",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "Bruno the Lighthouse Puppy",
+  "titleHi": "प्रकाशस्तंभ का बहादुर पिल्ला ब्रूनो",
+  "titleHinglish": "Prakaashstambh ka Bahaadur Pilla Bruno",
+  "moralEn": "Even a small friend with a brave heart can shine a light when others need help most.",
+  "moralHi": "एक छोटा साथी भी अपने बहादुर दिल से ज़रूरत के समय दूसरों के लिए रोशनी बन सकता है।",
+  "moralHinglish": "Ek chhota saathi bhi apne bahaadur dil se zaroorat ke samay doosron ke liye roshni ban sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High on the cliffs of Rocky Bay stood a tall red-and-white lighthouse. Inside lived kind Keeper Mohan and his tiny golden puppy, Bruno, who loved watching fishing boats sail past.",
+      "textHi": "रॉकी खाड़ी की ऊँची चट्टानों पर लाल-सफ़ेद रंग का एक बड़ा प्रकाशस्तंभ खड़ा था। वहाँ रखवाले मोहन और उनका छोटा सुनहरा पिल्ला ब्रूनो रहते थे।",
+      "textHinglish": "Rocky khaadi ki oonchi chattanon par laal-safed rang ka ek bada prakaashstambh khada tha. Wahan rakhwaale Mohan aur unka chhota sunahra pilla Bruno rehte the."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One stormy evening, fierce waves crashed against the rocks and howling wind rattled the lighthouse glass. Far out in the dark sea, a little fishing boat was trying to find the safe harbor!",
+      "textHi": "एक तूफ़ानी शाम को तेज़ लहरें चट्टानों से टकराने लगीं और हवा के झोंके काँच हिलाने लगे। दूर अंधेरे समुद्र में एक छोटी मछुआरा नाव बंदरगाह का रास्ता ढूँढ रही थी!",
+      "textHinglish": "Ek toofaani shaam ko tez lehrein chattanon se takraane lagin aur hawa ke jhonke kaanch hilaane lage. Door andhere samudra mein ek chhoti machhuaara naav bandargaah ka rasta dhoondh rahi thi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Suddenly—FLICKER, FIZZLE! A loud thunderclap shook the tower, and the giant lighthouse lamp went completely dark! Keeper Mohan's spare flint box was way downstairs in the cellar!",
+      "textHi": "अचानक—फुस्स! बिजली कड़कने से मीनार हिल गई और ऊपर का बड़ा दीप अचानक बुझ गया! मोहन चाचा की चकमक माचिस की डिब्बी नीचे तहखाने में रखी थी!",
+      "textHinglish": "Achanak—phuss! Bijli kadakne se meenaar hil gayi aur upar ka bada deep achanak bujh gaya! Mohan Chacha ki chakmak maachis ki dibbi neeche tehkhane mein rakhi thi!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Mohan tried hurrying down, but his ankle twisted on the steep step! 'Oh no!' he groaned. 'I can't climb back up fast enough—that boat needs light right now!'",
+      "textHi": "जल्दी में नीचे उतरते समय मोहन चाचा का पैर फिसल गया और मोच आ गई! 'हे भगवान!' वे कराहे। 'मैं इतनी जल्दी ऊपर नहीं चढ़ पाऊँगा—उस नाव को अभी रोशनी चाहिए!'",
+      "textHinglish": "Jaldi mein neeche utarte samay Mohan Chacha ka pair phisal gaya aur moch aa gayi! 'He bhagwaan!' weh karaahe. 'Main itni jaldi upar nahin chadh paaoonga—us naav ko abhi roshni chahiye!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "'WOOF-WOOF!' barked brave Bruno! He grabbed the small brass battery torch in his mouth and dashed up the winding spiral staircase faster than ever before!",
+      "textHi": "'भौं-भौं!' बहादुर ब्रूनो भौंका! उसने अपने मुँह में चमकती पीतल की बैटरी टॉर्च दबाई और घुमावदार सीढ़ियों पर बिजली की तरह ऊपर दौड़ पड़ा!",
+      "textHinglish": "'Bhaun-bhaun!' bahaadur Bruno bhaunka! Usne apne munh mein chamakti peetal ki battery torch dabaai aur ghumaavdaar seedhiyon par bijli ki tarah upar daud pada!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Panting at the top, Bruno pressed his paw right onto the big red emergency backup switch beside the lens! CLICK-HUMMM! Instantly, the emergency beacon roared to life!",
+      "textHi": "ऊपर पहुँचकर हाँफते हुए ब्रूनो ने लेंस के पास लगे बड़े लाल आपातकालीन बटन पर अपना पंजा दबा दिया! टिक-हम्म! तुरंत आपातकालीन रोशनी चमक उठी!",
+      "textHinglish": "Upar pahunchkar haanfte hue Bruno ne lens ke paas lage bade laal aapaatkaaleen button par apna panja daba diya! Tik-humm! Turant aapaatkaaleen roshni chamak uthi!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "A bright golden beam swept out across the stormy waves! Seeing the lighthouse shine again, the fishermen cheered and steered their little boat safely into the calm bay.",
+      "textHi": "सुनहरी रोशनी की तेज़ किरण तूफ़ानी लहरों पर फैल गई! प्रकाशस्तंभ को फिर से चमकता देख मछुआरे खुशी से चिल्लाए और अपनी नाव सुरक्षित खाड़ी में ले आए।",
+      "textHinglish": "Sunahri roshni ki tez kiran toofaani lehron par phail gayi! Prakaashstambh ko phir se chamakta dekh machhuaare khushi se chillaaye aur apni naav surakshit khaadi mein le aaye."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Next morning under a sunny rainbow sky, the fishermen pinned a tiny shiny star badge onto Bruno's collar—proving that heroes come in all sizes!",
+      "textHi": "अगली सुबह इंद्रधनुषी आसमान के नीचे मछुआरों ने ब्रूनो के गले में एक चमकता सितारा पदक लगाया—साबित करते हुए कि बहादुर होने के लिए बड़ा होना ज़रूरी नहीं!",
+      "textHinglish": "Agli subah indradhanushi aasmaan ke neeche machhuaaron ne Bruno ke gale mein ek chamakta sitaara padak lagaya—saabit karte hue ki bahaadur hone ke liye bada hona zaroori nahin!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What happened during the storm at Rocky Bay?",
+      "questionHi": "रॉकी खाड़ी में तूफ़ान के दौरान क्या हुआ?",
+      "optionsEn": ["The giant lighthouse lamp went dark", "The ocean froze over", "A whale jumped on the roof"],
+      "optionsHi": ["प्रकाशस्तंभ का बड़ा दीप बुझ गया", "समुद्र जम गया", "छत पर व्हेल आ गई"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why couldn't Keeper Mohan climb back up quickly?",
+      "questionHi": "मोहन चाचा जल्दी ऊपर क्यों नहीं चढ़ पाए?",
+      "optionsEn": ["He twisted his ankle on the steep step", "He fell asleep", "He lost his keys"],
+      "optionsHi": ["सीढ़ी पर उनके पैर में मोच आ गई थी", "वे सो गए", "चाबी खो गई"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did brave Bruno turn the light back on?",
+      "questionHi": "बहादुर ब्रूनो ने रोशनी वापस कैसे जलाई?",
+      "optionsEn": ["He dashed upstairs and pressed the emergency backup switch", "He barked at the clouds", "He lit a matchstick"],
+      "optionsHi": ["ऊपर दौड़कर आपातकालीन बटन दबाया", "बादलों पर भौंका", "माचिस जलाई"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did the grateful fishermen give Bruno?",
+      "questionHi": "खुश होकर मछुआरों ने ब्रूनो को क्या दिया?",
+      "optionsEn": ["A tiny shiny star badge on his collar", "A wooden boat", "A giant bone"],
+      "optionsHi": ["गले में एक चमकता सितारा पदक", "लकड़ी की नाव", "एक बड़ी हड्डी"],
+      "correctIndex": 0
+    }
+  ]
+}

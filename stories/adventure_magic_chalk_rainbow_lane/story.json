@@ -1,0 +1,137 @@
+{
+  "id": "adventure_magic_chalk_rainbow_lane",
+  "category": "Adventure",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Magic Chalk of Rainbow Lane",
+  "titleHi": "इंद्रधनुष गली की जादुई चॉक",
+  "titleHinglish": "Indradhanush Gali ki Jaadui Chalk",
+  "moralEn": "Imagination becomes twice as magical when we use it to bring smiles to others.",
+  "moralHi": "जब हम अपनी कल्पना का उपयोग दूसरों के चेहरे पर मुस्कान लाने के लिए करते हैं, तो उसका जादू दोगुना हो जाता है।",
+  "moralHinglish": "Jab hum apni kalpana ka upyog doosron ke chehre par muskaan laane ke liye karte hain, toh uska jaadu doguna ho jaata hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "While helping Grandpa dust his sunlit attic, nine-year-old Meera discovered a small wooden box labeled 'Keep Dreaming!' Inside lay seven sticks of shimmering rainbow chalk.",
+      "textHi": "दादाजी के साथ धूप भरी अटारी साफ़ करते समय नौ साल की मीरा को एक छोटा लकड़ी का डिब्बा मिला! उसके अंदर सात चमकती इंद्रधनुषी चॉक रखी थीं।",
+      "textHinglish": "Dadaji ke saath dhoop bhari ataari saaf karte samay nau saal ki Meera ko ek chhota lakdi ka dibba mila! Uske andar saat chamakti indradhanushi chalk rakhi thin."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Meera ran outside to quiet Rainbow Lane and sketched a fluffy golden puppy on the warm cobblestones. Suddenly—WOOF! The chalk drawing blinked, wagged its tail, and hopped right off the stone!",
+      "textHi": "मीरा बाहर गली में भागी और पत्थरों पर एक प्यारा सुनहरा पिल्ला बनाया। अचानक—भौं! वह चित्र पलक झपकाकर पूँछ हिलाने लगा और ज़मीन से उछलकर बाहर आ गया!",
+      "textHinglish": "Meera baahar gali mein bhaagi aur pattharon par ek pyaara sunahra pilla banaaya. Achanak—bhaun! Weh chitra palak jhapkakar poonchh hilaane laga aur zameen se uchhalkar baahar aa gaya!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Meera gasped with joy! Next, she drew a shiny red bicycle with silver wings. DING-DING! The bicycle popped into 3D, ready for a magical ride with her new chalk puppy!",
+      "textHi": "मीरा खुशी से उछल पड़ी! फिर उसने चाँदी के पंखों वाली एक चमकती लाल साइकिल बनाई। ट्रिन-ट्रिन! साइकिल सचमुच सामने खड़ी थी, जिस पर वह अपने पिल्ले के साथ उड़ चली!",
+      "textHinglish": "Meera khushi se uchhal padi! Phir usne chaandi ke pankhon waali ek chamakti laal cycle banaai. Trin-trin! Cycle sachmuch saamne khadi thi, jis par woh apne pille ke saath ud chali!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Gliding down the lane, Meera noticed her neighbor Mrs. Joshi looking sad because the summer heat had wilted her marigold flowerbed. Meera hopped off and picked up her emerald and orange chalk!",
+      "textHi": "आगे गली में मीरा ने देखा कि गर्मी के कारण जोशी आंटी के गेंदे के फूल मुरझा गए थे और वे उदास थीं। मीरा ने झट से अपनी हरी और नारंगी चॉक निकाली!",
+      "textHinglish": "Aage gali mein Meera ne dekha ki garmi ke kaaran Joshi Aunty ke gende ke phool murjha gaye the aur weh udaas thin. Meera ne jhat se apni hari aur naarangi chalk nikaali!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "She drew a cool silvery raincloud hovering right over the garden! Pitter-pat, pitter-pat! Gentle raindrops cooled the thirsty marigolds until they bloomed bright orange again.",
+      "textHi": "उसने बगीचे के ऊपर एक ठंडा चाँदी जैसा बारिश का बादल बना दिया! टिप-टिप! कोमल बूँदों ने प्यासे फूलों को ताज़ा कर दिया और वे फिर से खिल उठे।",
+      "textHinglish": "Usne bageeche ke upar ek thanda chaandi jaisa baarish ka baadal bana diya! Tip-tip! Komal boondon ne pyaase phoolon ko taaza kar diya aur weh phir se khil uthe."
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Soon all the neighborhood kids gathered around! Meera drew a giant bouncy-castle slide and a sweet mango-cupcake tree, and everyone played and laughed together all afternoon!",
+      "textHi": "जल्द ही मोहल्ले के सारे बच्चे इकट्ठा हो गए! मीरा ने एक बड़ा झूला-महल और मीठे आम-केक का पेड़ बनाया, और सब बच्चों ने पूरी दोपहर खूब मस्ती की!",
+      "textHinglish": "Jald hi mohalle ke saare bacche ikattha ho gaye! Meera ne ek bada jhoola-mahal aur meethe aam-cake ka ped banaaya, aur sab bacchon ne poori dopahar khoob masti ki!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "As the golden sun began to set, the chalk creations softly turned into sparkling rainbow dust and drifted back into the wooden box—just like Grandpa had promised.",
+      "textHi": "सूरज ढलते ही चॉक से बनी सारी चीज़ें धीरे-धीरे इंद्रधनुषी चमक में बदलकर वापस लकड़ी के डिब्बे में लौट आईं—बिल्कुल जैसा दादाजी ने बताया था।",
+      "textHinglish": "Suraj dhalte hi chalk se bani saari cheezein dheere-dheere indradhanushi chamak mein badalkar wapas lakdi ke dibbe mein laut aayin—bilkul jaisa dadaji ne bataya tha."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Even after the magic rested, Rainbow Lane felt brighter and happier—because neighbors and friends had spent a joyful afternoon together.",
+      "textHi": "जादू थमने के बाद भी इंद्रधनुष गली पहले से ज़्यादा खुशहाल लग रही थी—क्योंकि सभी पड़ोसियों और दोस्तों ने साथ मिलकर एक यादगार शाम बिताई थी।",
+      "textHinglish": "Jaadu thamne ke baad bhi Indradhanush Gali pehle se zyaada khushhaal lag rahi thi—kyonki sabhi padosiyon aur doston ne saath milkar ek yaadgaar shaam bitaai thi."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Where did Meera find the box of rainbow chalk?",
+      "questionHi": "मीरा को इंद्रधनुषी चॉक का डिब्बा कहाँ मिला?",
+      "optionsEn": ["In Grandpa's sunlit attic", "Under a park bench", "At the school bus stop"],
+      "optionsHi": ["दादाजी की अटारी में", "पार्क की बेंच के नीचे", "स्कूल बस स्टॉप पर"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What was the very first chalk drawing that came to life?",
+      "questionHi": "सबसे पहला कौन-सा चित्र सचमुच जीवित हो उठा?",
+      "optionsEn": ["A fluffy golden puppy", "A green dinosaur", "A blue whale"],
+      "optionsHi": ["एक प्यारा सुनहरा पिल्ला", "एक हरा डायनासोर", "एक नीली व्हेल"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Meera help Mrs. Joshi's wilted flowers?",
+      "questionHi": "मीरा ने जोशी आंटी के मुरझाए फूलों की मदद कैसे की?",
+      "optionsEn": ["She drew a cool silvery raincloud over them", "She bought plastic flowers", "She covered them with paper"],
+      "optionsHi": ["उनके ऊपर एक ठंडा बारिश का बादल बनाकर", "प्लास्टिक के फूल लाकर", "कागज़ से ढककर"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened to the chalk creations at sunset?",
+      "questionHi": "सूरज ढलने पर चॉक से बनी चीज़ों का क्या हुआ?",
+      "optionsEn": ["They turned into rainbow dust and returned to the box", "They stayed forever", "They washed into the sea"],
+      "optionsHi": ["वे चमकती धूल बनकर वापस डिब्बे में लौट आईं", "हमेशा वहीं रहीं", "समुद्र में बह गईं"],
+      "correctIndex": 0
+    }
+  ]
+}

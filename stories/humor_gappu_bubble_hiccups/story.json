@@ -1,0 +1,137 @@
+{
+  "id": "humor_gappu_bubble_hiccups",
+  "category": "Humor",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "canOpen": false,
+  "titleEn": "Gappu the Elephant’s Giant Bubble Hiccups",
+  "titleHi": "गप्पू हाथी की जादुई बुलबुले वाली हिचकी",
+  "titleHinglish": "Gappu Haathi ki Jaadui Bulbule Waali Hichki",
+  "moralEn": "Taking a good bath keeps you fresh, healthy, and ready for fun!",
+  "moralHi": "रोज़ नहाने से हम ताज़ा, स्वस्थ और हमेशा खेलने के लिए तैयार रहते हैं!",
+  "moralHinglish": "Roz nahaane se hum taaza, swasth aur hamesha khelne ke liye taiyaar rehte hain!",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Gappu the baby elephant loved rolling in squishy mud puddles all day long! Whenever Mama Elephant called him for bath time, Gappu hid behind the banana trees.",
+      "textHi": "नन्हे हाथी गप्पू को सारा दिन गीली मिट्टी में लोटना बहुत पसंद था! जब भी माँ हाथी नहाने के लिए बुलातीं, गप्पू केले के पेड़ों के पीछे छिप जाता था।",
+      "textHinglish": "Nanhe haathi Gappu ko saara din geeli mitti mein lotna bahut pasand tha! Jab bhi Maa Haathi nahaane ke liye bulaatin, Gappu kele ke pedon ke peeche chhip jaata tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One sunny afternoon, Mama set out a huge wooden tub filled with warm water and pink strawberry bubble soap. 'Just a quick scrub, Gappu!' she smiled.",
+      "textHi": "एक धूप भरी दोपहर माँ ने गरम पानी और गुलाबी स्ट्रॉबेरी साबुन से भरा एक बड़ा लकड़ी का टब रखा। 'बस एक बार अच्छे से नहा लो गप्पू!' वे मुस्कुराईं।",
+      "textHinglish": "Ek dhoop bhari dopahar Maa ne garam paani aur gulabi strawberry saabun se bhara ek bada lakdi ka tub rakha. 'Bas ek baar acche se naha lo Gappu!' weh muskuraayin."
+    },
+    {
+      "sceneId": 3,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "SPLASH! Gappu leaped in playfully, accidentally gulped a tiny sip of strawberry suds with his trunk—and suddenly let out a funny 'HIC-BLOOP!'",
+      "textHi": "छपाक! गप्पू मस्ती में टब में कूदा और गलती से अपनी सूँड़ में थोड़ा-सा स्ट्रॉबेरी झाग खींच लिया—और अचानक एक मज़ेदार 'हिच-ब्लूप!' की आवाज़ आई!",
+      "textHinglish": "Chhapaak! Gappu masti mein tub mein kooda aur galti se apni soond mein thoda-sa strawberry jhaag kheench liya—aur achanak ek mazedaar 'Hich-Bloop!' ki aawaaz aayi!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "OUT POPPED a giant, shimmering rainbow bubble as big as a watermelon! 'HIC-BLOOP!' Out floated five more rainbow bubbles drifting across the jungle!",
+      "textHi": "तुरंत उसकी सूँड़ से तरबूज़ जितना बड़ा एक चमकता इंद्रधनुषी बुलबुला बाहर निकला! 'हिच-ब्लूप!' पाँच और रंग-बिरंगे बुलबुले जंगल में तैरने लगे!",
+      "textHinglish": "Turant uski soond se tarbooz jitna bada ek chamakta indradhanushi bulbula baahar nikla! 'Hich-Bloop!' Paanch aur rang-birange bulbule jangal mein tairne lage!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Gappu's friend Toto Monkey and Pippy Squirrel hopped right inside the giant floating bubbles, giggling wildly as they bounced gently above the mango branches!",
+      "textHi": "गप्पू के दोस्त टोटो बंदर और पिपी गिलहरी उछलकर उन बड़े बुलबुलों के अंदर बैठ गए और आम के पेड़ों के ऊपर तैरते हुए खूब हँसने लगे!",
+      "textHinglish": "Gappu ke dost Toto bandar aur Pippy gilhari uchhalkar un bade bulbulon ke andar baith gaye aur aam ke pedon ke upar tairte hue khoob hansne lage!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Wait—Gappu's hiccups wouldn't stop! 'HIC-BLOOP!' Soon even sleepy Bear and Mr. Tortoise were floating in strawberry bubbles! Everyone laughed, 'Help us down, Gappu!'",
+      "textHi": "अरे—गप्पू की हिचकी रुक ही नहीं रही थी! जल्द ही भालू और कछुआ दादा भी बुलबुलों में तैरने लगे! सब हँसते हुए बोले, 'हमें नीचे उतारो गप्पू!'",
+      "textHinglish": "Are—Gappu ki hichki ruk hi nahin rahi thi! Jald hi bhaalu aur kachhua dada bhi bulbulon mein tairne lage! Sab hanste hue bole, 'Humein neeche utaaro Gappu!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Mama Elephant smiled and handed Gappu a big glass of fresh coconut water. Sip, sip, GULP! The hiccups vanished, and POP-POP-POP went the bubbles, landing everyone softly onto mossy grass!",
+      "textHi": "माँ हाथी ने मुस्कुराकर गप्पू को ताज़े नारियल पानी का बड़ा गिलास दिया। घूँट-घूँट पीते ही हिचकी गायब हो गई, और पॉप-पॉप करके सारे बुलबुले मखमली घास पर फूट गए!",
+      "textHinglish": "Maa Haathi ne muskurakar Gappu ko taaze nariyal paani ka bada gilaas diya. Ghoont-ghoont peete hi hichki gayab ho gayi, aur pop-pop karke saare bulbule makhmali ghaas par phoot gaye!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Gappu realized he smelled wonderfully like sweet strawberries and felt super fresh! From that day on, Gappu never hid from bath time again.",
+      "textHi": "गप्पू ने देखा कि उससे स्ट्रॉबेरी की मीठी खुशबू आ रही थी और वह बहुत ताज़ा महसूस कर रहा था! उस दिन के बाद गप्पू कभी नहाने से नहीं भागा।",
+      "textHinglish": "Gappu ne dekha ki usse strawberry ki meethi khushboo aa rahi thi aur woh bahut taaza mehsoos kar raha tha! Us din ke baad Gappu kabhi nahaane se nahin bhaaga."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did Gappu start hiccuping giant rainbow bubbles?",
+      "questionHi": "गप्पू को बड़े इंद्रधनुषी बुलबुलों वाली हिचकी क्यों आने लगी?",
+      "optionsEn": ["He accidentally gulped strawberry bubble soap", "He ate spicy chilies", "He drank fizzy soda"],
+      "optionsHi": ["उसने गलती से स्ट्रॉबेरी साबुन का झाग पी लिया था", "उसने तीखी मिर्च खाई", "उसने सोडा पिया"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who floated inside the bubbles above the mango trees?",
+      "questionHi": "आम के पेड़ों के ऊपर बुलबुलों में कौन तैर रहा था?",
+      "optionsEn": ["Toto Monkey, Pippy Squirrel, Bear, and Tortoise", "Only fish", "A flock of eagles"],
+      "optionsHi": ["टोटो बंदर, पिपी गिलहरी, भालू और कछुआ", "सिर्फ़ मछलियाँ", "चीलों का झुंड"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What stopped Gappu's bubble hiccups?",
+      "questionHi": "गप्पू की हिचकी किस चीज़ से रुकी?",
+      "optionsEn": ["Drinking a glass of fresh coconut water", "Jumping in mud", "Shouting loudly"],
+      "optionsHi": ["ताज़े नारियल पानी का गिलास पीने से", "कीचड़ में कूदने से", "ज़ोर से चिल्लाने से"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Gappu feel about bath time after that?",
+      "questionHi": "इसके बाद गप्पू नहाने के बारे में कैसा महसूस करने लगा?",
+      "optionsEn": ["He loved smelling fresh and never hid again", "He ran away forever", "He only bathed in winter"],
+      "optionsHi": ["उसे ताज़ा महसूस करना बहुत अच्छा लगा और वह कभी नहीं छिपा", "वह हमेशा के लिए भाग गया", "वह सिर्फ़ सर्दियों में नहाया"],
+      "correctIndex": 0
+    }
+  ]
+}

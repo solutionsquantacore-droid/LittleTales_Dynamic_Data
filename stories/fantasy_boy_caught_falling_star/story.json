@@ -1,0 +1,137 @@
+{
+  "id": "fantasy_boy_caught_falling_star",
+  "category": "Fantasy",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Boy Who Caught a Falling Star",
+  "titleHi": "टूटता तारा पकड़ने वाला लड़का",
+  "titleHinglish": "Tootta Taara Pakadne Waala Ladka",
+  "moralEn": "Helping someone find their way home brings the brightest joy to your own heart.",
+  "moralHi": "किसी को उसका घर वापस दिलाने में मदद करने से अपने दिल को भी सबसे बड़ी खुशी मिलती है।",
+  "moralHinglish": "Kisi ko uska ghar wapas dilaane mein madad karne se apne dil ko bhi sabse badi khushi milti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "One clear summer night, eight-year-old Veer sat on Grandma's courtyard steps watching shooting stars streak across the dark sky. Suddenly—ZING!—one tiny golden star tumbled right into the garden well!",
+      "textHi": "एक साफ़ गर्मी की रात को आठ साल का वीर दादी के आँगन में बैठकर टूटते तारे देख रहा था। अचानक—झन्न!—एक नन्हा सुनहरा तारा सीधे बगीचे के कुएँ में आ गिरा!",
+      "textHinglish": "Ek saaf garmi ki raat ko aath saal ka Veer dadi ke aangan mein baithkar tootte taare dekh raha tha. Achanak—jhann!—ek nanha sunahra taara seedhe bageeche ke kuein mein aa gira!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Veer lowered the wooden bucket gently and pulled up a warm, glowing star no bigger than a mango! It trembled softly in an empty glass lantern, flickering with sad little sparks.",
+      "textHi": "वीर ने धीरे से लकड़ी की बाल्टी नीचे डाली और आम जितना बड़ा एक चमकता तारा ऊपर खींचा! उसने उसे काँच की लालटेन में रखा, जहाँ वह उदास होकर टिमटिमा रहा था।",
+      "textHinglish": "Veer ne dheere se lakdi ki baalti neeche daali aur aam jitna bada ek chamakta taara upar kheenchha! Usne use kaanch ki lalten mein rakha, jahan woh udaas hokar timtima raha tha."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Don't worry, little star!' whispered Veer. 'I know you miss your constellation family!' Just then, a wise snowy barn owl named Uday landed on the neem tree branch.",
+      "textHi": "'चिंता मत करो नन्हे तारे!' वीर धीरे से बोला। 'मुझे पता है तुम्हें अपने तारामंडल की याद आ रही है!' तभी नीम की डाली पर उदय नाम का एक समझदार सफ़ेद उल्लू आ बैठा।",
+      "textHinglish": "'Chinta mat karo nanhe taare!' Veer dheere se bola. 'Mujhe pata hai tumhein apne taaramandal ki yaad aa rahi hai!' Tabhi neem ki daali par Uday naam ka ek samajhdaar safed ullu aa baitha."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "'How can we reach the Milky Way?' asked Veer. Uday hooted softly and pointed his wing at Veer's giant colorful festival kite leaning against the porch wall!",
+      "textHi": "'हम आकाशगंगा तक कैसे पहुँचेंगे?' वीर ने पूछा। उदय ने पंख से बरामदे की दीवार के सहारे रखी वीर की बड़ी रंग-बिरंगी पतंग की ओर इशारा किया!",
+      "textHinglish": "'Hum aakaashganga tak kaise pahunchenge?' Veer ne poochha. Uday ne pankh se baraamde ki deewar ke sahaare rakhi Veer ki badi rang-birangi patang ki or ishaara kiya!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Veer tied a soft silk pouch beneath the kite for the little star, while Uday held the long silver spool in his beak. Up, up, up soared the kite on a warm midnight breeze!",
+      "textHi": "वीर ने पतंग के नीचे तारे के लिए रेशम की थैली बाँधी, और उदय ने अपनी चोंच में चाँदी जैसी डोर पकड़ी। रात की ठंडी हवा में पतंग ऊपर, और ऊपर उड़ चली!",
+      "textHinglish": "Veer ne patang ke neeche taare ke liye resham ki thaili baandhi, aur Uday ne apni chonch mein chaandi jaisi dor pakdi. Raat ki thandi hawa mein patang upar, aur upar ud chali!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Higher than the clouds and past the smiling crescent Moon they climbed, until the kite reached the sparkling river of stars where four sister stars waited anxiously.",
+      "textHi": "बादलों से ऊपर और मुस्कुराते चाँद के पार जाते हुए पतंग तारों की चमकती नदी तक जा पहुँची, जहाँ उसकी चार बहनें बेसब्री से इंतज़ार कर रही थीं।",
+      "textHinglish": "Baadalon se upar aur muskuraate chaand ke paar jaate hue patang taaron ki chamakti nadi tak ja pahunchi, jahan uski chaar behenein besabri se intezaar kar rahi thin."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "PING! The little golden star leaped joyfully out of the silk pouch and snapped right back into its place in the constellation, shining brighter than ever before!",
+      "textHi": "टिन! नन्हा सुनहरा तारा खुशी से उछलकर वापस अपने तारामंडल में जा जुड़ा, और पहले से भी ज़्यादा तेज़ी से चमकने लगा!",
+      "textHinglish": "Tin! Nanha sunahra taara khushi se uchhalkar wapas apne taaramandal mein ja juda, aur pehle se bhi zyaada tezi se chamakne laga!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "When the kite floated gently back down to Veer's courtyard, Grandma smiled warmly. Every night after that, the brightest little star winked down specially at Veer.",
+      "textHi": "जब पतंग धीरे से वापस आँगन में उतरी, तो दादी प्यार से मुस्कुरा उठीं। उसके बाद हर रात वह सबसे चमकीला तारा खास तौर पर वीर को देखकर टिमटिमाता था।",
+      "textHinglish": "Jab patang dheere se wapas aangan mein utri, toh dadi pyaar se muskura uthin. Uske baad har raat woh sabse chamkeela taara khaas taur par Veer ko dekhkar timtimaata tha."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Where did the falling star land?",
+      "questionHi": "टूटता हुआ तारा कहाँ आ गिरा था?",
+      "optionsEn": ["In Grandma's garden well", "On a rooftop chimney", "Inside a teacup"],
+      "optionsHi": ["दादी के बगीचे के कुएँ में", "छत की चिमनी पर", "चाय के कप में"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who helped Veer figure out how to send the star back?",
+      "questionHi": "तारे को वापस भेजने का उपाय बताने में वीर की मदद किसने की?",
+      "optionsEn": ["Uday the snowy barn owl", "A sleepy frog", "A red squirrel"],
+      "optionsHi": ["उदय नाम के सफ़ेद उल्लू ने", "एक सोते मेंढक ने", "एक लाल गिलहरी ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What carried the little star back up into the sky?",
+      "questionHi": "नन्हे तारे को वापस आसमान में कौन ले गया?",
+      "optionsEn": ["Veer's giant colorful festival kite", "A hot-air balloon", "A paper boat"],
+      "optionsHi": ["वीर की बड़ी रंग-बिरंगी पतंग", "एक हॉट-एयर गुब्बारा", "कागज़ की नाव"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the star thank Veer every night afterward?",
+      "questionHi": "उसके बाद हर रात तारे ने वीर का धन्यवाद कैसे किया?",
+      "optionsEn": ["By winking brightly down at him", "By dropping snow", "By ringing a bell"],
+      "optionsHi": ["आसमान से खास तौर पर टिमटिमाकर", "बर्फ़ गिराकर", "घंटी बजाकर"],
+      "correctIndex": 0
+    }
+  ]
+}
