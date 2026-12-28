@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -288,6 +288,86 @@
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/jataka_golden_deer_banyan_grove/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/jataka_golden_deer_banyan_grove/story.json",
       "canOpen": false
+    },
+    {
+      "id": "panchatantra_heron_brave_crab",
+      "titleEn": "The Heron and the Brave Little Crab",
+      "titleHi": "बगुला और बहादुर केकड़ा",
+      "titleHinglish": "Bagula aur Bahaadur Kekda",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_heron_brave_crab/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_heron_brave_crab/story.json"
+    },
+    {
+      "id": "invention_kabirs_rooftop_windmill",
+      "titleEn": "Kabir’s Rooftop Windmill",
+      "titleHi": "कबीर की छत वाली पवनचक्की",
+      "titleHinglish": "Kabir ki Chhat Waali Pawanchakki",
+      "category": "Invention",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/invention_kabirs_rooftop_windmill/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/invention_kabirs_rooftop_windmill/story.json"
+    },
+    {
+      "id": "bedtime_cloud_boat_dreamland",
+      "titleEn": "The Cloud-Boat to Dreamland",
+      "titleHi": "सपनों के देश की बादल-नाव",
+      "titleHinglish": "Sapnon ke Desh ki Baadal-Naav",
+      "category": "Bedtime",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/bedtime_cloud_boat_dreamland/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/bedtime_cloud_boat_dreamland/story.json"
+    },
+    {
+      "id": "mystery_missing_temple_bell",
+      "titleEn": "The Mystery of the Missing Temple Bell",
+      "titleHi": "गायब मंदिर की घंटी का रहस्य",
+      "titleHinglish": "Gayab Mandir ki Ghanti ka Rahasya",
+      "category": "Mystery",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_missing_temple_bell/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_missing_temple_bell/story.json"
+    },
+    {
+      "id": "animal_nutty_winter_feast",
+      "titleEn": "Nutty Squirrel’s Winter Feast",
+      "titleHi": "नटखट गिलहरी की सर्दियों की दावत",
+      "titleHinglish": "Natkhat Gilhari ki Sardiyon ki Daawat",
+      "category": "Animals",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_nutty_winter_feast/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_nutty_winter_feast/story.json"
     }
   ]
 }

@@ -1,0 +1,137 @@
+{
+  "id": "invention_kabirs_rooftop_windmill",
+  "category": "Invention",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "Kabir’s Rooftop Windmill",
+  "titleHi": "कबीर की छत वाली पवनचक्की",
+  "titleHinglish": "Kabir ki Chhat Waali Pawanchakki",
+  "moralEn": "With curiosity and hard work, even simple scrap parts can solve big everyday problems.",
+  "moralHi": "जिज्ञासा और मेहनत से मामूली बेकार चीज़ों से भी बड़ी समस्याओं का हल निकाला जा सकता है।",
+  "moralHinglish": "Jigyaasa aur mehnat se maamooli bekaar cheezon se bhi badi samasyaon ka hal nikaala ja sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a breezy hilltop town lived ten-year-old Kabir, who loved taking old toys apart to see how they worked. Every hot summer evening, power cuts left his lane dark and quiet.",
+      "textHi": "एक हवादार पहाड़ी कस्बे में दस साल का कबीर रहता था, जिसे पुराने खिलौने खोलकर देखना बहुत पसंद था। हर गर्म शाम बिजली जाने से उसकी गली में अंधेरा छा जाता था।",
+      "textHinglish": "Ek hawaadaar pahaadi kasbe mein das saal ka Kabir rehta tha, jise puraane khilaune kholkar dekhna bahut pasand tha. Har garm shaam bijli jaane se uski gali mein andhera chha jaata tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One evening, as Kabir fanned himself on the rooftop, a strong cool breeze rattled his paper pinwheel, spinning it faster and faster. 'Wait a second!' Kabir's eyes lit up. 'Wind has real power!'",
+      "textHi": "एक शाम छत पर हवा खाते हुए तेज़ हवा ने कबीर की कागज़ की फिरकी को तेज़ी से घुमा दिया। 'रुको!' कबीर की आँखें चमक उठीं। 'हवा में तो बहुत ताकत होती है!'",
+      "textHinglish": "Ek shaam chhat par hawa khaate hue tez hawa ne Kabir ki kaagaz ki phirki ko tezi se ghuma diya. 'Ruko!' Kabir ki aankhein chamak uthin. 'Hawa mein toh bahut taakat hoti hai!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Next morning, Kabir visited Uncle Harish's cycle repair shop. With Uncle's help, he collected a rusty bicycle wheel, an old dynamo light generator, curved tin strips, and sturdy bamboo poles.",
+      "textHi": "अगली सुबह कबीर हरीश चाचा की साइकिल दुकान पर गया। चाचा की मदद से उसने एक पुराना साइकिल का पहिया, डायनमो, टिन की पत्तियाँ और मज़बूत बाँस इकट्ठा किए।",
+      "textHinglish": "Agli subah Kabir Harish Chacha ki cycle dukaan par gaya. Chacha ki madad se usne ek purana cycle ka pahiya, dynamo, tin ki pattiyan aur mazboot baans ikattha kiye."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "All afternoon on the terrace, Kabir sketched and bolted the curved tin blades onto the bicycle wheel spokes. His little sister Sana held the flashlight and handed him bolts and tape.",
+      "textHi": "पूरी दोपहर छत पर कबीर ने साइकिल के पहिये पर टिन के ब्लेड जोड़े। उसकी छोटी बहन सना ने औज़ार और टेप पकड़ाकर उसकी पूरी मदद की।",
+      "textHinglish": "Poori dopahar chhat par Kabir ne cycle ke pahiye par tin ke blade jode. Uski chhoti behen Sana ne auzaar aur tape pakdaakar uski poori madad ki."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "They mounted the wheel onto a tall bamboo stand and connected the bicycle dynamo wire to an old rechargeable battery and LED bulb. At dusk, when the power went out—they waited for the wind!",
+      "textHi": "उन्होंने पहिये को ऊँचे बाँस पर लगाया और डायनमो का तार एक पुरानी बैटरी व बल्ब से जोड़ा। शाम को जब बिजली गई—तो दोनों हवा चलने का इंतज़ार करने लगे!",
+      "textHinglish": "Unhone pahiye ko oonche baans par lagaya aur dynamo ka taar ek puraani battery wa bulb se joda. Shaam ko jab bijli gayi—toh dono hawa chalne ka intezaar karne lage!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "WHOOSH! A steady evening breeze swept over the terrace. The tin blades caught the air, spinning the bicycle wheel smoothly—and CLICK! A warm golden LED bulb glowed brightly above their study table!",
+      "textHi": "फुर्र! छत पर ठंडी शाम की हवा चली। टिन के ब्लेड घूमने लगे, साइकिल का पहिया तेज़ चला—और टिक! उनके पढ़ने की मेज़ के ऊपर सुनहरा बल्ब जगमगा उठा!",
+      "textHinglish": "Phurr! Chhat par thandi shaam ki hawa chali. Tin ke blade ghoomne lage, cycle ka pahiya tez chala—aur tik! Unke padhne ki mez ke upar sunahra bulb jagmaga utha!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Neighbors hurried up the stairs in amazement! Kabir happily explained how the spinning blades turned the dynamo to make clean, smoke-free electricity from pure wind.",
+      "textHi": "पड़ोसी हैरानी से छत पर दौड़े आए! कबीर ने सबको समझाया कि कैसे घूमते ब्लेड डायनमो को चलाकर बिना धुएँ के साफ़ बिजली बनाते हैं।",
+      "textHinglish": "Padosi hairaani se chhat par daude aaye! Kabir ne sabko samjhaya ki kaise ghoomte blade dynamo ko chalaakar bina dhuein ke saaf bijli banaate hain."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Soon, three more rooftops in Kabir's lane had spinning bicycle windmills! Children read their books under warm wind-lit bulbs while the evening breeze sang above them.",
+      "textHi": "जल्द ही गली की तीन और छतों पर पवनचक्कियाँ घूमने लगीं! बच्चे हवा से जलने वाले बल्बों की रोशनी में खुशी-खुशी किताबें पढ़ने लगे।",
+      "textHinglish": "Jald hi gali ki teen aur chhaton par pawanchakkiyan ghoomne lagin! Bacche hawa se jalne waale bulbon ki roshni mein khushi-khushi kitaabein padhne lage."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What gave Kabir the idea to build a windmill?",
+      "questionHi": "कबीर को पवनचक्की बनाने का विचार किस चीज़ से आया?",
+      "optionsEn": ["A paper pinwheel spinning fast in the breeze", "A waterfall", "A toy train"],
+      "optionsHi": ["हवा में तेज़ घूमती कागज़ की फिरकी से", "झरने से", "खिलौना रेलगाड़ी से"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What parts did Kabir use from Uncle Harish's shop?",
+      "questionHi": "कबीर ने हरीश चाचा की दुकान से क्या सामान लिया?",
+      "optionsEn": ["An old bicycle wheel, dynamo, and tin strips", "Bricks and paint", "Plastic bottles"],
+      "optionsHi": ["साइकिल का पहिया, डायनमो और टिन की पत्तियाँ", "ईंट और रंग", "प्लास्टिक की बोतलें"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who helped Kabir bolt the blades together on the terrace?",
+      "questionHi": "छत पर पवनचक्की जोड़ने में कबीर की मदद किसने की?",
+      "optionsEn": ["His little sister Sana", "A stray cat", "His school principal"],
+      "optionsHi": ["उसकी छोटी बहन सना ने", "एक बिल्ली ने", "स्कूल के प्रधानाचार्य ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did the rooftop windmill power?",
+      "questionHi": "छत की पवनचक्की से क्या जल उठा?",
+      "optionsEn": ["A bright LED bulb over their study table", "A giant fountain", "A television tower"],
+      "optionsHi": ["पढ़ने की मेज़ के ऊपर एक चमकता बल्ब", "एक बड़ा फव्वारा", "एक टीवी टावर"],
+      "correctIndex": 0
+    }
+  ]
+}

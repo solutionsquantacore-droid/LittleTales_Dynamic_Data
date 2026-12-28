@@ -1,0 +1,137 @@
+{
+  "id": "mystery_missing_temple_bell",
+  "category": "Mystery",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "canOpen": false,
+  "titleEn": "The Mystery of the Missing Temple Bell",
+  "titleHi": "गायब मंदिर की घंटी का रहस्य",
+  "titleHinglish": "Gayab Mandir ki Ghanti ka Rahasya",
+  "moralEn": "Careful observation and following small clues help us solve any mystery kindly.",
+  "moralHi": "ध्यान से देखने और छोटे-छोटे सुरागों का पीछा करने से कोई भी रहस्य प्यार से सुलझ जाता है।",
+  "moralHinglish": "Dhyaan se dekhne aur chhote-chhote suraagon ka peechha karne se koi bhi rahasya pyaar se sulajh jaata hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Early on the morning of the annual village fair, the hilltop temple's gleaming bronze bell had vanished! Without its cheerful chime, the fair couldn't begin.",
+      "textHi": "गाँव के सालाना मेले की सुबह पहाड़ी वाले मंदिर की चमकती पीतल की घंटी अचानक गायब हो गई! उसकी मधुर आवाज़ के बिना मेला शुरू नहीं हो सकता था।",
+      "textHinglish": "Gaanv ke saalaana mele ki subah pahaadi waale mandir ki chamakti peetal ki ghanti achanak gayab ho gayi! Uski madhur aawaaz ke bina mela shuru nahin ho sakta tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Best friends Rohan and Tara grabbed their detective notebook and hurried up the stone steps. 'Look!' said Tara, pointing beneath the empty arch. 'A trail of orange marigold petals and sweet laddu crumbs!'",
+      "textHi": "पक्के दोस्त रोहन और तारा अपनी जासूसी डायरी लेकर सीढ़ियाँ चढ़े। 'देखो!' तारा ने खाली मेहराब के नीचे इशारा किया। 'गेंदे की पंखुड़ियाँ और मीठे लड्डू के टुकड़े!'",
+      "textHinglish": "Pakke dost Rohan aur Tara apni jasoosi diary lekar seedhiyan chadhe. 'Dekho!' Tara ne khaali mehraab ke neeche ishaara kiya. 'Gende ki pankhudiyan aur meethe laddu ke tukde!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Rohan crouched down with a big smile. 'And look at these tiny hand-shaped prints in the dust—not shoes, not paws... monkey footprints leading straight into the mango grove!'",
+      "textHi": "रोहन ने झुककर मुस्कुराते हुए कहा, 'और धूल में ये छोटे हाथों जैसे निशान देखो—ये जूतों के नहीं, बल्कि बंदर के पैरों के निशान हैं जो सीधे आम के बाग़ में जा रहे हैं!'",
+      "textHinglish": "Rohan ne jhukkar muskuraate hue kaha, 'Aur dhool mein yeh chhote haathon jaise nishaan dekho—yeh jooton ke nahin, balki bandar ke pairon ke nishaan hain jo seedhe aam ke baag mein ja rahe hain!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "They followed the marigold trail deeper among tall mango trees. Suddenly, from high above came a soft 'TING-TONG!' followed by playful giggling chitters!",
+      "textHi": "वे गेंदे के फूलों के निशान के पीछे आम के घने पेड़ों के बीच गए। अचानक ऊपर से धीमी 'टन-टन!' की आवाज़ और शरारती खिलखिलाहट सुनाई दी!",
+      "textHinglish": "Weh gende ke phoolon ke nishaan ke peeche aam ke ghane pedon ke beech gaye. Achanak upar se dheemi 'Tan-Tan!' ki aawaaz aur sharaarati khilkhilaahat sunaai di!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Looking up, they burst out laughing! Three baby monkeys had hung the shiny bronze bell on a low banyan branch and were taking turns ringing it like a musical swing!",
+      "textHi": "ऊपर देखते ही दोनों हँस पड़े! तीन नन्हे बंदरों ने चमकती पीतल की घंटी को बरगद की नीची डाली पर लटका दिया था और बारी-बारी से उसे झूले की तरह बजा रहे थे!",
+      "textHinglish": "Upar dekhte hi dono hans pade! Teen nanhe bandaron ne chamakti peetal ki ghanti ko bargad ki neechi daali par latka diya tha aur baari-baari se use jhoole ki tarah baja rahe the!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Tara pulled two ripe yellow bananas and sweet laddus from her bag. 'Hey little friends,' she smiled gently, 'let's trade! You get yummy treats, and we borrow the bell back!'",
+      "textHi": "तारा ने अपने बैग से दो पके पीले केले और मीठे लड्डू निकाले। 'प्यारे दोस्तों,' उसने प्यार से कहा, 'चलो अदला-बदली करें! तुम मीठे फल खाओ, और घंटी हमें लौटा दो!'",
+      "textHinglish": "Tara ne apne bag se do pake peele kele aur meethe laddu nikaale. 'Pyaare doston,' usne pyaar se kaha, 'Chalo adla-badli karein! Tum meethe phal khaao, aur ghanti humein lauta do!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Delighted, the monkeys munched the bananas and carefully lowered the bronze bell down to Rohan. Together, the kids carried it proudly back up to the temple arch.",
+      "textHi": "खुश होकर बंदरों ने केले खाए और घंटी को सावधानी से नीचे रोहन को सौंप दिया। दोनों बच्चे गर्व से घंटी को वापस मंदिर ले आए।",
+      "textHinglish": "Khush hokar bandaron ne kele khaaye aur ghanti ko saavdhaani se neeche Rohan ko saump diya. Dono bacche garv se ghanti ko wapas mandir le aaye."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "DING-DONG! As the bronze bell rang across the sunny valley, the village fair burst into color, music, and cheers—and the priest gave Rohan and Tara a basket of treats for their cleverness!",
+      "textHi": "टन-टन! जैसे ही घंटी की गूँज पूरी घाटी में फैली, गाँव का मेला रंग, संगीत और खुशियों से गूँज उठा—और पुजारी जी ने रोहन और तारा को इनाम में मिठाई की टोकरी दी!",
+      "textHinglish": "Tan-Tan! Jaise hi ghanti ki goonj poori ghaati mein phaili, gaanv ka mela rang, sangeet aur khushiyon se goonj utha—aur pujaari ji ne Rohan aur Tara ko inaam mein mithaai ki tokri di!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What clues did Rohan and Tara find under the temple arch?",
+      "questionHi": "रोहन और तारा को मंदिर के नीचे क्या सुराग मिले?",
+      "optionsEn": ["Marigold petals, laddu crumbs, and monkey footprints", "Snowy boots", "Blue paint drops"],
+      "optionsHi": ["गेंदे की पंखुड़ियाँ, लड्डू के टुकड़े और बंदर के निशान", "बर्फीले जूते", "नीले रंग की बूँदें"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who had taken the bronze temple bell?",
+      "questionHi": "मंदिर की पीतल की घंटी कौन ले गया था?",
+      "optionsEn": ["Three playful baby monkeys", "A sleepy bear", "The village postman"],
+      "optionsHi": ["तीन शरारती नन्हे बंदर", "एक सोता भालू", "गाँव का डाकिया"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Tara convince the monkeys to give the bell back?",
+      "questionHi": "तारा ने बंदरों से घंटी वापस कैसे ली?",
+      "optionsEn": ["By trading ripe bananas and laddus kindly", "By throwing stones", "By shouting loudly"],
+      "optionsHi": ["प्यार से पके केले और लड्डू देकर", "पत्थर फेंककर", "ज़ोर से चिल्लाकर"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened when the bell was hung back in the temple?",
+      "questionHi": "घंटी वापस मंदिर में लगाने पर क्या हुआ?",
+      "optionsEn": ["The village fair began joyfully", "It started raining", "Everyone went home"],
+      "optionsHi": ["गाँव का मेला खुशी से शुरू हो गया", "बारिश होने लगी", "सब घर चले गए"],
+      "correctIndex": 0
+    }
+  ]
+}

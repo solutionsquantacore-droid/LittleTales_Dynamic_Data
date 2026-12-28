@@ -1,0 +1,137 @@
+{
+  "id": "panchatantra_heron_brave_crab",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Heron and the Brave Little Crab",
+  "titleHi": "बगुला और बहादुर केकड़ा",
+  "titleHinglish": "Bagula aur Bahaadur Kekda",
+  "moralEn": "Cleverness and courage can protect you from sweet-talking tricksters.",
+  "moralHi": "समझदारी और साहस मीठी बातें करने वाले धोखेबाजों से हमारी रक्षा करते हैं।",
+  "moralHinglish": "Samajhdaari aur saahas meethi baatein karne waale dhokhebaazon se hamaari raksha karte hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a sparkling lotus pond lived dozens of colorful fish, playful frogs, and a sharp-eyed little red crab named Kalu. On the grassy bank stood a tall white heron.",
+      "textHi": "एक चमकते कमल तालाब में कई रंग-बिरंगी मछलियाँ, शरारती मेंढक और कालू नाम का एक समझदार लाल केकड़ा रहते थे। किनारे पर एक लंबा सफ़ेद बगुला खड़ा रहता था।",
+      "textHinglish": "Ek chamakte kamal talaab mein kai rang-birangi machhliyan, sharaarati mendhak aur Kaalu naam ka ek samajhdaar laal kekda rehte the. Kinaare par ek lamba safed bagula khada rehta tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "The heron had grown lazy and didn't want to fish anymore. So he made a sly plan! Standing on one leg with fake tears, he sighed loudly: 'Oh dear! Poor little fish!'",
+      "textHi": "बगुला बहुत आलसी हो गया था और अब मेहनत से मछली नहीं पकड़ना चाहता था। उसने एक चालाक योजना बनाई! झूठे आँसू बहाते हुए वह बोला, 'हाय बेचारे तालाब के जीवों!'",
+      "textHinglish": "Bagula bahut aalsi ho gaya tha aur ab mehnat se machhli nahin pakadna chahta tha. Usne ek chaalaak yojana banaai! Jhoothe aansoo bahaate hue woh bola, 'Haay bechaare talaab ke jeevon!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'I heard villagers say this pond will dry up soon!' lied the heron. 'Don't worry—I can carry you in my beak one by one to a huge, cool lake beyond the hills!'",
+      "textHi": "'मैंने सुना है कि गाँव वाले यह तालाब सुखाने वाले हैं!' बगुले ने झूठ बोला। 'चिंता मत करो—मैं तुम्हें एक-एक करके पहाड़ी के पार एक बड़ी झील में ले चलूँगा!'",
+      "textHinglish": "'Maine suna hai ki gaanv waale yeh talaab sukhaane waale hain!' bagule ne jhooth bola. 'Chinta mat karo—main tumhein ek-ek karke pahaadi ke paar ek badi jheel mein le chaloonga!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "The trusting fish believed him. Each morning, the heron carried a fish high into the sky—but instead of flying to any lake, he landed on a flat gray rock and ate his lunch!",
+      "textHi": "भोली मछलियों ने उस पर भरोसा कर लिया। हर सुबह बगुला एक मछली को चोंच में दबाकर उड़ता—पर झील के बजाय वह एक चट्टान पर बैठकर उसे खा जाता!",
+      "textHinglish": "Bholi machhliyon ne us par bharosa kar liya. Har subah bagula ek machhli ko chonch mein dabaakar udta—par jheel ke bajaay woh ek chattan par baithkar use kha jaata!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "One day, Kalu the little crab grew suspicious because no fish ever sent back a message. 'Take me next, Uncle Heron!' said Kalu, climbing carefully onto the heron's long neck.",
+      "textHi": "एक दिन नन्हे केकड़े कालू को शक हुआ क्योंकि कोई भी मछली वापस संदेश नहीं भेजती थी। 'अगली बारी मेरी, बगुला चाचा!' कालू ने उसकी लंबी गर्दन पर चढ़ते हुए कहा।",
+      "textHinglish": "Ek din nanhe kekde Kaalu ko shak hua kyonki koi bhi machhli wapas sandesh nahin bhejti thi. 'Agli baari meri, Bagula Chacha!' Kaalu ne uski lambi gardan par chadhte hue kaha."
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Flying high over the hills, Kalu looked down—there was no lake! Only a bare gray rock littered with fish scales! 'Aha!' thought Kalu. 'So that was his wicked trick!'",
+      "textHi": "पहाड़ियों के ऊपर उड़ते हुए कालू ने नीचे देखा—वहाँ कोई झील नहीं थी! सिर्फ़ एक सूखी चट्टान थी जहाँ मछलियों के काँटे पड़े थे! कालू तुरंत उसकी चाल समझ गया।",
+      "textHinglish": "Pahaadiyon ke upar udte hue Kaalu ne neeche dekha—wahan koi jheel nahin thi! Sirf ek sookhi chattan thi jahan machhliyon ke kaante pade the! Kaalu turant uski chaal samajh gaya."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Before the heron could land, brave Kalu gripped the heron's neck gently with his strong pincers! 'Turn around right now and take me back to Lotus Pond!' ordered Kalu firmly.",
+      "textHi": "बगुले के उतरने से पहले ही बहादुर कालू ने अपने मज़बूत पंजों से उसकी गर्दन पकड़ ली! 'अभी मुड़ो और मुझे वापस कमल तालाब ले चलो!' कालू ने कड़क आवाज़ में कहा।",
+      "textHinglish": "Bagule ke utarne se pehle hi bahaadur Kaalu ne apne mazboot panjon se uski gardan pakad li! 'Abhi mudo aur mujhe wapas Kamal Talaab le chalo!' Kaalu ne kadak aawaaz mein kaha."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Scared, the heron flew straight back and splashed down near the shore before flying away for good! Kalu warned all the fish, and Lotus Pond stayed safe forever.",
+      "textHi": "डर के मारे बगुला सीधे तालाब के किनारे लौट आया और हमेशा के लिए भाग गया! कालू ने सभी मछलियों को सच बताया, और कमल तालाब हमेशा के लिए सुरक्षित हो गया।",
+      "textHinglish": "Dar ke maare bagula seedhe talaab ke kinaare laut aaya aur hamesha ke liye bhaag gaya! Kaalu ne sabhi machhliyon ko sach bataya, aur Kamal Talaab hamesha ke liye surakshit ho gaya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What lie did the heron tell the pond animals?",
+      "questionHi": "बगुले ने तालाब के जीवों से क्या झूठ बोला?",
+      "optionsEn": ["That the pond would dry up soon", "That it would snow tomorrow", "That a whale was coming"],
+      "optionsHi": ["कि तालाब जल्द सूखने वाला है", "कि कल बर्फ़ गिरेगी", "कि एक व्हेल आ रही है"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why did Kalu the crab become suspicious?",
+      "questionHi": "केकड़े कालू को शक क्यों हुआ?",
+      "optionsEn": ["No fish ever sent back a message", "The heron wore a hat", "The water turned pink"],
+      "optionsHi": ["कोई भी मछली वापस संदेश नहीं भेजती थी", "बगुले ने टोपी पहनी थी", "पानी गुलाबी हो गया था"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Kalu spot from the sky instead of a lake?",
+      "questionHi": "आसमान से कालू ने झील की जगह क्या देखा?",
+      "optionsEn": ["A bare gray rock with fish scales", "A shiny palace", "A forest of mangoes"],
+      "optionsHi": ["एक सूखी चट्टान जिस पर मछलियों के काँटे थे", "एक चमकता महल", "आम का जंगल"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Kalu make the heron return to Lotus Pond?",
+      "questionHi": "कालू ने बगुले को वापस तालाब लाने के लिए मजबूर कैसे किया?",
+      "optionsEn": ["By gripping the heron's neck with his pincers", "By singing a loud song", "By splashing water"],
+      "optionsHi": ["अपने मज़बूत पंजों से बगुले की गर्दन पकड़कर", "ज़ोर से गाना गाकर", "पानी उछालकर"],
+      "correctIndex": 0
+    }
+  ]
+}

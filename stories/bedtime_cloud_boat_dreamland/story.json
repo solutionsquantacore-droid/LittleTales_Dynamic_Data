@@ -1,0 +1,137 @@
+{
+  "id": "bedtime_cloud_boat_dreamland",
+  "category": "Bedtime",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Cloud-Boat to Dreamland",
+  "titleHi": "सपनों के देश की बादल-नाव",
+  "titleHinglish": "Sapnon ke Desh ki Baadal-Naav",
+  "moralEn": "A peaceful heart and gentle imagination turn every night into sweet dreams.",
+  "moralHi": "शांत मन और प्यारी कल्पना हर रात को मीठे सपनों से भर देती है।",
+  "moralHinglish": "Shaant man aur pyaari kalpana har raat ko meethe sapnon se bhar deti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Night had tucked the town into bed, yet little Ananya lay wide awake under her soft sky-blue blanket. Even after counting twenty sheep, sleep felt far away.",
+      "textHi": "रात ने पूरे शहर को सुला दिया था, पर नन्ही अनन्या अपने मुलायम नीले कंबल में अभी भी जाग रही थी। बीस भेड़ें गिनने के बाद भी उसे नींद नहीं आ रही थी।",
+      "textHinglish": "Raat ne poore shehar ko sula diya tha, par nanhi Ananya apne mulaayam neele kambal mein abhi bhi jaag rahi thi. Bees bhedein ginne ke baad bhi use neend nahin aa rahi thi."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Suddenly, a soft silver breeze rustled her curtains. Her cozy blue blanket puffed up gently like cotton—folding itself into a glowing, pillow-lined Cloud-Boat!",
+      "textHi": "अचानक एक धीमी चाँदनी हवा ने पर्दे हिलाए। उसका मुलायम नीला कंबल रुई की तरह फूल गया—और तकियों से सजी एक चमकती बादल-नाव बन गया!",
+      "textHinglish": "Achanak ek dheemi chaandni hawa ne parde hilaaye. Uska mulaayam neela kambal rui ki tarah phool gaya—aur takiyon se saji ek chamakti baadal-naav ban gaya!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "With a whisper-soft swoosh, the Cloud-Boat floated out through the open window into the velvety purple sky, rocking gently like a cradle on calm starlight waves.",
+      "textHi": "एक मीठी सरसराहट के साथ बादल-नाव खुली खिड़की से बाहर बैंगनी आसमान में तैरने लगी, जैसे तारों की शांत लहरों पर कोई झूला झूल रहा हो।",
+      "textHinglish": "Ek meethi sarsaraahat ke saath baadal-naav khuli khidki se baahar baingani aasmaan mein tairne lagi, jaise taaron ki shaant lehron par koi jhoola jhool raha ho."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "First they drifted past a cluster of sleepy golden fireflies humming a slow lullaby. One tiny firefly yawned so big that Ananya couldn't help yawning softly too!",
+      "textHi": "सबसे पहले वे धीमी लोरी गुनगुनाते सोते हुए सुनहरे जुगनुओं के पास से गुज़रे। एक छोटे जुगनू ने इतनी प्यारी जम्हाई ली कि अनन्या को भी हल्की जम्हाई आ गई!",
+      "textHinglish": "Sabse pehle weh dheemi lori gungunaate sote hue sunahre jugnuon ke paas se guzre. Ek chhote jugnu ne itni pyaari jamhaai li ki Ananya ko bhi halki jamhaai aa gayi!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Next, the boat glided past fluffy lavender moon-hills where little silver stars were tucking themselves into cloud-beds. 'Goodnight, stars!' whispered Ananya, her eyelids growing heavy.",
+      "textHi": "आगे नाव मखमली चाँद की पहाड़ियों के पास पहुँची, जहाँ नन्हे चाँदी के तारे बादलों के बिस्तर में सो रहे थे। 'शुभ रात्रि तारों!' अनन्या धीमे से बोली।",
+      "textHinglish": "Aage naav makhmali chaand ki pahadiyon ke paas pahunchi, jahan nanhe chaandi ke taare baadalon ke bistar mein so rahe the. 'Shubh raatri taaron!' Ananya dheeme se boli."
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Soon they reached the Quiet Harbor of Dreamland, where a gentle crescent Moon played a soft harp made of silver moonbeams.",
+      "textHi": "जल्द ही वे सपनों के देश के शांत बंदरगाह पहुँचे, जहाँ एक प्यारा अर्धचंद्र चाँदी की किरणों से बनी वीणा पर मीठी धुन बजा रहा था।",
+      "textHinglish": "Jald hi weh sapnon ke desh ke shaant bandargaah pahunche, jahan ek pyaara ardhachandra chaandi ki kirnon se bani veena par meethi dhun baja raha tha."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "The Cloud-Boat sailed smoothly back toward Ananya's bedroom window, carrying a pocketful of warm peaceful dreams and the Moon's gentle lullaby.",
+      "textHi": "बादल-नाव मीठे सपनों और चाँद की मधुर लोरी के साथ धीरे-धीरे वापस अनन्या के कमरे की खिड़की की ओर लौट आई।",
+      "textHinglish": "Baadal-naav meethe sapnon aur chaand ki madhur lori ke saath dheere-dheere wapas Ananya ke kamre ki khidki ki or laut aayi."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Wrapped snugly in her soft blue blanket once more, Ananya smiled peacefully and drifted into the sweetest sleep until morning.",
+      "textHi": "अपने मुलायम नीले कंबल में फिर से लिपटी हुई अनन्या प्यार से मुस्कुराई और सुबह तक सबसे मीठी नींद में सो गई।",
+      "textHinglish": "Apne mulaayam neele kambal mein phir se lipti hui Ananya pyaar se muskuraai aur subah tak sabse meethi neend mein so gayi."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Ananya's blue blanket turn into?",
+      "questionHi": "अनन्या का नीला कंबल किस चीज़ में बदल गया?",
+      "optionsEn": ["A glowing Cloud-Boat", "A fast racecar", "A tall treehouse"],
+      "optionsHi": ["एक चमकती बादल-नाव में", "एक तेज़ कार में", "एक ऊँचे ट्रीहाउस में"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who was humming a slow lullaby in the night sky?",
+      "questionHi": "रात के आसमान में धीमी लोरी कौन गुनगुना रहा था?",
+      "optionsEn": ["Sleepy golden fireflies", "Loud thunderclouds", "Buzzing bees"],
+      "optionsHi": ["सोते हुए सुनहरे जुगनू", "तेज़ गरजते बादल", "भिनभिनाती मधुमक्खियाँ"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What was the crescent Moon playing in Dreamland?",
+      "questionHi": "सपनों के देश में अर्धचंद्र क्या बजा रहा था?",
+      "optionsEn": ["A soft harp made of moonbeams", "A big brass drum", "A loud trumpet"],
+      "optionsHi": ["चाँदनी किरणों से बनी वीणा", "एक बड़ा ढोल", "एक तेज़ तुरही"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Ananya's journey end?",
+      "questionHi": "अनन्या की यात्रा का अंत कैसे हुआ?",
+      "optionsEn": ["She drifted into a peaceful sleep in her bed", "She stayed awake all night", "She went to school"],
+      "optionsHi": ["वह अपने बिस्तर में मीठी नींद सो गई", "वह सारी रात जागती रही", "वह स्कूल चली गई"],
+      "correctIndex": 0
+    }
+  ]
+}

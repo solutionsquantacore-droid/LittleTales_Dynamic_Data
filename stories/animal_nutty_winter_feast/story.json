@@ -1,0 +1,137 @@
+{
+  "id": "animal_nutty_winter_feast",
+  "category": "Animals",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "Nutty Squirrel’s Winter Feast",
+  "titleHi": "नटखट गिलहरी की सर्दियों की दावत",
+  "titleHinglish": "Natkhat Gilhari ki Sardiyon ki Daawat",
+  "moralEn": "Preparing ahead is wise, and sharing what we have makes everyone warm and happy.",
+  "moralHi": "पहले से तैयारी करना समझदारी है, और जो हमारे पास है उसे बाँटने से सबके दिल खुश रहते हैं।",
+  "moralHinglish": "Pehle se taiyaari karna samajhdaari hai, aur jo hamaare paas hai use baantne se sabke dil khush rehte hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "All through golden autumn, busy little Nutty Squirrel scampered through Oakwood Forest gathering shiny acorns, sweet berries, and crunchy pine nuts for his cozy tree pantry.",
+      "textHi": "पूरे सुनहरे पतझड़ के मौसम में नटखट गिलहरी जंगल में दौड़-दौड़कर अपने पेड़ वाले घर के लिए शाहबलूत, मीठे बेर और चिलगोज़े इकट्ठा करती रही।",
+      "textHinglish": "Poore sunahre patjhad ke mausam mein Natkhat Gilhari jangal mein daud-daudkar apne ped waale ghar ke liye shahbaloot, meethe ber aur chilgoze ikattha karti rahi."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Nearby, Benny Rabbit and Holly Hedgehog spent every sunny afternoon chasing butterflies and napping in warm clover. 'Plenty of time before winter!' laughed Benny.",
+      "textHi": "पास ही बेनी खरगोश और हॉली साही हर धूप वाली दोपहर तितलियों के पीछे भागते और घास में सोते रहते। 'सर्दी आने में अभी बहुत समय है!' बेनी हँसकर कहता।",
+      "textHinglish": "Paas hi Benny khargosh aur Holly saahi har dhoop waali dopahar titliyon ke peeche bhaagte aur ghaas mein sote rehte. 'Sardi aane mein abhi bahut samay hai!' Benny hanskar kehta."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Then one morning, an early snowstorm arrived overnight! Thick white snow blanketed the forest floor, burying every berry bush and fallen nut.",
+      "textHi": "तभी एक सुबह अचानक रातों-रात बर्फीला तूफ़ान आ गया! सफ़ेद बर्फ़ की मोटी चादर ने पूरे जंगल को ढक लिया और सारे बेर व मेवे बर्फ़ में दब गए।",
+      "textHinglish": "Tabhi ek subah achanak raaton-raat barfeela toofan aa gaya! Safed barf ki moti chaadar ne poore jangal ko dhak liya aur saare ber wa mewe barf mein dab gaye."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Inside his warm oak hollow, Nutty sipped hot acorn soup by a glowing lantern. Suddenly—KNOCK, KNOCK! Outside stood shivering Benny Rabbit and Holly Hedgehog.",
+      "textHi": "अपने गरम पेड़ के घर में नटखट गरम सूप पी रहा था। तभी—खट, खट! दरवाज़े पर ठिठुरते हुए बेनी खरगोश और हॉली साही खड़े थे।",
+      "textHinglish": "Apne garam ped ke ghar mein Natkhat garam soup pee raha tha. Tabhi—khat, khat! Darwaze par thithurte hue Benny khargosh aur Holly saahi khade the."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "'We're so sorry, Nutty,' shivered Holly softly. 'We played all autumn and didn't store enough food!' Nutty didn't scold them for a second—he opened his door wide!",
+      "textHi": "'हमें माफ़ कर दो नटखट,' हॉली धीमे से बोली। 'हम पूरे पतझड़ खेलते रहे और खाना नहीं जोड़ा!' नटखट ने एक पल भी डाँटा नहीं—उसने झट से दरवाज़ा खोल दिया!",
+      "textHinglish": "'Humein maaf kar do Natkhat,' Holly dheeme se boli. 'Hum poore patjhad khelte rahe aur khaana nahin joda!' Natkhat ne ek pal bhi daanta nahin—usne jhat se darwaza khol diya!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Nutty wrapped his friends in woolly scarves and set out bowls of toasted pine nuts, sweet dried berries, and steaming berry-acorn soup on his round wooden table.",
+      "textHi": "नटखट ने दोनों दोस्तों को ऊनी मफ़लर पहनाए और अपनी गोल लकड़ी की मेज़ पर भुने चिलगोज़े, मीठे सूखे बेर और गरमा-गरम सूप परोसा।",
+      "textHinglish": "Natkhat ne dono doston ko ooni muffler pehnaaye aur apni gol lakdi ki mez par bhune chilgoze, meethe sookhe ber aur garma-garam soup parosa."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Grateful, Benny and Holly helped tidy the shelves, sang cheerful winter songs, and promised to join Nutty every autumn to gather food together as a team!",
+      "textHi": "खुश होकर बेनी और हॉली ने अलमारियाँ सजाने में मदद की, प्यारे गीत गाए, और वादा किया कि अगले पतझड़ वे भी नटखट के साथ मिलकर खाना इकट्ठा करेंगे!",
+      "textHinglish": "Khush hokar Benny aur Holly ne almaariyan sajaane mein madad ki, pyaare geet gaaye, aur vaada kiya ki agle patjhad weh bhi Natkhat ke saath milkar khaana ikattha karenge!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Outside, gentle snowflakes danced under the silver moon. Inside the cozy oak tree, three best friends laughed warmly—proving that sharing makes even winter feel like spring.",
+      "textHi": "बाहर चाँदनी में हल्की बर्फ़ गिरती रही। अंदर गरम पेड़ के घर में तीनों दोस्त हँसते रहे—क्योंकि बाँटकर खाने से सर्दी भी वसंत जैसी लगती है।",
+      "textHinglish": "Baahar chaandni mein halki barf girti rahi. Andar garam ped ke ghar mein teeno dost hanste rahe—kyonki baantkar khaane se sardi bhi vasant jaisi lagti hai."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Nutty Squirrel do all through autumn?",
+      "questionHi": "नटखट गिलहरी ने पूरे पतझड़ में क्या किया?",
+      "optionsEn": ["Gathered acorns, berries, and pine nuts", "Slept all day", "Went swimming"],
+      "optionsHi": ["शाहबलूत, बेर और चिलगोज़े इकट्ठा किए", "सारा दिन सोती रही", "तैरने चली गई"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why didn't Benny Rabbit and Holly Hedgehog have food when snow fell?",
+      "questionHi": "बर्फ़ गिरने पर बेनी और हॉली के पास खाना क्यों नहीं था?",
+      "optionsEn": ["They played all autumn instead of storing food", "A bear took it", "They lost their basket"],
+      "optionsHi": ["वे पूरे पतझड़ खेलते रहे और खाना नहीं जोड़ा", "भालू ले गया", "टोकरी खो गई"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Nutty treat Benny and Holly when they knocked?",
+      "questionHi": "दरवाज़ा खटखटाने पर नटखट ने उनके साथ कैसा व्यवहार किया?",
+      "optionsEn": ["He welcomed them warmly and shared his feast", "He shut the door", "He scolded them harshly"],
+      "optionsHi": ["प्यार से अंदर बुलाया और अपनी दावत बाँटी", "दरवाज़ा बंद कर दिया", "बहुत डाँटा"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Benny and Holly promise for next autumn?",
+      "questionHi": "बेनी और हॉली ने अगले पतझड़ के लिए क्या वादा किया?",
+      "optionsEn": ["To gather food together with Nutty as a team", "To move to the desert", "To hibernate"],
+      "optionsHi": ["नटखट के साथ मिलकर खाना इकट्ठा करने का", "रेगिस्तान जाने का", "हमेशा सोने का"],
+      "correctIndex": 0
+    }
+  ]
+}
