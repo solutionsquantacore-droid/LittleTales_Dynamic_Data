@@ -128,5 +128,5 @@
   ],
   "moralAudioEnFile": "audio/en/moral.m4a",
   "moralAudioHiFile": "audio/hi/moral.m4a",
-  "canOpen": false
+  "canOpen": true
 }
