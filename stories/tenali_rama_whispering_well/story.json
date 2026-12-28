@@ -1,0 +1,136 @@
+{
+  "id": "tenali_rama_whispering_well",
+  "category": "Tenali Rama",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "titleEn": "Tenali Rama and the Whispering Well",
+  "titleHi": "तेनाली रामा और बोलने वाला कुआँ",
+  "titleHinglish": "Tenali Rama aur Bolne Wala Kuaan",
+  "moralEn": "Wise questioning and calm observation always uncover clever tricks.",
+  "moralHi": "समझदारी से सवाल पूछने और ध्यान से देखने से हर चालाकी पकड़ी जाती है।",
+  "moralHinglish": "Samajhdaari se sawaal poochhne aur dhyaan se dekhne se har chaalaaki pakdi jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Near the outskirts of Vijayanagar stood an old stone well that had been dry for years. Suddenly, rumors spread through the market that the well had become magical and could speak!",
+      "textHi": "विजयनगर के बाहर एक पुराना पत्थर का कुआँ था जो सालों से सूखा पड़ा था। अचानक बाज़ार में खबर फैली कि वह कुआँ जादुई हो गया है और बोलता है!",
+      "textHinglish": "Vijayanagar ke baahar ek purana patthar ka kuaan tha jo saalon se sookha pada tha. Achanak baazaar mein khabar phaili ki woh kuaan jaadui ho gaya hai aur bolta hai!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "A sly trader named Makhan stood beside the well wearing a glittering turban. 'Drop two silver coins inside,' he announced, 'and the Spirit of the Well will grant your wish!'",
+      "textHi": "माखन नाम का एक चालाक व्यापारी चमकदार पगड़ी पहनकर कुएँ के पास खड़ा था। उसने ऐलान किया, 'कुएँ में दो चाँदी के सिक्के डालो, और कुएँ की आत्मा तुम्हारी हर इच्छा पूरी करेगी!'",
+      "textHinglish": "Makhan naam ka ek chaalaak vyapari chamakdar pagdi pehankar kuein ke paas khada tha. Usne ailaan kiya, 'Kuein mein do chaandi ke sikke daalo, aur kuein ki aatma tumhari har iccha poori karegi!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Simple villagers dropped their hard-earned coins down the dark shaft. Immediately, a spooky echoing voice boomed from below: 'Your wish is heard! Come back next month!'",
+      "textHi": "भोले-भाले गाँव वाले अपनी मेहनत की कमाई के सिक्के कुएँ में डालने लगे। तुरंत नीचे से एक गूँजती हुई आवाज़ आती: 'तुम्हारी इच्छा सुन ली गई है! अगले महीने आना!'",
+      "textHinglish": "Bhole-bhaale gaanv waale apni mehnat ki kamaai ke sikke kuein mein daalne lage. Turant neeche se ek goonjti hui aawaaz aati: 'Tumhari iccha sun li gayi hai! Agle mahine aana!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "When Tenali Rama heard this, he stroked his chin and smiled. That afternoon, he disguised himself as a traveler, walked up to the well, and noticed fresh muddy footprints leading behind a thick bush nearby.",
+      "textHi": "जब तेनाली रामा ने यह सुना, तो वे मुस्कुराए। दोपहर को वे एक मुसाफ़िर का वेश बदलकर कुएँ के पास गए और देखा कि पास की झाड़ियों के पीछे मिट्टी के ताज़ा निशान जा रहे थे।",
+      "textHinglish": "Jab Tenali Rama ne yeh suna, toh weh muskuraaye. Dopahar ko weh ek musaafir ka vesh badalkar kuein ke paas gaye aur dekha ki paas ki jhaadiyon ke peeche mitti ke taaza nishaan ja rahe the."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Under the cover of night, Tenali Rama returned with two royal guards and a bright brass mirror. He spotted a secret dry tunnel behind the bushes—leading straight to the bottom of the well!",
+      "textHi": "रात के अंधेरे में तेनाली रामा दो सिपाहियों और एक चमकते पीतल के आईने के साथ लौटे। झाड़ियों के पीछे उन्हें एक गुप्त सुरंग मिली—जो सीधे कुएँ के तल तक जाती थी!",
+      "textHinglish": "Raat ke andhere mein Tenali Rama do sipahiyon aur ek chamakte peetal ke aaine ke saath laute. Jhaadiyon ke peeche unhein ek gupt surang mili—jo seedhe kuein ke tal tak jaati thi!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Next morning, Makhan gathered the crowd again. Tenali Rama stepped forward, dropped two pebbles instead of coins, and shouted loudly: 'Oh Spirit, tell us why Makhan's helper is sneezing down there!'",
+      "textHi": "अगली सुबह माखन ने फिर भीड़ इकट्ठा की। तेनाली रामा आगे बढ़े, सिक्कों की जगह दो कंकड़ गिराए और ज़ोर से बोले: 'हे आत्मा, बताओ कि नीचे तुम्हारा साथी छींक क्यों रहा है!'",
+      "textHinglish": "Agli subah Makhan ne phir bheed ikattha ki. Tenali Rama aage badhe, sikkon ki jagah do kankad giraaye aur zor se bole: 'He aatma, batao ki neeche tumhara saathi chheenk kyon raha hai!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Just then, Tenali Rama flashed the brass mirror down the well—and the guards brought Makhan's panicked helper out of the secret tunnel holding a velvet bag full of everyone's silver coins!",
+      "textHi": "तभी तेनाली रामा ने आईने से कुएँ में रोशनी चमकाई—और सिपाहियों ने गुप्त सुरंग से माखन के घबराए हुए साथी को बाहर निकाला, जिसके हाथ में गाँव वालों के सिक्कों से भरा थैला था!",
+      "textHinglish": "Tabhi Tenali Rama ne aaine se kuein mein roshni chamkaai—aur sipahiyon ne gupt surang se Makhan ke ghabraaye hue saathi ko baahar nikaala, jiske haath mein gaanv waalon ke sikkon se bhara thaila tha!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Makhan was caught red-handed! Every villager got their silver coins back, and King Krishnadevaraya cheered: 'Once again, Tenali Rama's sharp eyes saved the day!'",
+      "textHi": "माखन रंगे हाथों पकड़ा गया! हर गाँव वाले को उसके चाँदी के सिक्के वापस मिल गए, और राजा कृष्णदेवराय ने मुस्कुराकर कहा: 'एक बार फिर तेनाली रामा की सूझबूझ ने कमाल कर दिखाया!'",
+      "textHinglish": "Makhan range haathon pakda gaya! Har gaanv waale ko uske chaandi ke sikke wapas mil gaye, aur Raja Krishnadevaraya ne muskurakar kaha: 'Ek baar phir Tenali Rama ki soojhboojh ne kamaal kar dikhaya!'"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Makhan ask villagers to drop into the well?",
+      "questionHi": "माखन ने गाँव वालों से कुएँ में क्या डालने को कहा?",
+      "optionsEn": ["Two silver coins", "Fresh flowers", "Sweet mangoes"],
+      "optionsHi": ["दो चाँदी के सिक्के", "ताज़े फूल", "मीठे आम"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What clue did Tenali Rama notice near the bushes?",
+      "questionHi": "तेनाली रामा ने झाड़ियों के पास क्या सुराग देखा?",
+      "optionsEn": ["Fresh muddy footprints leading to a tunnel", "A pile of gold bricks", "A broken ladder"],
+      "optionsHi": ["सुरंग की ओर जाते ताज़ा मिट्टी के पैरों के निशान", "सोने की ईंटें", "टूटी हुई सीढ़ी"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Where was the 'Spirit of the Well' really hiding?",
+      "questionHi": "'कुएँ की आत्मा' असल में कहाँ छिपी थी?",
+      "optionsEn": ["At the bottom of the dry well via a secret tunnel", "Up in a coconut tree", "Inside the royal palace"],
+      "optionsHi": ["एक गुप्त सुरंग के ज़रिए सूखे कुएँ के नीचे", "नारियल के पेड़ पर", "शाही महल के अंदर"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened to the villagers' silver coins?",
+      "questionHi": "गाँव वालों के चाँदी के सिक्कों का क्या हुआ?",
+      "optionsEn": ["Every coin was returned safely", "They fell into the river", "Makhan kept them"],
+      "optionsHi": ["सभी सिक्के सुरक्षित वापस मिल गए", "वे नदी में गिर गए", "माखन ने रख लिए"],
+      "correctIndex": 0
+    }
+  ]
+}

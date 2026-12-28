@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -120,6 +120,81 @@
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/science_tinku_cardboard_rocket/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/science_tinku_cardboard_rocket/story.json"
+    },
+    {
+      "id": "fantasy_clockmakers_mechanical_bird",
+      "titleEn": "The Clockmaker’s Mechanical Bird",
+      "titleHi": "घड़ीसाज़ की जादुई चिड़िया",
+      "titleHinglish": "Ghadisaaz ki Jaadui Chidiya",
+      "category": "Fantasy",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_clockmakers_mechanical_bird/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_clockmakers_mechanical_bird/story.json"
+    },
+    {
+      "id": "animal_jungle_music_festival",
+      "titleEn": "The Great Jungle Music Festival",
+      "titleHi": "जंगल का महान संगीत उत्सव",
+      "titleHinglish": "Jangal ka Mahaan Sangeet Utsav",
+      "category": "Animals",
+      "lengthType": "long",
+      "ageRange": "3-8",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_jungle_music_festival/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_jungle_music_festival/story.json"
+    },
+    {
+      "id": "tenali_rama_whispering_well",
+      "titleEn": "Tenali Rama and the Whispering Well",
+      "titleHi": "तेनाली रामा और बोलने वाला कुआँ",
+      "titleHinglish": "Tenali Rama aur Bolne Wala Kuaan",
+      "category": "Tenali Rama",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/tenali_rama_whispering_well/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/tenali_rama_whispering_well/story.json"
+    },
+    {
+      "id": "ocean_aarav_coral_kingdom",
+      "titleEn": "Aarav’s Journey to the Coral Kingdom",
+      "titleHi": "आरव की मूंगा साम्राज्य की यात्रा",
+      "titleHinglish": "Aarav ki Moonga Saamrajya ki Yatra",
+      "category": "Ocean",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 8,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/ocean_aarav_coral_kingdom/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/ocean_aarav_coral_kingdom/story.json"
+    },
+    {
+      "id": "fantasy_girl_painted_seasons",
+      "titleEn": "The Girl Who Painted the Seasons",
+      "titleHi": "मौसमों को रंगने वाली लड़की",
+      "titleHinglish": "Mausamon ko Rangne Wali Ladki",
+      "category": "Fantasy",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_girl_painted_seasons/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_girl_painted_seasons/story.json"
     }
   ]
 }

@@ -1,0 +1,136 @@
+{
+  "id": "ocean_aarav_coral_kingdom",
+  "category": "Ocean",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 8,
+  "titleEn": "Aarav’s Journey to the Coral Kingdom",
+  "titleHi": "आरव की मूंगा साम्राज्य की यात्रा",
+  "titleHinglish": "Aarav ki Moonga Saamrajya ki Yatra",
+  "moralEn": "Even the smallest hands can help protect our oceans and every creature in them.",
+  "moralHi": "छोटे-छोटे हाथ भी हमारे समुद्र और उसके प्यारे जीवों की रक्षा करने में बड़ा योगदान दे सकते हैं।",
+  "moralHinglish": "Chhote-chhote haath bhi hamaare samudra aur uske pyaare jeevon ki raksha karne mein bada yogdaan de sakte hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "While walking along a sunny beach, Aarav discovered a shimmering pearl-pink seashell compass half-buried in the golden sand. When he held it up, the shell glowed with turquoise light!",
+      "textHi": "धूप भरे समुद्र तट पर टहलते हुए आरव को सुनहरी रेत में आधा दबा एक चमकता गुलाबी सीप वाला कंपास मिला। जैसे ही उसने उसे उठाया, सीप से नीली-हरी जादुई रोशनी निकली!",
+      "textHinglish": "Dhoop bhare samudra tat par tehalte hue Aarav ko sunahri ret mein aadha daba ek chamakta gulabi seep wala compass mila. Jaise hi usne use uthaya, seep se neeli-hari jaadui roshni nikli!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "WHOOSH! In a swirl of gentle seafoam, Aarav shrank to the size of a seahorse and found he could breathe effortlessly underwater! Beside him swam Tara, a cheerful baby sea turtle.",
+      "textHi": "फुर्र! समुद्री झाग के एक मधुर घेरे में आरव एक छोटे समुद्री घोड़े के आकार का हो गया और पानी के अंदर आसानी से साँस लेने लगा! उसके पास तारा नाम की एक प्यारी नन्ही कछुआ तैर रही थी।",
+      "textHinglish": "Phurr! Samudri jhaag ke ek madhur ghere mein Aarav ek chhote samudri ghode ke aakaar ka ho gaya aur paani ke andar aasaani se saans lene laga! Uske paas Tara naam ki ek pyaari nanhi kachhua tair rahi thi."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Thank goodness you came!' cried Tara. 'The Great Pearl of the Coral Kingdom rolled away during yesterday's current, and now our reef is losing its bright colors!'",
+      "textHi": "'अच्छा हुआ तुम आ गए!' तारा बोली। 'कल की तेज़ धारा में मूंगा साम्राज्य का महान मोती बह गया, और अब हमारी चट्टानों के सुंदर रंग फीके पड़ रहे हैं!'",
+      "textHinglish": "'Accha hua tum aa gaye!' Tara boli. 'Kal ki tez dhaara mein Moonga Saamrajya ka mahaan moti beh gaya, aur ab hamaari chattanon ke sundar rang pheeke pad rahe hain!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Following the seashell compass, Aarav and Tara glided through tall swaying kelp forests lit by glowing jellyfish. Friendly clownfish pointed them toward a quiet sunken wooden ship.",
+      "textHi": "सीप के कंपास का पीछा करते हुए आरव और तारा चमकती जेलीफ़िश से रोशन ऊँचे समुद्री जंगलों से गुज़रे। प्यारी छोटी मछलियों ने उन्हें एक पुराने डूबे हुए जहाज़ की तरफ़ रास्ता दिखाया।",
+      "textHinglish": "Seep ke compass ka peechha karte hue Aarav aur Tara chamakti jellyfish se roshan oonche samudri jangalon se guzre. Pyaari chhoti machhliyon ne unhein ek purane doobe hue jahaaz ki taraf rasta dikhaya."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Inside the sunken ship's cabin, they spotted the glowing Great Pearl—but an old tangled fishing net and plastic bottles blocked the doorway, trapping a shy little octopus!",
+      "textHi": "डूबे जहाज़ के केबिन में उन्हें चमकता हुआ महान मोती दिखा—पर दरवाज़े पर एक पुराना मछली पकड़ने का जाल और प्लास्टिक की बोतलें फंसी थीं, जिनमें एक छोटा ऑक्टोपस भी अटका था!",
+      "textHinglish": "Doobe jahaaz ke cabin mein unhein chamakta hua mahaan moti dikha—par darwaze par ek purana machhli pakadne ka jaal aur plastic ki botalein phansi thin, jinmein ek chhota octopus bhi atka tha!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Working together, Aarav carefully untied the knots while Tara nibbled the loose threads free. The grateful octopus hugged them with all eight arms and lifted the Great Pearl straight into Aarav's hands!",
+      "textHi": "दोनों ने मिलकर मेहनत की—आरव ने सावधानी से गाँठें खोलीं और तारा ने ढीले धागे हटाए। खुश होकर नन्हे ऑक्टोपस ने उन्हें गले लगाया और महान मोती आरव के हाथों में दे दिया!",
+      "textHinglish": "Dono ne milkar mehnat ki—Aarav ne saavdhaani se gaanthein kholin aur Tara ne dheele dhaage hataaye. Khush hokar nanhe octopus ne unhein gale lagaya aur mahaan moti Aarav ke haathon mein de diya!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "When they placed the Great Pearl back on the Coral Throne, a wave of warm rainbow light swept across the reef! Pink, orange, and violet corals bloomed brightly as dolphins leaped for joy.",
+      "textHi": "जैसे ही उन्होंने महान मोती को वापस मूंगा सिंहासन पर रखा, पूरे समुद्र में इंद्रधनुषी रोशनी की लहर दौड़ गई! गुलाबी, नारंगी और बैंगनी मूंगे खिल उठे और डॉल्फ़िन खुशी से झूमने लगीं।",
+      "textHinglish": "Jaise hi unhone mahaan moti ko wapas Moonga Singhaasan par rakha, poore samudra mein indradhanushi roshni ki lehar daud gayi! Gulabi, naarangi aur baingani moonge khil uthe aur dolphin khushi se jhoomne lagin."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Back on the beach at full size, Aarav didn't leave empty-handed—he picked up every stray plastic wrapper along the shore to keep Tara's ocean sparkling clean forever.",
+      "textHi": "वापस समुद्र तट पर अपने असली रूप में आकर आरव ने एक नेक काम किया—उसने किनारे से सारा प्लास्टिक कचरा उठाया ताकि तारा का प्यारा समुद्र हमेशा साफ़ और चमकदार रहे।",
+      "textHinglish": "Wapas samudra tat par apne asli roop mein aakar Aarav ne ek nek kaam kiya—usne kinaare se saara plastic kachra uthaya taaki Tara ka pyaara samudra hamesha saaf aur chamakdar rahe."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What helped Aarav find his way to the Coral Kingdom?",
+      "questionHi": "आरव को मूंगा साम्राज्य का रास्ता किसने दिखाया?",
+      "optionsEn": ["A glowing seashell compass", "A paper airplane", "A wooden map"],
+      "optionsHi": ["चमकते सीप वाले कंपास ने", "कागज़ के हवाई जहाज़ ने", "लकड़ी के नक्शे ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who was trapped inside the sunken ship?",
+      "questionHi": "डूबे हुए जहाज़ के अंदर कौन फंसा था?",
+      "optionsEn": ["A shy little octopus", "A giant whale", "A grumpy crab"],
+      "optionsHi": ["एक छोटा ऑक्टोपस", "एक बड़ी व्हेल", "एक गुस्सैल केकड़ा"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened when the Great Pearl was returned to the throne?",
+      "questionHi": "महान मोती वापस रखने पर क्या हुआ?",
+      "optionsEn": ["The coral reef bloomed with bright colors again", "The ocean froze", "It started snowing"],
+      "optionsHi": ["मूंगे की चट्टानें फिर से सुंदर रंगों में खिल उठीं", "समुद्र जम गया", "बर्फ़ गिरने लगी"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Aarav do back on the beach?",
+      "questionHi": "तट पर वापस आकर आरव ने क्या किया?",
+      "optionsEn": ["Cleaned up plastic litter on the sand", "Built a sand wall", "Went to sleep"],
+      "optionsHi": ["रेत से प्लास्टिक कचरा साफ़ किया", "रेत की दीवार बनाई", "सोने चला गया"],
+      "correctIndex": 0
+    }
+  ]
+}

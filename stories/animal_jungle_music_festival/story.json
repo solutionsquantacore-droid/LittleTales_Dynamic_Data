@@ -1,0 +1,136 @@
+{
+  "id": "animal_jungle_music_festival",
+  "category": "Animals",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "titleEn": "The Great Jungle Music Festival",
+  "titleHi": "जंगल का महान संगीत उत्सव",
+  "titleHinglish": "Jangal ka Mahaan Sangeet Utsav",
+  "moralEn": "Every talent shines brightest when we listen to each other and play in harmony.",
+  "moralHi": "जब हम एक-दूसरे की सुनकर मिलजुलकर काम करते हैं, तो हर प्रतिभा सबसे ज़्यादा चमकती है।",
+  "moralHinglish": "Jab hum ek-doosre ki sunkar miljulkar kaam karte hain, toh har pratibha sabse zyaada chamakti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Spring had arrived in Emerald Forest, and banners of bright flowers hung from every tree. It was almost time for the Great Jungle Music Festival!",
+      "textHi": "हरे-भरे जंगल में वसंत आ गया था और हर पेड़ पर रंग-बिरंगे फूलों की मालाएँ सजी थीं। जंगल के महान संगीत उत्सव का समय आ गया था!",
+      "textHinglish": "Hare-bhare jangal mein vasant aa gaya tha aur har ped par rang-birange phoolon ki maalaayein saji thin. Jangal ke mahaan sangeet utsav ka samay aa gaya tha!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Four proud performers prepared for the big night: Golu Elephant with his booming wooden tabla, Mithu Parrot with a bamboo flute, Tinku Frog on a hollow log drum, and Peahen Rani with her ankle bells.",
+      "textHi": "चार कलाकार अपनी तैयारी में जुटे थे: गोलू हाथी अपने बड़े तबले के साथ, मिठू तोता बाँस की बांसुरी के साथ, टिंकू मेंढक ढोल के साथ, और मोरनी रानी अपने घुँघरुओं के साथ।",
+      "textHinglish": "Chaar kalakaar apni taiyaari mein jute the: Golu haathi apne bade table ke saath, Mithu tota baans ki baansuri ke saath, Tinku mendhak dhol ke saath, aur morni Rani apne ghunghruon ke saath."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Instead of rehearsing together, they began to argue! 'My tabla has the loudest beat!' trumpeted Golu. 'No, my flute is sweetest!' chirped Mithu. Soon everyone marched off to practice alone.",
+      "textHi": "साथ मिलकर अभ्यास करने के बजाय वे बहस करने लगे! 'मेरा तबला सबसे दमदार है!' गोलू ने कहा। 'नहीं, मेरी बांसुरी सबसे मीठी है!' मिठू बोला। सब रूठकर अलग-अलग अभ्यास करने चले गए।",
+      "textHinglish": "Saath milkar abhyaas karne ke bajaay weh behas karne lage! 'Mera tabla sabse damdaar hai!' Golu ne kaha. 'Nahin, meri baansuri sabse meethi hai!' Mithu bola. Sab roothkar alag-alag abhyaas karne chale gaye."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "That afternoon, dark monsoon clouds rolled in! A gust of wind blew away the flower stage curtains and scattered the wooden drums across the mossy clearing.",
+      "textHi": "उसी दोपहर काले मानसून के बादल घिर आए! तेज़ हवा ने फूलों के पर्दे उड़ा दिए और लकड़ी के ढोल मैदान में इधर-उधर बिखर गए।",
+      "textHinglish": "Usi dopahar kaale monsoon ke baadal ghir aaye! Tez hawa ne phoolon ke parde uda diye aur lakdi ke dhol maidan mein idhar-udhar bikhar gaye."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Everyone looked worried as the rain cleared. No single animal could rebuild the stage alone! Golu lifted the heavy logs, Mithu tied the flower garlands high, and Tinku and Rani swept away the wet leaves.",
+      "textHi": "बारिश थमने पर सब चिंतित थे। कोई भी अकेला मंच ठीक नहीं कर सकता था! गोलू ने भारी लट्ठे उठाए, मिठू ने ऊँचे फूल बांधे, और टिंकू व रानी ने गीले पत्ते साफ़ किए।",
+      "textHinglish": "Baarish thamne par sab chintit the. Koi bhi akela manch theek nahin kar sakta tha! Golu ne bhaari latthe uthaaye, Mithu ne oonche phool baandhe, aur Tinku wa Rani ne geele patte saaf kiye."
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Working side by side, Golu realized, 'Hey! Without Mithu's soft flute, my loud beats feel lonely!' And Mithu nodded, 'And without your steady rhythm, my melody loses its bounce!'",
+      "textHi": "साथ काम करते हुए गोलू ने कहा, 'अरे! मिठू की मीठी बांसुरी के बिना मेरी थाप अधूरी है!' मिठू ने भी सिर हिलाया, 'और तुम्हारी ताल के बिना मेरी धुन में जान नहीं आती!'",
+      "textHinglish": "Saath kaam karte hue Golu ne kaha, 'Are! Mithu ki meethi baansuri ke bina meri thaap adhoori hai!' Mithu ne bhi sir hilaya, 'Aur tumhari taal ke bina meri dhun mein jaan nahin aati!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "When twilight fireflies lit the stage, the four friends began to play—together! Boom-boom went Golu's tabla, tweet-tweet sang Mithu's flute, ribbit-tap rolled Tinku's drum, and jingle-twirl danced Rani!",
+      "textHi": "जब जुगनुओं ने मंच रोशन किया, तो चारों दोस्तों ने एक साथ सुर मिलाए! गोलू का तबला गूंजा, मिठू की बांसुरी बजी, टिंकू के ढोल ने लय पकड़ी, और रानी के घुँघरू झूम उठे!",
+      "textHinglish": "Jab jugnuon ne manch roshan kiya, toh chaaron doston ne ek saath sur milaaye! Golu ka tabla goonja, Mithu ki baansuri baji, Tinku ke dhol ne lay pakdi, aur Rani ke ghunghroo jhoom uthe!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "The whole jungle clapped and swayed under the silver moon. It was the greatest symphony Emerald Forest had ever heard—because four friends chose harmony over pride.",
+      "textHi": "चाँदनी रात में पूरा जंगल तालियों से गूँज उठा। यह जंगल का अब तक का सबसे शानदार संगीत उत्सव था—क्योंकि चारों दोस्तों ने घमंड छोड़कर मिलजुलकर सुर मिलाए थे।",
+      "textHinglish": "Chaandni raat mein poora jangal taaliyon se goonj utha. Yeh jangal ka ab tak ka sabse shaandaar sangeet utsav tha—kyonki chaaron doston ne ghamand chhodkar miljulkar sur milaaye the."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did the four animal musicians stop practicing together at first?",
+      "questionHi": "शुरू में चारों जानवर साथ अभ्यास करना क्यों बंद कर बैठे?",
+      "optionsEn": ["They argued about whose instrument was best", "They ran out of snacks", "They forgot the date"],
+      "optionsHi": ["वे बहस करने लगे कि किसका वाद्य सबसे अच्छा है", "उनका नाश्ता खत्म हो गया था", "वे तारीख भूल गए थे"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What scattered the festival stage in the afternoon?",
+      "questionHi": "दोपहर में उत्सव का मंच किस वजह से बिखर गया?",
+      "optionsEn": ["A sudden monsoon windstorm", "A playful monkey", "An earthquake"],
+      "optionsHi": ["तेज़ मानसूनी हवा और बारिश से", "एक शरारती बंदर से", "भूकंप से"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did they fix the stage?",
+      "questionHi": "उन्होंने मंच को वापस कैसे ठीक किया?",
+      "optionsEn": ["By helping each other according to their strengths", "By buying a new tent", "By canceling the festival"],
+      "optionsHi": ["सबने अपनी-अपनी ताकत से एक-दूसरे की मदद की", "नया टेंट खरीदकर", "उत्सव रद्द करके"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What made the final concert unforgettable?",
+      "questionHi": "अंतिम संगीत उत्सव इतना शानदार क्यों बना?",
+      "optionsEn": ["They listened and played in harmony together", "Golu played louder than everyone", "Only Mithu sang"],
+      "optionsHi": ["सबने एक-दूसरे के साथ तालमेल में बजाया", "गोलू ने सबसे ज़ोर से बजाया", "सिर्फ़ मिठू ने गाया"],
+      "correctIndex": 0
+    }
+  ]
+}

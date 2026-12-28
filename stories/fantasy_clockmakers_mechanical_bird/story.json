@@ -1,0 +1,136 @@
+{
+  "id": "fantasy_clockmakers_mechanical_bird",
+  "category": "Fantasy",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "titleEn": "The Clockmaker’s Mechanical Bird",
+  "titleHi": "घड़ीसाज़ की जादुई चिड़िया",
+  "titleHinglish": "Ghadisaaz ki Jaadui Chidiya",
+  "moralEn": "Shared happy memories are the brightest music in the world.",
+  "moralHi": "बांटी हुई खुशियों की यादें दुनिया का सबसे मधुर संगीत होती हैं।",
+  "moralHinglish": "Baanti hui khushiyon ki yaadein duniya ka sabse madhur sangeet hoti hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a quiet cobblestone town lived old Mr. Hari, the gentlest clockmaker ever known. On his workbench sat a tiny golden mechanical bird with sapphire eyes and delicate brass wings.",
+      "textHi": "एक शांत कस्बे में बुज़ुर्ग हरी दादा रहते थे, जो सबसे प्यारे घड़ीसाज़ थे। उनकी मेज़ पर नीलम जैसी आँखों और पीतल के पंखों वाली एक नन्ही सुनहरी चिड़िया रखी थी।",
+      "textHinglish": "Ek shaant kasbe mein buzurg Hari Dada rehte the, jo sabse pyaare ghadisaaz the. Unki mez par neelam jaisi aankhon aur peetal ke pankhon wali ek nanhi sunahri chidiya rakhi thi."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Every gear inside the bird shone like sunlight, yet when Mr. Hari wound its silver key, it only clicked softly. 'She doesn't run on springs alone,' he told his granddaughter Maya. 'She sings only when someone shares a real happy memory.'",
+      "textHi": "चिड़िया का हर पुर्जा सूरज की तरह चमकता था, पर चाबी भरने पर वह सिर्फ़ टिक-टिक करती थी। दादा ने अपनी पोती माया से कहा, 'यह सिर्फ़ चाबी से नहीं चलती—यह तब गाती है जब कोई अपनी सच्ची खुशी की याद सुनाए!'",
+      "textHinglish": "Chidiya ka har purza suraj ki tarah chamakta tha, par chaabi bharne par woh sirf tik-tik karti thi. Dada ne apni poti Maya se kaha, 'Yeh sirf chaabi se nahin chalti—yeh tab gaati hai jab koi apni sacchi khushi ki yaad sunaaye!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Maya gently tucked the brass bird into a velvet basket and stepped out into the quiet town. Ever since a long rainy winter, everyone had been hurrying indoors without smiling or chatting.",
+      "textHi": "माया ने पीतल की चिड़िया को मखमली टोकरी में रखा और शांत कस्बे में निकल पड़ी। लंबी बरसात और ठंड के बाद से सब लोग बिना मुस्कुराए अपने घरों में ही व्यस्त रहते थे।",
+      "textHinglish": "Maya ne peetal ki chidiya ko makhmali tokri mein rakha aur shaant kasbe mein nikal padi. Lambi barsaat aur thand ke baad se sab log bina muskuraaye apne gharon mein hi vyast rehte the."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "First, Maya visited Mrs. Kapoor at the bakery. As Maya asked about her favorite memory, Mrs. Kapoor's eyes lit up: 'Baking my very first tray of warm cinnamon buns with my mother!' Ping! A tiny golden spark glowed inside the bird's chest!",
+      "textHi": "सबसे पहले माया बेकरी वाली कपूर आंटी के पास गई। उन्होंने मुस्कुराकर अपनी सबसे प्यारी याद सुनाई—'अपनी माँ के साथ पहली बार गरमा-गरम मीठे बन बनाना!' टिन! चिड़िया के सीने में एक सुनहरी चिंगारी चमक उठी!",
+      "textHinglish": "Sabse pehle Maya bakery wali Kapoor Aunty ke paas gayi. Unhone muskurakar apni sabse pyaari yaad sunaai—'Apni maa ke saath pehli baar garma-garam meethe bun banaana!' Tin! Chidiya ke seene mein ek sunahri chingaari chamak uthi!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Next, Maya met Mr. Verma the postman resting by the fountain. He smiled warmly and recalled teaching his little daughter to ride a red bicycle down the sunny hill. The mechanical bird fluttered one wing and hummed a sweet low note!",
+      "textHi": "आगे फव्वारे के पास डाकिया वर्मा अंकल मिले। उन्होंने याद किया कि कैसे उन्होंने अपनी बेटी को धूप भरी पहाड़ी पर लाल साइकिल चलाना सिखाया था। नन्ही चिड़िया ने अपना एक पंख फड़फड़ाया और मीठी-सी धुन गुनगुनाई!",
+      "textHinglish": "Aage favvaare ke paas daakiya Verma Uncle mile. Unhone yaad kiya ki kaise unhone apni beti ko dhoop bhari pahadi par laal cycle chalaana sikhaya tha. Nanhi chidiya ne apna ek pankh phadphadaya aur meethi-si dhun gungunaai!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Soon neighbors gathered in the town square, eager to share their own joyful stories—kite flying in spring, monsoon paper boats, and grandmother's mango pickles. With every memory, the little bird glowed brighter!",
+      "textHi": "जल्द ही चौक पर पड़ोसी इकट्ठा हो गए और अपनी-अपनी खुशियों की यादें सुनाने लगे—वसंत में पतंग उड़ाना, बारिश में कागज़ की नाव और दादी का आम का अचार। हर याद के साथ चिड़िया और चमकने लगी!",
+      "textHinglish": "Jald hi chauk par padosi ikattha ho gaye aur apni-apni khushiyon ki yaadein sunaane lage—vasant mein patang udaana, baarish mein kaagaz ki naav aur dadi ka aam ka achaar. Har yaad ke saath chidiya aur chamakne lagi!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Back in the workshop, Maya told her grandfather the happiest memory of all: building toys together at his wooden desk. Suddenly, the brass bird spread both wings wide and sang the purest, most magical melody!",
+      "textHi": "दुकान पर लौटकर माया ने दादा को अपनी सबसे प्यारी याद सुनाई—उनके साथ मेज़ पर खिलौने बनाना। अचानक पीतल की चिड़िया ने दोनों पंख फैलाए और दुनिया का सबसे मधुर जादुई गीत गाया!",
+      "textHinglish": "Dukaan par lautkar Maya ne Dada ko apni sabse pyaari yaad sunaai—unke saath mez par khilaune banaana. Achanak peetal ki chidiya ne dono pankh phailaaye aur duniya ka sabse madhur jaadui geet gaaya!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "From that evening on, the town square was never quiet again. Neighbors met every sunset to share tea, laughter, and stories—while the golden bird sang above them.",
+      "textHi": "उस शाम के बाद से वह कस्बा फिर कभी चुप नहीं रहा। हर शाम पड़ोसी चाय, हँसी और कहानियों के लिए मिलते—और सुनहरी चिड़िया उनके ऊपर मीठा संगीत गाती रहती।",
+      "textHinglish": "Us shaam ke baad se woh kasba phir kabhi chup nahin raha. Har shaam padosi chai, hansi aur kahaaniyon ke liye milte—aur sunahri chidiya unke upar meetha sangeet gaati rehti."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What made the mechanical bird able to sing?",
+      "questionHi": "जादुई चिड़िया किस चीज़ से गा पाती थी?",
+      "optionsEn": ["Sharing real happy memories", "Adding extra batteries", "Painting its wings blue"],
+      "optionsHi": ["सच्ची खुशियों की यादें सुनाने से", "ज़्यादा बैटरी लगाने से", "पंखों को नीला रंगने से"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who shared the first happy memory with Maya?",
+      "questionHi": "माया को सबसे पहली खुशी की याद किसने सुनाई?",
+      "optionsEn": ["Mrs. Kapoor at the bakery", "The village carpenter", "A sleepy cat"],
+      "optionsHi": ["बेकरी वाली कपूर आंटी ने", "गाँव के बढ़ई ने", "एक सोती बिल्ली ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What memory did Mr. Verma the postman share?",
+      "questionHi": "डाकिया वर्मा अंकल ने कौन-सी याद सुनाई?",
+      "optionsEn": ["Teaching his daughter to ride a red bicycle", "Winning a chess match", "Climbing a snowy mountain"],
+      "optionsHi": ["अपनी बेटी को लाल साइकिल चलाना सिखाना", "शतरंज जीतना", "बर्फीले पहाड़ पर चढ़ना"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the town change at the end of the story?",
+      "questionHi": "कहानी के अंत में कस्बा कैसे बदल गया?",
+      "optionsEn": ["Neighbors gathered happily every evening", "Everyone moved away", "All the clocks stopped"],
+      "optionsHi": ["पड़ोसी हर शाम खुशी से मिलने लगे", "सब लोग कहीं चले गए", "सारी घड़ियाँ बंद हो गईं"],
+      "correctIndex": 0
+    }
+  ]
+}

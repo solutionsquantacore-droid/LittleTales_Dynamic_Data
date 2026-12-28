@@ -1,0 +1,136 @@
+{
+  "id": "fantasy_girl_painted_seasons",
+  "category": "Fantasy",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "titleEn": "The Girl Who Painted the Seasons",
+  "titleHi": "मौसमों को रंगने वाली लड़की",
+  "titleHinglish": "Mausamon ko Rangne Wali Ladki",
+  "moralEn": "Every season and every moment in life brings its own special gift.",
+  "moralHi": "हर मौसम और जीवन का हर पल अपने साथ एक अनोखा उपहार लेकर आता है।",
+  "moralHinglish": "Har mausam aur jeevan ka har pal apne saath ek anokha uphaar lekar aata hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a mountain valley, Winter had stayed far too long. Frost still covered the apple trees in April, and the squirrels shivered in their scarves wondering where Spring had gone.",
+      "textHi": "एक पहाड़ी घाटी में सर्दी कुछ ज़्यादा ही दिन ठहर गई थी। अप्रैल में भी सेब के पेड़ों पर बर्फ़ जमी थी और गिलहरियाँ ठिठुरते हुए सोच रही थीं कि वसंत कहाँ रह गया।",
+      "textHinglish": "Ek pahadi ghaati mein sardi kuch zyaada hi din thehar gayi thi. April mein bhi seb ke pedon par barf jami thi aur gilhariyan thithurte hue soch rahi thin ki vasant kahan reh gaya."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Young Tara packed four enchanted paintbrushes left by her grandmother—one silver-blue, one blossom-pink, one sun-gold, and one rain-emerald—and began climbing Misty Mountain.",
+      "textHi": "नन्ही तारा ने अपनी दादी के दिए चार जादुई ब्रश पैक किए—एक नीला, एक गुलाबी, एक सुनहरा और एक हरा—और धुंध भरे पहाड़ की चढ़ाई शुरू की।",
+      "textHinglish": "Nanhi Tara ne apni dadi ke diye chaar jaadui brush pack kiye—ek neela, ek gulabi, ek sunahra aur ek hara—aur dhundh bhare pahaad ki chadhaai shuru ki."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "At the snowy summit, Tara found old King Winter sitting on an ice bench, looking sad. 'Nobody wants me,' he sighed. 'Everyone waits for Spring, so I didn't want to leave!'",
+      "textHi": "बर्फीली चोटी पर तारा ने बूढ़े सर्दी राजा को उदास बैठे पाया। उन्होंने आह भरी, 'कोई मुझे पसंद नहीं करता! सब वसंत का इंतज़ार करते हैं, इसलिए मैं जाना ही नहीं चाहता था!'",
+      "textHinglish": "Barfeeli choti par Tara ne boodhe Sardi Raja ko udaas baithe paya. Unhone aah bhari, 'Koi mujhe pasand nahin karta! Sab vasant ka intezaar karte hain, isliye main jaana hi nahin chahta tha!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Tara sat beside him and dipped her silver-blue brush. She painted cozy blankets, warm spiced milk, and sparkling snowmen. 'Without your cool rest, seeds could never sleep and grow strong!' she smiled.",
+      "textHi": "तारा उनके पास बैठी और नीले ब्रश से गरम कंबल, मीठा दूध और चमकते स्नोमैन का चित्र बनाया। वह बोली, 'आपकी ठंडी आरामदायक नींद के बिना तो बीज कभी मज़बूत ही नहीं हो पाते!'",
+      "textHinglish": "Tara unke paas baithi aur neele brush se garam kambal, meetha doodh aur chamakte snowman ka chitra banaaya. Woh boli, 'Aapki thandi aaramdayak neend ke bina toh beej kabhi mazboot hi nahin ho paate!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "King Winter beamed with pride and gently blew a soft breeze aside. Tara swept her blossom-pink brush across the sky—and instantly, cherry blossoms, butterflies, and green buds burst awake!",
+      "textHi": "सर्दी राजा खुशी से मुस्कुरा उठे और उन्होंने रास्ता छोड़ दिया। तारा ने आसमान में गुलाबी ब्रश घुमाया—और देखते ही देखते फूल, तितलियाँ और हरी कलियाँ खिल उठीं!",
+      "textHinglish": "Sardi Raja khushi se muskura uthe aur unhone rasta chhod diya. Tara ne aasmaan mein gulabi brush ghumaya—aur dekhte hi dekhte phool, titliyan aur hari kaliyan khil uthin!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Next, Tara painted a swirl of sun-gold for Summer so sweet mangoes and wheat could ripen, followed by rain-emerald Monsoon clouds to fill the rivers and make frogs sing.",
+      "textHi": "फिर तारा ने सुनहरे ब्रश से गर्मी के मीठे आम और फसलें पकाईं, और हरे ब्रश से मानसून के बादल रंगे ताकि नदियाँ भर जाएं और मेंढक खुशी से गाएं।",
+      "textHinglish": "Phir Tara ne sunahre brush se garmi ke meethe aam aur faslein pakaayin, aur hare brush se monsoon ke baadal range taaki nadiyan bhar jaayein aur mendhak khushi se gaayein."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "All four seasons joined hands in a bright circle above the mountain—each taking its turn in a gentle, endless dance so the Earth would always stay balanced and alive.",
+      "textHi": "पहाड़ के ऊपर चारों मौसमों ने हाथ मिलाया—ताकि हर मौसम अपनी बारी से आए और धरती हमेशा हरी-भरी और खुशहाल बनी रहे।",
+      "textHinglish": "Pahaad ke upar chaaron mausamon ne haath milaya—taaki har mausam apni baari se aaye aur dharti hamesha hari-bhari aur khushhaal bani rahe."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Tara skipped home through blooming wildflowers, waving back at the snowy peak. Now she knew that every season—even chilly Winter—was painted with love.",
+      "textHi": "तारा खिले हुए जंगली फूलों के बीच नाचती हुई घर लौटी। अब वह जानती थी कि हर मौसम—यहाँ तक कि ठंडी सर्दी भी—प्यार से ही रंगा गया है।",
+      "textHinglish": "Tara khile hue jangli phoolon ke beech naachti hui ghar lauti. Ab woh jaanti thi ki har mausam—yahan tak ki thandi sardi bhi—pyaar se hi ranga gaya hai."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did Tara climb Misty Mountain?",
+      "questionHi": "तारा धुंध भरे पहाड़ पर क्यों चढ़ी?",
+      "optionsEn": ["Because Winter stayed too long and Spring hadn't arrived", "To find a lost puppy", "To pick apples"],
+      "optionsHi": ["क्योंकि सर्दी बहुत ज़्यादा ठहर गई थी और वसंत नहीं आया था", "खोए पिल्ले को ढूँढने", "सेब तोड़ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why was King Winter refusing to leave?",
+      "questionHi": "सर्दी राजा जाने से मना क्यों कर रहे थे?",
+      "optionsEn": ["He felt sad thinking nobody wanted him", "He lost his sleigh", "He was stuck in mud"],
+      "optionsHi": ["उन्हें लगा कि कोई उन्हें पसंद नहीं करता", "उनकी गाड़ी खो गई थी", "वे कीचड़ में फंसे थे"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Tara cheer up King Winter?",
+      "questionHi": "तारा ने सर्दी राजा को खुश कैसे किया?",
+      "optionsEn": ["She painted the good things Winter brings, like cozy rest for seeds", "She gave him ice cream", "She shouted at him"],
+      "optionsHi": ["उसने सर्दी की अच्छी बातें और बीजों के आराम का महत्व दिखाया", "उन्हें आइसक्रीम दी", "उन पर चिल्लाई"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What do the four seasons do together at the end?",
+      "questionHi": "अंत में चारों मौसम मिलकर क्या करते हैं?",
+      "optionsEn": ["Take turns in balance to keep Earth alive", "Stay frozen forever", "Have a race"],
+      "optionsHi": ["अपनी बारी से आकर धरती को खुशहाल रखते हैं", "हमेशा के लिए जम जाते हैं", "दौड़ लगाते हैं"],
+      "correctIndex": 0
+    }
+  ]
+}
