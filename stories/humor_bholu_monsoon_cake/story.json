@@ -1,0 +1,169 @@
+{
+  "id": "humor_bholu_monsoon_cake",
+  "category": "Humor",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "titleEn": "The Baker’s Giant Monsoon Cake",
+  "titleHi": "भोला हलवाई का विशाल मानसून केक",
+  "titleHinglish": "Bhola Halwai ka Vishaal Monsoon Cake",
+  "moralEn": "Even when plans go topsy-turvy, working together with friends turns mistakes into celebrations.",
+  "moralHi": "जब योजनाएँ गड़बड़ा जाएं, तब भी दोस्तों के साथ मिलकर काम करने से हर गलती जश्न बन जाती है।",
+  "moralHinglish": "Jab yojanaayein gadbada jaayein, tab bhi doston ke saath milkar kaam karne se har galti jashn ban jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "It was Grandpa Dina's 80th birthday, and cheerful Chef Bholu promised to bake the village's yummiest vanilla cake! Outside, fat monsoon raindrops began pattering on the tin roof.",
+      "textHi": "आज दीना दादा का 80वाँ जन्मदिन था, और हँसमुख शेफ़ भोलू ने गाँव का सबसे स्वादिष्ट केक बनाने का वादा किया था! बाहर टिन की छत पर मानसून की बड़ी-बड़ी बूँदें गिरने लगीं।",
+      "textHinglish": "Aaj Dina Dada ka 80th janamdin tha, aur hansmukh Chef Bholu ne gaanv ka sabse swaadisht cake banaane ka vaada kiya tha! Baahar tin ki chhat par monsoon ki badi-badi boondein girne lagin."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Just as Bholu started mixing, a loud thunderclap went BOOM! Startled, Bholu bumped the shelf—and an entire jar of baking powder tumbled straight into his mixing bowl!",
+      "textHi": "जैसे ही भोलू ने आटा मिलाना शुरू किया, ज़ोर से बिजली कड़की—धड़ाम! घबराकर भोलू अलमारी से टकराया—और बेकिंग पाउडर का पूरा डिब्बा सीधे कटोरे में जा गिरा!",
+      "textHinglish": "Jaise hi Bholu ne aata milaana shuru kiya, zor se bijli kadki—dhadaam! Ghabraakar Bholu almaari se takraya—aur baking powder ka poora dibba seedhe katore mein ja gira!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "POOF! Within minutes inside the oven, the cake puffed bigger and bigger—higher than the bread rack, wider than the table, until it pushed the oven door wide open like a giant golden cloud!",
+      "textHi": "फुस्स! ओवन के अंदर कुछ ही मिनटों में केक फूलता ही गया—मेज़ से भी चौड़ा, अलमारी से भी ऊँचा, और ओवन का दरवाज़ा खोलकर एक बड़े सुनहरे बादल की तरह बाहर आ गया!",
+      "textHinglish": "Phuss! Oven ke andar kuch hi minaton mein cake phoolta hi gaya—mez se bhi chauda, almaari se bhi ooncha, aur oven ka darwaza kholkar ek bade sunahre baadal ki tarah baahar aa gaya!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "'Oh no!' cried Bholu, holding his tall chef hat. Worse still, the monsoon rain had flooded the market lane, so he couldn't buy fresh frosting or berries!",
+      "textHi": "'अरे बाप रे!' भोलू अपनी ऊँची टोपी पकड़कर चिल्लाया। ऊपर से बारिश ने बाज़ार की गली में पानी भर दिया था, इसलिए वह क्रीम और फल भी नहीं ला सकता था!",
+      "textHinglish": "'Are baap re!' Bholu apni oonchi topi pakadkar chillaya. Upar se baarish ne baazaar ki gali mein paani bhar diya tha, isliye woh cream aur phal bhi nahin la sakta tha!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Smelling the warm vanilla breeze, neighbors peeked through the bakery door—and burst into friendly laughter! 'Don't worry, Bholu!' said Meena Aunty. 'Let's decorate this giant together!'",
+      "textHi": "मीठी वनीला की खुशबू सूँघकर पड़ोसी बेकरी के दरवाज़े से झाँकने लगे—और हँस पड़े! 'चिंता मत करो भोलू!' मीना आंटी बोलीं। 'हम सब मिलकर इस विशाल केक को सजाते हैं!'",
+      "textHinglish": "Meethi vanilla ki khushboo soonghkar padosi bakery ke darwaze se jhaankne lage—aur hans pade! 'Chinta mat karo Bholu!' Meena Aunty bolin. 'Hum sab milkar is vishaal cake ko sajaate hain!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Everyone brought a gift from home: Uncle Ramesh brought sweet golden honey, Maya brought ripe yellow mangoes, and the kids sprinkled crushed pistachios and colorful sugar stars!",
+      "textHi": "हर कोई घर से कुछ न कुछ लाया: रमेश चाचा मीठा शहद लाए, माया पके हुए पीले आम लाई, और बच्चों ने पिस्ता तथा रंग-बिरंगे मीठे सितारे छिड़के!",
+      "textHinglish": "Har koi ghar se kuch na kuch laaya: Ramesh Chacha meetha shehad laaye, Maya pake hue peele aam laayi, aur bacchon ne pista tatha rang-birange meethe sitaare chhidke!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "When Grandpa Dina walked in under his umbrella, his eyes grew wide with delight! Standing three feet tall in the center of the shop was the grandest, fruitiest Monsoon Cake ever seen!",
+      "textHi": "जब दीना दादा छतरी लेकर अंदर आए, तो खुशी से उनकी आँखें चमक उठीं! दुकान के बीचों-बीच तीन फ़ुट ऊँचा अब तक का सबसे शानदार और फलों से सजा मानसून केक खड़ा था!",
+      "textHinglish": "Jab Dina Dada chhatri lekar andar aaye, toh khushi se unki aankhein chamak uthin! Dukaan ke beechon-beech teen foot ooncha ab tak ka sabse shaandaar aur phalon se saja Monsoon Cake khada tha!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "There was enough cake for every single neighbor in the village! Outside the rain poured softly, while inside everyone sang, laughed, and cheered for Chef Bholu's happy mistake.",
+      "textHi": "पूरे गाँव के हर व्यक्ति के लिए भरपूर केक था! बाहर हल्की बारिश होती रही, और अंदर सब लोग गाते, हँसते और शेफ़ भोलू की मज़ेदार गलती का जश्न मनाते रहे।",
+      "textHinglish": "Poore gaanv ke har vyakti ke liye bharpoor cake tha! Baahar halki baarish hoti rahi, aur andar sab log gaate, hanste aur Chef Bholu ki mazedaar galti ka jashn manaate rahe."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did Chef Bholu's cake grow so huge?",
+      "questionHi": "शेफ़ भोलू का केक इतना बड़ा क्यों फूल गया?",
+      "optionsEn": [
+        "A whole jar of baking powder fell into the bowl",
+        "He used magic yeast",
+        "He baked it for two days"
+      ],
+      "optionsHi": [
+        "बेकिंग पाउडर का पूरा डिब्बा कटोरे में गिर गया था",
+        "उसने जादुई खमीर डाला",
+        "उसने दो दिन तक बेक किया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Whose birthday were they celebrating?",
+      "questionHi": "वे किसका जन्मदिन मना रहे थे?",
+      "optionsEn": [
+        "Grandpa Dina's 80th birthday",
+        "Bholu's puppy's birthday",
+        "The mayor's birthday"
+      ],
+      "optionsHi": [
+        "दीना दादा का 80वाँ जन्मदिन",
+        "भोलू के पिल्ले का जन्मदिन",
+        "मेयर का जन्मदिन"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the neighbors help decorate the cake?",
+      "questionHi": "पड़ोसियों ने केक सजाने में मदद कैसे की?",
+      "optionsEn": [
+        "They brought honey, mangoes, pistachios, and sugar stars",
+        "They painted it with watercolors",
+        "They bought a new oven"
+      ],
+      "optionsHi": [
+        "वे घर से शहद, आम, पिस्ता और मीठे सितारे लाए",
+        "उन्होंने रंगों से पेंट किया",
+        "वे नया ओवन लाए"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the celebration end?",
+      "questionHi": "जश्न का अंत कैसे हुआ?",
+      "optionsEn": [
+        "Everyone in the village shared the giant cake happily",
+        "The cake floated away in the rain",
+        "Nobody ate any cake"
+      ],
+      "optionsHi": [
+        "पूरे गाँव ने खुशी-खुशी विशाल केक खाया",
+        "केक बारिश में बह गया",
+        "किसी ने केक नहीं खाया"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "canOpen": false
+}

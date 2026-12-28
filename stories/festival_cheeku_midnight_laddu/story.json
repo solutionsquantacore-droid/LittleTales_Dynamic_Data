@@ -85,23 +85,48 @@
     {
       "questionEn": "What did Cheeku want to make for Dadi?",
       "questionHi": "चीकू दादी के लिए क्या बनाना चाहता था?",
-      "optionsEn": ["A giant laddu", "Mango ice cream", "A cheese sandwich"],
-      "optionsHi": ["एक बहुत बड़ा लड्डू", "आम की आइसक्रीम", "पनीर सैंडविच"],
+      "optionsEn": [
+        "A giant laddu",
+        "Mango ice cream",
+        "A cheese sandwich"
+      ],
+      "optionsHi": [
+        "एक बहुत बड़ा लड्डू",
+        "आम की आइसक्रीम",
+        "पनीर सैंडविच"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What happened when Cheeku pulled the flour jar?",
       "questionHi": "जब चीकू ने बेसन का डिब्बा खींचा तो क्या हुआ?",
-      "optionsEn": ["Flour burst everywhere like snow", "The jar turned into gold", "A bird flew out"],
-      "optionsHi": ["हर तरफ़ बर्फ़ जैसा बेसन उड़ गया", "डिब्बा सोने का बन गया", "एक चिड़िया बाहर उड़ी"],
+      "optionsEn": [
+        "Flour burst everywhere like snow",
+        "The jar turned into gold",
+        "A bird flew out"
+      ],
+      "optionsHi": [
+        "हर तरफ़ बर्फ़ जैसा बेसन उड़ गया",
+        "डिब्बा सोने का बन गया",
+        "एक चिड़िया बाहर उड़ी"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How did Dadi react when she saw Cheeku?",
       "questionHi": "चीकू को देखकर दादी ने क्या किया?",
-      "optionsEn": ["She laughed and helped him", "She locked the kitchen", "She went back to sleep"],
-      "optionsHi": ["वह हँसीं और उसकी मदद की", "उन्होंने रसोई बंद कर दी", "वह वापस सोने चली गईं"],
+      "optionsEn": [
+        "She laughed and helped him",
+        "She locked the kitchen",
+        "She went back to sleep"
+      ],
+      "optionsHi": [
+        "वह हँसीं और उसकी मदद की",
+        "उन्होंने रसोई बंद कर दी",
+        "वह वापस सोने चली गईं"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

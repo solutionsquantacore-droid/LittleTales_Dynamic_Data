@@ -107,30 +107,63 @@
     {
       "questionEn": "Why did the four animal musicians stop practicing together at first?",
       "questionHi": "शुरू में चारों जानवर साथ अभ्यास करना क्यों बंद कर बैठे?",
-      "optionsEn": ["They argued about whose instrument was best", "They ran out of snacks", "They forgot the date"],
-      "optionsHi": ["वे बहस करने लगे कि किसका वाद्य सबसे अच्छा है", "उनका नाश्ता खत्म हो गया था", "वे तारीख भूल गए थे"],
+      "optionsEn": [
+        "They argued about whose instrument was best",
+        "They ran out of snacks",
+        "They forgot the date"
+      ],
+      "optionsHi": [
+        "वे बहस करने लगे कि किसका वाद्य सबसे अच्छा है",
+        "उनका नाश्ता खत्म हो गया था",
+        "वे तारीख भूल गए थे"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What scattered the festival stage in the afternoon?",
       "questionHi": "दोपहर में उत्सव का मंच किस वजह से बिखर गया?",
-      "optionsEn": ["A sudden monsoon windstorm", "A playful monkey", "An earthquake"],
-      "optionsHi": ["तेज़ मानसूनी हवा और बारिश से", "एक शरारती बंदर से", "भूकंप से"],
+      "optionsEn": [
+        "A sudden monsoon windstorm",
+        "A playful monkey",
+        "An earthquake"
+      ],
+      "optionsHi": [
+        "तेज़ मानसूनी हवा और बारिश से",
+        "एक शरारती बंदर से",
+        "भूकंप से"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How did they fix the stage?",
       "questionHi": "उन्होंने मंच को वापस कैसे ठीक किया?",
-      "optionsEn": ["By helping each other according to their strengths", "By buying a new tent", "By canceling the festival"],
-      "optionsHi": ["सबने अपनी-अपनी ताकत से एक-दूसरे की मदद की", "नया टेंट खरीदकर", "उत्सव रद्द करके"],
+      "optionsEn": [
+        "By helping each other according to their strengths",
+        "By buying a new tent",
+        "By canceling the festival"
+      ],
+      "optionsHi": [
+        "सबने अपनी-अपनी ताकत से एक-दूसरे की मदद की",
+        "नया टेंट खरीदकर",
+        "उत्सव रद्द करके"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What made the final concert unforgettable?",
       "questionHi": "अंतिम संगीत उत्सव इतना शानदार क्यों बना?",
-      "optionsEn": ["They listened and played in harmony together", "Golu played louder than everyone", "Only Mithu sang"],
-      "optionsHi": ["सबने एक-दूसरे के साथ तालमेल में बजाया", "गोलू ने सबसे ज़ोर से बजाया", "सिर्फ़ मिठू ने गाया"],
+      "optionsEn": [
+        "They listened and played in harmony together",
+        "Golu played louder than everyone",
+        "Only Mithu sang"
+      ],
+      "optionsHi": [
+        "सबने एक-दूसरे के साथ तालमेल में बजाया",
+        "गोलू ने सबसे ज़ोर से बजाया",
+        "सिर्फ़ मिठू ने गाया"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

@@ -85,23 +85,48 @@
     {
       "questionEn": "What did Tinku use to build his rocket?",
       "questionHi": "टिंकू ने अपना रॉकेट किस चीज़ से बनाया?",
-      "optionsEn": ["Cardboard box, foil, and bottle caps", "Bricks and cement", "Tree logs and mud"],
-      "optionsHi": ["गत्ते का डिब्बा, फ़ॉइल और ढक्कन", "ईंट और सीमेंट", "लकड़ी और मिट्टी"],
+      "optionsEn": [
+        "Cardboard box, foil, and bottle caps",
+        "Bricks and cement",
+        "Tree logs and mud"
+      ],
+      "optionsHi": [
+        "गत्ते का डिब्बा, फ़ॉइल और ढक्कन",
+        "ईंट और सीमेंट",
+        "लकड़ी और मिट्टी"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Why could Tinku float so high when he hopped on Planet Jelly-Bounce?",
       "questionHi": "जेली-बाउंस ग्रह पर कूदने पर टिंकू इतना ऊँचा क्यों तैर पाया?",
-      "optionsEn": ["Because gravity there was very light", "Because he had giant springs", "Because the wind blew him"],
-      "optionsHi": ["क्योंकि वहाँ गुरुत्वाकर्षण बहुत कम था", "क्योंकि उसके पास स्प्रिंग थे", "क्योंकि हवा ने उसे उड़ाया"],
+      "optionsEn": [
+        "Because gravity there was very light",
+        "Because he had giant springs",
+        "Because the wind blew him"
+      ],
+      "optionsHi": [
+        "क्योंकि वहाँ गुरुत्वाकर्षण बहुत कम था",
+        "क्योंकि उसके पास स्प्रिंग थे",
+        "क्योंकि हवा ने उसे उड़ाया"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How do real rockets push themselves up into space?",
       "questionHi": "असली रॉकेट ऊपर अंतरिक्ष में कैसे उड़ते हैं?",
-      "optionsEn": ["By pushing gas downward very fast", "By flapping giant wings", "By climbing a tall ladder"],
-      "optionsHi": ["नीचे की तरफ़ तेज़ गैस छोड़कर", "बड़े पंख फड़फड़ाकर", "ऊँची सीढ़ी चढ़कर"],
+      "optionsEn": [
+        "By pushing gas downward very fast",
+        "By flapping giant wings",
+        "By climbing a tall ladder"
+      ],
+      "optionsHi": [
+        "नीचे की तरफ़ तेज़ गैस छोड़कर",
+        "बड़े पंख फड़फड़ाकर",
+        "ऊँची सीढ़ी चढ़कर"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

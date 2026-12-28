@@ -85,23 +85,48 @@
     {
       "questionEn": "What led Meera and Kabir inside the banyan tree?",
       "questionHi": "मीरा और कबीर को बरगद के पेड़ के अंदर क्या ले गया?",
-      "optionsEn": ["Glowing pollen footprints", "A loud whistle", "A red balloon"],
-      "optionsHi": ["चमकते पराग के पैरों के निशान", "एक तेज़ सीटी", "एक लाल गुब्बारा"],
+      "optionsEn": [
+        "Glowing pollen footprints",
+        "A loud whistle",
+        "A red balloon"
+      ],
+      "optionsHi": [
+        "चमकते पराग के पैरों के निशान",
+        "एक तेज़ सीटी",
+        "एक लाल गुब्बारा"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Who was making the whispering sounds inside the hollow?",
       "questionHi": "पेड़ की खोह के अंदर फुसफुसाहट की आवाज़ कौन कर रहा था?",
-      "optionsEn": ["Baby owls and forest animals", "Strong wind machines", "Village drummers"],
-      "optionsHi": ["नन्हे उल्लू और जंगल के जानवर", "तेज़ हवा की मशीन", "गाँव के ढोल वाले"],
+      "optionsEn": [
+        "Baby owls and forest animals",
+        "Strong wind machines",
+        "Village drummers"
+      ],
+      "optionsHi": [
+        "नन्हे उल्लू और जंगल के जानवर",
+        "तेज़ हवा की मशीन",
+        "गाँव के ढोल वाले"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How did Meera and Kabir help their new friends?",
       "questionHi": "मीरा और कबीर ने अपने नए दोस्तों की मदद कैसे की?",
-      "optionsEn": ["By leaving fresh water safely", "By cutting branches", "By shouting loudly"],
-      "optionsHi": ["ताज़ा पानी रखकर और सुरक्षा करके", "डालियाँ काटकर", "ज़ोर से चिल्लाकर"],
+      "optionsEn": [
+        "By leaving fresh water safely",
+        "By cutting branches",
+        "By shouting loudly"
+      ],
+      "optionsHi": [
+        "ताज़ा पानी रखकर और सुरक्षा करके",
+        "डालियाँ काटकर",
+        "ज़ोर से चिल्लाकर"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

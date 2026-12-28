@@ -107,30 +107,63 @@
     {
       "questionEn": "What helped Aarav find his way to the Coral Kingdom?",
       "questionHi": "आरव को मूंगा साम्राज्य का रास्ता किसने दिखाया?",
-      "optionsEn": ["A glowing seashell compass", "A paper airplane", "A wooden map"],
-      "optionsHi": ["चमकते सीप वाले कंपास ने", "कागज़ के हवाई जहाज़ ने", "लकड़ी के नक्शे ने"],
+      "optionsEn": [
+        "A glowing seashell compass",
+        "A paper airplane",
+        "A wooden map"
+      ],
+      "optionsHi": [
+        "चमकते सीप वाले कंपास ने",
+        "कागज़ के हवाई जहाज़ ने",
+        "लकड़ी के नक्शे ने"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Who was trapped inside the sunken ship?",
       "questionHi": "डूबे हुए जहाज़ के अंदर कौन फंसा था?",
-      "optionsEn": ["A shy little octopus", "A giant whale", "A grumpy crab"],
-      "optionsHi": ["एक छोटा ऑक्टोपस", "एक बड़ी व्हेल", "एक गुस्सैल केकड़ा"],
+      "optionsEn": [
+        "A shy little octopus",
+        "A giant whale",
+        "A grumpy crab"
+      ],
+      "optionsHi": [
+        "एक छोटा ऑक्टोपस",
+        "एक बड़ी व्हेल",
+        "एक गुस्सैल केकड़ा"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What happened when the Great Pearl was returned to the throne?",
       "questionHi": "महान मोती वापस रखने पर क्या हुआ?",
-      "optionsEn": ["The coral reef bloomed with bright colors again", "The ocean froze", "It started snowing"],
-      "optionsHi": ["मूंगे की चट्टानें फिर से सुंदर रंगों में खिल उठीं", "समुद्र जम गया", "बर्फ़ गिरने लगी"],
+      "optionsEn": [
+        "The coral reef bloomed with bright colors again",
+        "The ocean froze",
+        "It started snowing"
+      ],
+      "optionsHi": [
+        "मूंगे की चट्टानें फिर से सुंदर रंगों में खिल उठीं",
+        "समुद्र जम गया",
+        "बर्फ़ गिरने लगी"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What did Aarav do back on the beach?",
       "questionHi": "तट पर वापस आकर आरव ने क्या किया?",
-      "optionsEn": ["Cleaned up plastic litter on the sand", "Built a sand wall", "Went to sleep"],
-      "optionsHi": ["रेत से प्लास्टिक कचरा साफ़ किया", "रेत की दीवार बनाई", "सोने चला गया"],
+      "optionsEn": [
+        "Cleaned up plastic litter on the sand",
+        "Built a sand wall",
+        "Went to sleep"
+      ],
+      "optionsHi": [
+        "रेत से प्लास्टिक कचरा साफ़ किया",
+        "रेत की दीवार बनाई",
+        "सोने चला गया"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

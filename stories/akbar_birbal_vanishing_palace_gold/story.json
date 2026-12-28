@@ -1,0 +1,169 @@
+{
+  "id": "akbar_birbal_vanishing_palace_gold",
+  "category": "Akbar-Birbal",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "titleEn": "Akbar, Birbal, and the Vanishing Palace Gold",
+  "titleHi": "अकबर, बीरबल और गायब होता शाही सोना",
+  "titleHinglish": "Akbar, Birbal aur Gayab Hota Shahi Sona",
+  "moralEn": "True wisdom solves problems calmly with cleverness instead of blaming innocent people.",
+  "moralHi": "सच्ची बुद्धिमानी बिना किसी निर्दोष पर दोष लगाए, शांति और चतुराई से सच सामने लाती है।",
+  "moralHinglish": "Sacchi buddhimaani bina kisi nirdosh par dosh lagaaye, shaanti aur chaturaai se sach saamne laati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In Emperor Akbar's grand palace, a troubling mystery worried the royal court. Every full-moon night, a pouch of shiny gold coins vanished from the locked treasury room!",
+      "textHi": "बादशाह अकबर के भव्य महल में एक अजीब रहस्य ने दरबार को चिंतित कर रखा था। हर पूर्णिमा की रात शाही खजाने से सोने के सिक्कों की एक थैली गायब हो जाती थी!",
+      "textHinglish": "Baadshah Akbar ke bhavya mahal mein ek ajeeb rahasya ne darbaar ko chintit kar rakha tha. Har poornima ki raat shahi khazaane se sone ke sikkon ki ek thaili gayab ho jaati thi!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "The grumpy treasury minister pointed at the young night guard. 'He stands outside the door all night, Your Majesty! Punish him!' Emperor Akbar frowned and turned to Birbal.",
+      "textHi": "नाराज़ खजांची ने युवा रात के पहरेदार की ओर इशारा किया। 'जहाँपनाह, यह सारी रात दरवाज़े पर खड़ा रहता है! इसे सज़ा दें!' बादशाह अकबर ने बीरबल की ओर देखा।",
+      "textHinglish": "Naaraaz khazaanchi ne yuva raat ke pehredaar ki or ishaara kiya. 'Jahaanpanaah, yeh saari raat darwaze par khada rehta hai! Ise saza dein!' Baadshah Akbar ne Birbal ki or dekha."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Never punish without proof,' said Birbal calmly. He inspected the heavy brass lock—it wasn't broken! Then, smiling thoughtfully, he glanced up at a small latticed window high near the ceiling.",
+      "textHi": "'बिना सबूत किसी को सज़ा नहीं देनी चाहिए,' बीरबल ने शांति से कहा। उन्होंने भारी पीतल का ताला देखा—वह टूटा नहीं था! फिर मुस्कुराकर उन्होंने छत के पास ऊँची जालीदार खिड़की की ओर देखा।",
+      "textHinglish": "'Bina saboot kisi ko saza nahin deni chahiye,' Birbal ne shaanti se kaha. Unhone bhaari peetal ka taala dekha—woh toota nahin tha! Phir muskurakar unhone chhat ke paas oonchi jaalidaar khidki ki or dekha."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Before sunset, Birbal dusted the gold coin pouches with a special invisible powder scented with sweet jasmine oil. 'Whoever touches these coins tonight will carry jasmine wherever they go!' he whispered.",
+      "textHi": "सूरज ढलने से पहले बीरबल ने सोने के सिक्कों की थैलियों पर चमेली की खुशबू वाला एक खास अदृश्य चूर्ण छिड़क दिया। 'आज रात जो भी इन सिक्कों को छुएगा, उससे चमेली की महक आएगी!' वे धीरे से बोले।",
+      "textHinglish": "Suraj dhalne se pehle Birbal ne sone ke sikkon ki thailiyon par chameli ki khushboo wala ek khaas adrishya choorn chhidak diya. 'Aaj raat jo bhi in sikkon ko chhuega, usse chameli ki mehak aayegi!' weh dheere se bole."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "That full-moon night, Birbal and Akbar hid behind a silk curtain across the courtyard. At midnight, a shadow crept onto the roof—not the guard!—and lowered a long hooked bamboo pole through the high window!",
+      "textHi": "उस पूर्णिमा की रात अकबर और बीरबल आँगन में एक रेशमी पर्दे के पीछे छिप गए। आधी रात को छत पर एक परछाईं आई—वह पहरेदार नहीं था!—और ऊँची खिड़की से एक लंबा कांटेदार बाँस अंदर डाला!",
+      "textHinglish": "Us poornima ki raat Akbar aur Birbal aangan mein ek reshmi parde ke peeche chhip gaye. Aadhi raat ko chhat par ek parchhaai aayi—woh pehredaar nahin tha!—aur oonchi khidki se ek lamba kaantedaar baans andar daala!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Next morning in court, Birbal asked everyone to hold out their hands. The young guard's hands were clean and smelled only of sandalwood. Then Birbal walked straight to the grumpy treasury minister!",
+      "textHi": "अगली सुबह दरबार में बीरबल ने सबसे अपने हाथ आगे करने को कहा। युवा पहरेदार के हाथ साफ़ थे और उनसे सिर्फ़ चंदन की महक आ रही थी। फिर बीरबल सीधे उस नाराज़ खजांची के पास पहुँचे!",
+      "textHinglish": "Agli subah darbaar mein Birbal ne sabse apne haath aage karne ko kaha. Yuva pehredaar ke haath saaf the aur unse sirf chandan ki mehak aa rahi thi. Phir Birbal seedhe us naaraaz khazaanchi ke paas pahunche!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "As soon as Birbal lifted the minister's sleeve, the whole hall smelled sweet jasmine—and golden dust sparkled on his fingers! He had used the secret window to blame the guard and hide his own theft!",
+      "textHi": "जैसे ही बीरबल ने खजांची की आस्तीन उठाई, पूरे दरबार में चमेली की खुशबू फैल गई—और उसकी उँगलियों पर सुनहरा चूर्ण चमक रहा था! उसी ने पहरेदार को फँसाकर सोना चुराया था!",
+      "textHinglish": "Jaise hi Birbal ne khazaanchi ki aasteen uthaai, poore darbaar mein chameli ki khushboo phail gayi—aur uski ungliyon par sunahra choorn chamak raha tha! Usi ne pehredaar ko phansaakar sona churaya tha!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "All the stolen gold was returned safely. Emperor Akbar rewarded the honest young guard and smiled proudly: 'Birbal, your jasmine clue shone brighter than a hundred torches!'",
+      "textHi": "सारा चुराया हुआ सोना सुरक्षित वापस मिल गया। बादशाह अकबर ने ईमानदार पहरेदार को इनाम दिया और गर्व से मुस्कुराए: 'बीरबल, तुम्हारे चमेली के सुराग ने सौ मशालों से ज़्यादा उजाला कर दिया!'",
+      "textHinglish": "Saara churaya hua sona surakshit wapas mil gaya. Baadshah Akbar ne imaandaar pehredaar ko inaam diya aur garv se muskuraaye: 'Birbal, tumhare chameli ke suraag ne sau mashaalon se zyaada ujaala kar diya!'"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Who did the treasury minister try to blame for the missing gold?",
+      "questionHi": "खजांची ने गायब सोने का दोष किस पर मढ़ने की कोशिश की?",
+      "optionsEn": [
+        "The young night guard",
+        "The royal chef",
+        "The palace gardener"
+      ],
+      "optionsHi": [
+        "युवा रात के पहरेदार पर",
+        "शाही रसोइये पर",
+        "महल के माली पर"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Birbal sprinkle on the gold coin pouches?",
+      "questionHi": "बीरबल ने सोने के सिक्कों की थैलियों पर क्या छिड़का?",
+      "optionsEn": [
+        "Jasmine-scented invisible powder",
+        "Black pepper",
+        "Red chili"
+      ],
+      "optionsHi": [
+        "चमेली की खुशबू वाला अदृश्य चूर्ण",
+        "काली मिर्च",
+        "लाल मिर्च"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How were the coins being taken out of the locked room?",
+      "questionHi": "ताला लगे कमरे से सिक्के बाहर कैसे निकाले जा रहे थे?",
+      "optionsEn": [
+        "Through a high window using a hooked bamboo pole",
+        "Through the front door",
+        "By digging under the carpet"
+      ],
+      "optionsHi": [
+        "ऊँची खिड़की से कांटेदार बाँस डालकर",
+        "सामने के दरवाज़े से",
+        "कालीन के नीचे खोदकर"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How was the real thief caught in court?",
+      "questionHi": "दरबार में असली चोर कैसे पकड़ा गया?",
+      "optionsEn": [
+        "Jasmine scent and golden dust were on the minister's hands",
+        "He dropped a coin in court",
+        "He confessed right away"
+      ],
+      "optionsHi": [
+        "खजांची के हाथों से चमेली की खुशबू और सुनहरा चूर्ण मिला",
+        "उसने दरबार में सिक्का गिरा दिया",
+        "उसने तुरंत मान लिया"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "canOpen": false
+}

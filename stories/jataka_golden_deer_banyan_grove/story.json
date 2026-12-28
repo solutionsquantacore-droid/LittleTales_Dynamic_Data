@@ -1,0 +1,169 @@
+{
+  "id": "jataka_golden_deer_banyan_grove",
+  "category": "Jataka",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "titleEn": "The Wise Golden Deer of Banyan Grove",
+  "titleHi": "बरगद वन का बुद्धिमान सुनहरा हिरण",
+  "titleHinglish": "Bargad Van ka Buddhimaan Sunahra Hiran",
+  "moralEn": "True courage means standing up with kindness to protect others, even when it is hard.",
+  "moralHi": "सच्चा साहस कठिन समय में भी करुणा के साथ दूसरों की रक्षा करने में होता है।",
+  "moralHinglish": "Saccha saahas kathin samay mein bhi karuna ke saath doosron ki raksha karne mein hota hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Deep inside the peaceful Banyan Grove lived a gentle herd of deer, led by a magnificent stag whose coat shone like warm sunlight. All the woodland creatures trusted his wisdom.",
+      "textHi": "शांत बरगद वन के भीतर हिरणों का एक प्यारा झुंड रहता था, जिसका नेतृत्व एक शानदार सुनहरे हिरण के हाथ में था। जंगल के सभी जीव उसकी समझदारी पर भरोसा करते थे।",
+      "textHinglish": "Shaant Bargad Van ke bheetar hiranon ka ek pyaara jhund rehta tha, jiska netritva ek shaandaar sunahre hiran ke haath mein tha. Jangal ke sabhi jeev uski samajhdaari par bharosa karte the."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One morning, trumpets echoed through the trees! The proud King of the nearby city arrived in the forest with a noisy hunting party, frightening the birds and squirrels.",
+      "textHi": "एक सुबह पेड़ों के बीच तुरही की तेज़ आवाज़ गूँजी! पास के शहर का घमंडी राजा शोर मचाते हुए अपने सिपाहियों के साथ शिकार खेलने आ पहुँचा, जिससे पक्षी और गिलहरियाँ डर गए।",
+      "textHinglish": "Ek subah pedon ke beech turahi ki tez aawaaz goonji! Paas ke shehar ka ghamandi raja shor machaate hue apne sipahiyon ke saath shikaar khelne aa pahuncha, jisse pakshi aur gilhariyan dar gaye."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Soon, the King's soldiers surrounded a grassy clearing where a young mother doe and her tiny spotted fawn huddled nervously behind a fern bush.",
+      "textHi": "जल्द ही राजा के सिपाहियों ने एक हरे मैदान को घेर लिया, जहाँ एक माँ हिरणी और उसका नन्हा चितकबरा बच्चा झाड़ियों के पीछे सहमे बैठे थे।",
+      "textHinglish": "Jald hi raja ke sipahiyon ne ek hare maidan ko gher liya, jahan ek maa hirani aur uska nanha chitkabra baccha jhaadiyon ke peeche sehme baithe the."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Seeing the little fawn trembling, the Wise Golden Deer did not hide. Stepping calmly into the sunlight, he walked straight toward the King with fearless grace.",
+      "textHi": "नन्हे बच्चे को काँपते देख बुद्धिमान सुनहरा हिरण छिपा नहीं। वह शांति से धूप में बाहर निकला और निडर होकर सीधे राजा के सामने जाकर खड़ा हो गया।",
+      "textHinglish": "Nanhe bacche ko kaanpte dekh buddhimaan sunahra hiran chhipa nahin. Woh shaanti se dhoop mein baahar nikla aur nidar hokar seedhe raja ke saamne jaakar khada ho gaya."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Amazed, the King lowered his bow. The Golden Deer spoke gently: 'O King, that mother doe has a little fawn who needs her. Let them go free, and take me in their place.'",
+      "textHi": "हैरान होकर राजा ने अपना धनुष नीचे कर लिया। सुनहरा हिरण विनम्रता से बोला: 'हे राजन, उस हिरणी के पास एक छोटा बच्चा है जिसे माँ की ज़रूरत है। उन्हें जाने दें, और उनकी जगह मुझे ले लें।'",
+      "textHinglish": "Hairaan hokar raja ne apna dhanush neeche kar liya. Sunahra hiran vinamrata se bola: 'He Rajan, us hirani ke paas ek chhota baccha hai jise maa ki zaroorat hai. Unhein jaane dein, aur unki jagah mujhe le lein.'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "The King's heart melted at the stag's selfless kindness. 'Never have I seen a creature so noble,' the King whispered. 'You risk yourself for a little fawn while I came to harm the forest!'",
+      "textHi": "हिरण की इस निस्वार्थ करुणा को देखकर राजा का हृदय पिघल गया। 'मैंने इतना महान जीव कभी नहीं देखा,' राजा धीरे से बोले। 'तुम एक नन्हे बच्चे के लिए खुद को समर्पित कर रहे हो!'",
+      "textHinglish": "Hiran ki is niswaarth karuna ko dekhkar raja ka hriday pighal gaya. 'Maine itna mahaan jeev kabhi nahin dekha,' raja dheere se bole. 'Tum ek nanhe bacche ke liye khud ko samarpit kar rahe ho!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "That very day, the King declared Banyan Grove a safe sanctuary forever! He ordered his guards to lay down their bows and protect every bird, deer, and tree in the kingdom.",
+      "textHi": "उसी दिन राजा ने बरगद वन को हमेशा के लिए एक सुरक्षित अभयारण्य घोषित कर दिया! उन्होंने सिपाहियों को आदेश दिया कि वे हर पक्षी, हिरण और पेड़ की रक्षा करें।",
+      "textHinglish": "Usi din raja ne Bargad Van ko hamesha ke liye ek surakshit abhayaranya ghoshit kar diya! Unhone sipahiyon ko aadesh diya ki weh har pakshi, hiran aur ped ki raksha karein."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "The mother doe nuzzled her happy fawn, and the whole forest bloomed in peace. Under the ancient banyan trees, the Golden Deer watched over his herd for many joyful years.",
+      "textHi": "माँ हिरणी ने अपने खुश बच्चे को प्यार से दुलारा और पूरा जंगल शांति से खिल उठा। पुराने बरगद के पेड़ों के नीचे सुनहरा हिरण कई वर्षों तक अपने झुंड की रक्षा करता रहा।",
+      "textHinglish": "Maa hirani ne apne khush bacche ko pyaar se dulaara aur poora jangal shaanti se khil utha. Puraane bargad ke pedon ke neeche sunahra hiran kai varshon tak apne jhund ki raksha karta raha."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did the Golden Deer step out toward the King?",
+      "questionHi": "सुनहरा हिरण राजा के सामने बाहर क्यों आया?",
+      "optionsEn": [
+        "To protect a mother doe and her little fawn",
+        "To challenge the King to a race",
+        "To ask for golden crowns"
+      ],
+      "optionsHi": [
+        "माँ हिरणी और उसके नन्हे बच्चे को बचाने के लिए",
+        "राजा को दौड़ की चुनौती देने",
+        "सोने का मुकुट माँगने"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the King react to the Golden Deer's kindness?",
+      "questionHi": "सुनहरे हिरण की करुणा देखकर राजा पर क्या असर हुआ?",
+      "optionsEn": [
+        "His heart melted and he lowered his bow",
+        "He got angrier",
+        "He ignored the deer"
+      ],
+      "optionsHi": [
+        "उनका हृदय पिघल गया और उन्होंने धनुष नीचे कर लिया",
+        "उन्हें और गुस्सा आया",
+        "उन्होंने ध्यान नहीं दिया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What promise did the King make for Banyan Grove?",
+      "questionHi": "राजा ने बरगद वन के लिए क्या घोषणा की?",
+      "optionsEn": [
+        "He declared it a safe sanctuary forever",
+        "He cut down the trees",
+        "He built a noisy highway"
+      ],
+      "optionsHi": [
+        "उन्होंने इसे हमेशा के लिए सुरक्षित अभयारण्य घोषित कर दिया",
+        "पेड़ कटवा दिए",
+        "शोर वाली सड़क बनवाई"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What is the main lesson of this Jataka tale?",
+      "questionHi": "इस जातक कथा की मुख्य सीख क्या है?",
+      "optionsEn": [
+        "Compassion and courage protect all living beings",
+        "Running away is always best",
+        "Only kings should be respected"
+      ],
+      "optionsHi": [
+        "करुणा और साहस सभी जीवों की रक्षा करते हैं",
+        "भाग जाना हमेशा बेहतर है",
+        "सिर्फ़ राजाओं का सम्मान हो"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "canOpen": false
+}

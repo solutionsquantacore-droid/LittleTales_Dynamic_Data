@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -14,7 +14,8 @@
       "isPremium": false,
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/story.json",
+      "canOpen": false
     },
     {
       "id": "panchatantra_monkey_crocodile",
@@ -29,7 +30,8 @@
       "isPremium": false,
       "version": 4,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/story.json",
+      "canOpen": false
     },
     {
       "id": "panchatantra_blue_jackal",
@@ -44,7 +46,8 @@
       "isPremium": false,
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/story.json",
+      "canOpen": false
     },
     {
       "id": "mystery_whispering_banyan",
@@ -57,9 +60,10 @@
       "durationMinutes": 4,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_whispering_banyan/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_whispering_banyan/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_whispering_banyan/story.json",
+      "canOpen": false
     },
     {
       "id": "festival_cheeku_midnight_laddu",
@@ -72,9 +76,10 @@
       "durationMinutes": 3,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/festival_cheeku_midnight_laddu/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/festival_cheeku_midnight_laddu/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/festival_cheeku_midnight_laddu/story.json",
+      "canOpen": false
     },
     {
       "id": "adventure_detective_bunny_rainbow",
@@ -87,9 +92,10 @@
       "durationMinutes": 4,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_detective_bunny_rainbow/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_detective_bunny_rainbow/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_detective_bunny_rainbow/story.json",
+      "canOpen": false
     },
     {
       "id": "bedtime_cloud_forgot_rain",
@@ -102,9 +108,10 @@
       "durationMinutes": 3,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/bedtime_cloud_forgot_rain/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/bedtime_cloud_forgot_rain/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/bedtime_cloud_forgot_rain/story.json",
+      "canOpen": false
     },
     {
       "id": "science_tinku_cardboard_rocket",
@@ -117,9 +124,10 @@
       "durationMinutes": 4,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/science_tinku_cardboard_rocket/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/science_tinku_cardboard_rocket/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/science_tinku_cardboard_rocket/story.json",
+      "canOpen": false
     },
     {
       "id": "fantasy_clockmakers_mechanical_bird",
@@ -132,9 +140,10 @@
       "durationMinutes": 7,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_clockmakers_mechanical_bird/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_clockmakers_mechanical_bird/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_clockmakers_mechanical_bird/story.json",
+      "canOpen": false
     },
     {
       "id": "animal_jungle_music_festival",
@@ -147,9 +156,10 @@
       "durationMinutes": 7,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_jungle_music_festival/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_jungle_music_festival/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/animal_jungle_music_festival/story.json",
+      "canOpen": false
     },
     {
       "id": "tenali_rama_whispering_well",
@@ -162,9 +172,10 @@
       "durationMinutes": 6,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/tenali_rama_whispering_well/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/tenali_rama_whispering_well/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/tenali_rama_whispering_well/story.json",
+      "canOpen": false
     },
     {
       "id": "ocean_aarav_coral_kingdom",
@@ -177,9 +188,10 @@
       "durationMinutes": 8,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/ocean_aarav_coral_kingdom/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/ocean_aarav_coral_kingdom/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/ocean_aarav_coral_kingdom/story.json",
+      "canOpen": false
     },
     {
       "id": "fantasy_girl_painted_seasons",
@@ -192,9 +204,90 @@
       "durationMinutes": 7,
       "bedtimeSafe": true,
       "isPremium": false,
-      "version": 1,
+      "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_girl_painted_seasons/images/scene_1.jpg",
-      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_girl_painted_seasons/story.json"
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_girl_painted_seasons/story.json",
+      "canOpen": false
+    },
+    {
+      "id": "akbar_birbal_vanishing_palace_gold",
+      "titleEn": "Akbar, Birbal, and the Vanishing Palace Gold",
+      "titleHi": "अकबर, बीरबल और गायब होता शाही सोना",
+      "titleHinglish": "Akbar, Birbal aur Gayab Hota Shahi Sona",
+      "category": "Akbar-Birbal",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/akbar_birbal_vanishing_palace_gold/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/akbar_birbal_vanishing_palace_gold/story.json",
+      "canOpen": false
+    },
+    {
+      "id": "adventure_floating_lantern_island",
+      "titleEn": "The Train to the Floating Lantern Island",
+      "titleHi": "उड़ते लालटेन द्वीप की रेलगाड़ी",
+      "titleHinglish": "Udte Lalten Dweep ki Railgaadi",
+      "category": "Adventure",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_floating_lantern_island/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_floating_lantern_island/story.json",
+      "canOpen": false
+    },
+    {
+      "id": "space_captain_pip_observatory",
+      "titleEn": "Captain Pip and the Starlight Observatory",
+      "titleHi": "कप्तान पिप और तारों की वेधशाला",
+      "titleHinglish": "Kaptaan Pip aur Taaron ki Vedhshaala",
+      "category": "Space",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 8,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/space_captain_pip_observatory/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/space_captain_pip_observatory/story.json",
+      "canOpen": false
+    },
+    {
+      "id": "humor_bholu_monsoon_cake",
+      "titleEn": "The Baker’s Giant Monsoon Cake",
+      "titleHi": "भोला हलवाई का विशाल मानसून केक",
+      "titleHinglish": "Bhola Halwai ka Vishaal Monsoon Cake",
+      "category": "Humor",
+      "lengthType": "long",
+      "ageRange": "3-8",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/humor_bholu_monsoon_cake/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/humor_bholu_monsoon_cake/story.json",
+      "canOpen": false
+    },
+    {
+      "id": "jataka_golden_deer_banyan_grove",
+      "titleEn": "The Wise Golden Deer of Banyan Grove",
+      "titleHi": "बरगद वन का बुद्धिमान सुनहरा हिरण",
+      "titleHinglish": "Bargad Van ka Buddhimaan Sunahra Hiran",
+      "category": "Jataka",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/jataka_golden_deer_banyan_grove/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/jataka_golden_deer_banyan_grove/story.json",
+      "canOpen": false
     }
   ]
 }

@@ -85,23 +85,48 @@
     {
       "questionEn": "Why didn't Pip rain at first?",
       "questionHi": "शुरू में पिप बारिश क्यों नहीं कर पा रहा था?",
-      "optionsEn": ["He felt shy and worried", "He had no water at all", "He was chasing airplanes"],
-      "optionsHi": ["वह शर्मा रहा था और चिंतित था", "उसके पास पानी नहीं था", "वह हवाई जहाज़ का पीछा कर रहा था"],
+      "optionsEn": [
+        "He felt shy and worried",
+        "He had no water at all",
+        "He was chasing airplanes"
+      ],
+      "optionsHi": [
+        "वह शर्मा रहा था और चिंतित था",
+        "उसके पास पानी नहीं था",
+        "वह हवाई जहाज़ का पीछा कर रहा था"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Who asked Pip for a gentle drizzle?",
       "questionHi": "पिप से हल्की फुहार की विनती किसने की?",
-      "optionsEn": ["A tiny ladybug by the marigolds", "A roaring lion", "A giant thundercloud"],
-      "optionsHi": ["गेंदे के फूल के पास एक छोटी गुबरैली ने", "एक दहाड़ते शेर ने", "एक बड़े बादल ने"],
+      "optionsEn": [
+        "A tiny ladybug by the marigolds",
+        "A roaring lion",
+        "A giant thundercloud"
+      ],
+      "optionsHi": [
+        "गेंदे के फूल के पास एक छोटी गुबरैली ने",
+        "एक दहाड़ते शेर ने",
+        "एक बड़े बादल ने"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How did Pip feel after helping the garden?",
       "questionHi": "बगीचे की मदद करने के बाद पिप को कैसा लगा?",
-      "optionsEn": ["Light, happy, and peaceful", "Angry and tired", "Cold and scared"],
-      "optionsHi": ["हल्का, खुश और शांत", "गुस्सा और थका हुआ", "ठंडा और डरा हुआ"],
+      "optionsEn": [
+        "Light, happy, and peaceful",
+        "Angry and tired",
+        "Cold and scared"
+      ],
+      "optionsHi": [
+        "हल्का, खुश और शांत",
+        "गुस्सा और थका हुआ",
+        "ठंडा और डरा हुआ"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

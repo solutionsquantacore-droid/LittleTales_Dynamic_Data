@@ -107,30 +107,63 @@
     {
       "questionEn": "What made the mechanical bird able to sing?",
       "questionHi": "जादुई चिड़िया किस चीज़ से गा पाती थी?",
-      "optionsEn": ["Sharing real happy memories", "Adding extra batteries", "Painting its wings blue"],
-      "optionsHi": ["सच्ची खुशियों की यादें सुनाने से", "ज़्यादा बैटरी लगाने से", "पंखों को नीला रंगने से"],
+      "optionsEn": [
+        "Sharing real happy memories",
+        "Adding extra batteries",
+        "Painting its wings blue"
+      ],
+      "optionsHi": [
+        "सच्ची खुशियों की यादें सुनाने से",
+        "ज़्यादा बैटरी लगाने से",
+        "पंखों को नीला रंगने से"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Who shared the first happy memory with Maya?",
       "questionHi": "माया को सबसे पहली खुशी की याद किसने सुनाई?",
-      "optionsEn": ["Mrs. Kapoor at the bakery", "The village carpenter", "A sleepy cat"],
-      "optionsHi": ["बेकरी वाली कपूर आंटी ने", "गाँव के बढ़ई ने", "एक सोती बिल्ली ने"],
+      "optionsEn": [
+        "Mrs. Kapoor at the bakery",
+        "The village carpenter",
+        "A sleepy cat"
+      ],
+      "optionsHi": [
+        "बेकरी वाली कपूर आंटी ने",
+        "गाँव के बढ़ई ने",
+        "एक सोती बिल्ली ने"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What memory did Mr. Verma the postman share?",
       "questionHi": "डाकिया वर्मा अंकल ने कौन-सी याद सुनाई?",
-      "optionsEn": ["Teaching his daughter to ride a red bicycle", "Winning a chess match", "Climbing a snowy mountain"],
-      "optionsHi": ["अपनी बेटी को लाल साइकिल चलाना सिखाना", "शतरंज जीतना", "बर्फीले पहाड़ पर चढ़ना"],
+      "optionsEn": [
+        "Teaching his daughter to ride a red bicycle",
+        "Winning a chess match",
+        "Climbing a snowy mountain"
+      ],
+      "optionsHi": [
+        "अपनी बेटी को लाल साइकिल चलाना सिखाना",
+        "शतरंज जीतना",
+        "बर्फीले पहाड़ पर चढ़ना"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How did the town change at the end of the story?",
       "questionHi": "कहानी के अंत में कस्बा कैसे बदल गया?",
-      "optionsEn": ["Neighbors gathered happily every evening", "Everyone moved away", "All the clocks stopped"],
-      "optionsHi": ["पड़ोसी हर शाम खुशी से मिलने लगे", "सब लोग कहीं चले गए", "सारी घड़ियाँ बंद हो गईं"],
+      "optionsEn": [
+        "Neighbors gathered happily every evening",
+        "Everyone moved away",
+        "All the clocks stopped"
+      ],
+      "optionsHi": [
+        "पड़ोसी हर शाम खुशी से मिलने लगे",
+        "सब लोग कहीं चले गए",
+        "सारी घड़ियाँ बंद हो गईं"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

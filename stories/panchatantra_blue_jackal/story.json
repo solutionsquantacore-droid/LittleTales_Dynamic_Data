@@ -129,23 +129,48 @@
     {
       "questionEn": "How did the jackal turn bright blue?",
       "questionHi": "सियार चमकीले नीले रंग का कैसे हुआ?",
-      "optionsEn": ["He painted himself", "He fell into a tub of blue dye", "He ate blue berries"],
-      "optionsHi": ["उसने खुद को रंगा", "वह नीले रंग के टब में गिर गया", "उसने नीले जामुन खाए"],
+      "optionsEn": [
+        "He painted himself",
+        "He fell into a tub of blue dye",
+        "He ate blue berries"
+      ],
+      "optionsHi": [
+        "उसने खुद को रंगा",
+        "वह नीले रंग के टब में गिर गया",
+        "उसने नीले जामुन खाए"
+      ],
       "correctIndex": 1
     },
     {
       "questionEn": "What gave away the blue jackal's secret?",
       "questionHi": "नीले सियार का राज़ कैसे खुला?",
-      "optionsEn": ["He howled at the moon", "He lost his crown", "He fell asleep"],
-      "optionsHi": ["वह चाँद को देखकर हुआँ-हुआँ करने लगा", "उसका मुकुट गिर गया", "वह सो गया"],
+      "optionsEn": [
+        "He howled at the moon",
+        "He lost his crown",
+        "He fell asleep"
+      ],
+      "optionsHi": [
+        "वह चाँद को देखकर हुआँ-हुआँ करने लगा",
+        "उसका मुकुट गिर गया",
+        "वह सो गया"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What is the moral of the story?",
       "questionHi": "इस कहानी से हमें क्या सीख मिलती है?",
-      "optionsEn": ["Truth always comes out", "Pretend to be someone else", "Chase away your friends"],
-      "optionsHi": ["सच्चाई हमेशा सामने आ जाती है", "दूसरों की नकल करो", "अपने दोस्तों को भगा दो"],
+      "optionsEn": [
+        "Truth always comes out",
+        "Pretend to be someone else",
+        "Chase away your friends"
+      ],
+      "optionsHi": [
+        "सच्चाई हमेशा सामने आ जाती है",
+        "दूसरों की नकल करो",
+        "अपने दोस्तों को भगा दो"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

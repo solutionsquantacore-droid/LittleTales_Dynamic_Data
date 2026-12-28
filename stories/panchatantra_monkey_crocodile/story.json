@@ -85,23 +85,48 @@
     {
       "questionEn": "What fruit did the monkey share with the crocodile?",
       "questionHi": "बंदर ने मगरमच्छ को कौन सा फल दिया?",
-      "optionsEn": ["Sweet Jamuns", "Yellow Bananas", "Green Mangoes"],
-      "optionsHi": ["मीठे जामुन", "पीले केले", "हरे आम"],
+      "optionsEn": [
+        "Sweet Jamuns",
+        "Yellow Bananas",
+        "Green Mangoes"
+      ],
+      "optionsHi": [
+        "मीठे जामुन",
+        "पीले केले",
+        "हरे आम"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Where did the clever monkey say he left his heart?",
       "questionHi": "चतुर बंदर ने अपना दिल कहाँ छोड़ा होना बताया?",
-      "optionsEn": ["In the river", "Up on the jamun tree", "In a cave"],
-      "optionsHi": ["नदी में", "जामुन के पेड़ पर", "एक गुफा में"],
+      "optionsEn": [
+        "In the river",
+        "Up on the jamun tree",
+        "In a cave"
+      ],
+      "optionsHi": [
+        "नदी में",
+        "जामुन के पेड़ पर",
+        "एक गुफा में"
+      ],
       "correctIndex": 1
     },
     {
       "questionEn": "What helped the monkey escape safely?",
       "questionHi": "बंदर को सुरक्षित बचने में किस चीज़ ने मदद की?",
-      "optionsEn": ["Quick thinking", "Running fast", "Shouting loudly"],
-      "optionsHi": ["सूझबूझ और समझदारी", "तेज़ दौड़ना", "ज़ोर से चिल्लाना"],
+      "optionsEn": [
+        "Quick thinking",
+        "Running fast",
+        "Shouting loudly"
+      ],
+      "optionsHi": [
+        "सूझबूझ और समझदारी",
+        "तेज़ दौड़ना",
+        "ज़ोर से चिल्लाना"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

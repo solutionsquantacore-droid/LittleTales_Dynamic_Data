@@ -1,0 +1,169 @@
+{
+  "id": "space_captain_pip_observatory",
+  "category": "Space",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 8,
+  "titleEn": "Captain Pip and the Starlight Observatory",
+  "titleHi": "कप्तान पिप और तारों की वेधशाला",
+  "titleHinglish": "Kaptaan Pip aur Taaron ki Vedhshaala",
+  "moralEn": "Curiosity and a helping heart can take even the tiniest explorer to the stars.",
+  "moralHi": "जिज्ञासा और मदद करने की भावना सबसे छोटे खोजी को भी तारों तक पहुँचा सकती है।",
+  "moralHinglish": "Jigyaasa aur madad karne ki bhaavna sabse chhote khoji ko bhi taaron tak pahuncha sakti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a cozy attic observatory lived Pip, a tiny brown mouse wearing brass goggles. Using an empty jam jar and two magnifying lenses, Pip built his very own telescope!",
+      "textHi": "एक आरामदायक अटारी की वेधशाला में पीतल का चश्मा पहने पिप नाम का एक छोटा भूरा चूहा रहता था। खाली जैम की बोतल और दो लेंस से उसने अपनी खुद की दूरबीन बनाई!",
+      "textHinglish": "Ek aaramdayak ataari ki vedhshaala mein peetal ka chashma pehne Pip naam ka ek chhota bhoora chooha rehta tha. Khaali jam ki botal aur do lens se usne apni khud ki doorbeen banaai!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One clear night, Pip peered through his telescope and gasped! A little comet named Twinkle was drifting slowly past the Moon—and her bright sparkling tail had faded away!",
+      "textHi": "एक साफ़ रात को पिप ने दूरबीन से देखा और चौंक गया! ट्विंकल नाम का एक छोटा धूमकेतु चाँद के पास से धीरे-धीरे गुज़र रहा था—और उसकी चमकती पूँछ फीकी पड़ गई थी!",
+      "textHinglish": "Ek saaf raat ko Pip ne doorbeen se dekha aur chaunk gaya! Twinkle naam ka ek chhota dhoomketu chaand ke paas se dheere-dheere guzar raha tha—aur uski chamakti poonchh pheeki pad gayi thi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'She must be out of stardust!' Pip squeaked. He stitched together a colorful patchwork hot-air balloon, packed a basket of glowing moon-crystals, and floated upward into the starry night!",
+      "textHi": "'उसकी तारों की धूल खत्म हो गई होगी!' पिप ने कहा। उसने रंग-बिरंगे कपड़ों से एक हॉट-एयर गुब्बारा बनाया, टोकरी में चमकते चाँद-रत्न रखे और तारों भरी रात में ऊपर उड़ चला!",
+      "textHinglish": "'Uski taaron ki dhool khatam ho gayi hogi!' Pip ne kaha. Usne rang-birange kapdon se ek hot-air gubbaara banaaya, tokri mein chamakte chaand-ratna rakhe aur taaron bhari raat mein upar ud chala!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "High above Earth, Pip sailed past the smiling crescent Moon and waved at the Big Dipper constellation. Friendly stardust sprites danced around his balloon, pointing toward a quiet silver nebula.",
+      "textHi": "धरती से बहुत ऊपर पिप मुस्कुराते अर्धचंद्र के पास से गुज़रा और सप्तर्षि तारामंडल को हाथ हिलाया। प्यारी तारों की परियों ने उसे एक शांत चाँदी जैसे बादल की ओर रास्ता दिखाया।",
+      "textHinglish": "Dharti se bahut upar Pip muskuraate ardhachandra ke paas se guzra aur Saptarishi taaramandal ko haath hilaya. Pyaari taaron ki pariyon ne use ek shaant chaandi jaise baadal ki or rasta dikhaya."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "There sat little Twinkle the comet, shivering softly. 'I flew too far from the Sun's warm glow,' she sighed, 'so my icy sparkles stopped shining!'",
+      "textHi": "वहाँ छोटा धूमकेतु ट्विंकल धीरे-धीरे काँप रहा था। 'मैं सूरज की गरम रोशनी से बहुत दूर आ गया,' उसने कहा, 'इसलिए मेरी बर्फीली चमक बुझ गई!'",
+      "textHinglish": "Wahan chhota dhoomketu Twinkle dheere-dheere kaanp raha tha. 'Main suraj ki garam roshni se bahut door aa gaya,' usne kaha, 'isliye meri barfeeli chamak bujh gayi!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Captain Pip opened his basket of warm moon-crystals and sprinkled golden stardust across Twinkle's icy crown. Then he tied a silk tow-rope to guide her gently back toward the Sun's warm rays!",
+      "textHi": "कप्तान पिप ने अपनी टोकरी खोली और ट्विंकल पर सुनहरी तारों की धूल छिड़की। फिर उसने एक रेशमी रस्सी बांधकर उसे धीरे-धीरे सूरज की गुनगुनी किरणों की ओर रास्ता दिखाया!",
+      "textHinglish": "Kaptaan Pip ne apni tokri kholi aur Twinkle par sunahri taaron ki dhool chhidki. Phir usne ek reshmi rassi baandhkar use dheere-dheere suraj ki gunguni kirnon ki or rasta dikhaya!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "WHOOSH! As warm sunlight touched Twinkle's ice, a dazzling rainbow-gold tail burst behind her! She zipped happily across the cosmos, showering Pip's balloon with twinkling sparkles.",
+      "textHi": "फुर्र! जैसे ही सूरज की गरम रोशनी ट्विंकल की बर्फ़ से मिली, उसके पीछे एक शानदार सुनहरी-इंद्रधनुषी पूँछ चमक उठी! वह खुशी से अंतरिक्ष में दौड़ पड़ी।",
+      "textHinglish": "Phurr! Jaise hi suraj ki garam roshni Twinkle ki barf se mili, uske peeche ek shaandaar sunahri-indradhanushi poonchh chamak uthi! Woh khushi se antariksh mein daud padi."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Back in his attic observatory, Pip sketched the bright comet in his star logbook. Every night after that, Twinkle winked down at Captain Pip from the velvet sky.",
+      "textHi": "अपनी अटारी वेधशाला में वापस आकर पिप ने अपनी किताब में चमकते धूमकेतु का चित्र बनाया। उसके बाद हर रात ट्विंकल आसमान से कप्तान पिप को देखकर चमकती थी।",
+      "textHinglish": "Apni ataari vedhshaala mein wapas aakar Pip ne apni kitaab mein chamakte dhoomketu ka chitra banaaya. Uske baad har raat Twinkle aasmaan se Kaptaan Pip ko dekhkar chamakti thi."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Pip use to build his telescope?",
+      "questionHi": "पिप ने अपनी दूरबीन किस चीज़ से बनाई?",
+      "optionsEn": [
+        "An empty jam jar and two lenses",
+        "A wooden broomstick",
+        "A metal bucket"
+      ],
+      "optionsHi": [
+        "खाली जैम की बोतल और दो लेंस से",
+        "लकड़ी की झाड़ू से",
+        "लोहे की बाल्टी से"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What problem did Twinkle the comet have?",
+      "questionHi": "ट्विंकल धूमकेतु को क्या परेशानी थी?",
+      "optionsEn": [
+        "Her bright sparkling tail had faded away",
+        "She lost her hat",
+        "She was stuck on a tree"
+      ],
+      "optionsHi": [
+        "उसकी चमकती पूँछ फीकी पड़ गई थी",
+        "उसकी टोपी खो गई थी",
+        "वह पेड़ पर अटक गई थी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Pip travel up into space?",
+      "questionHi": "पिप अंतरिक्ष में कैसे गया?",
+      "optionsEn": [
+        "In a patchwork hot-air balloon",
+        "On a bicycle",
+        "In a submarine"
+      ],
+      "optionsHi": [
+        "रंग-बिरंगे हॉट-एयर गुब्बारे में",
+        "साइकिल पर",
+        "पनडुब्बी में"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What made Twinkle's tail shine brightly again?",
+      "questionHi": "ट्विंकल की पूँछ फिर से कैसे चमक उठी?",
+      "optionsEn": [
+        "Stardust and warm sunlight",
+        "Cold ice cubes",
+        "Loud music"
+      ],
+      "optionsHi": [
+        "तारों की धूल और सूरज की गरम किरणों से",
+        "ठंडी बर्फ़ से",
+        "तेज़ संगीत से"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "canOpen": false
+}

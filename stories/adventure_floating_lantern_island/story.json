@@ -1,0 +1,169 @@
+{
+  "id": "adventure_floating_lantern_island",
+  "category": "Adventure",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "titleEn": "The Train to the Floating Lantern Island",
+  "titleHi": "उड़ते लालटेन द्वीप की रेलगाड़ी",
+  "titleHinglish": "Udte Lalten Dweep ki Railgaadi",
+  "moralEn": "When we share our light with others, even the darkest sky glows warmly.",
+  "moralHi": "जब हम अपनी रोशनी दूसरों के साथ बाँटते हैं, तो सबसे अंधेरा आसमान भी जगमगा उठता है।",
+  "moralHinglish": "Jab hum apni roshni doosron ke saath baantte hain, toh sabse andhera aasmaan bhi jagmaga uthta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "On a misty silver evening, siblings Riya and Dev heard a gentle 'Choo-choo!' behind their garden hedge. There stood a miniature brass steam train glowing with warm amber windows!",
+      "textHi": "एक धुंध भरी चाँदनी शाम को रिया और देव को बगीचे की बाड़ के पीछे से धीमी 'छुक-छुक!' सुनाई दी। वहाँ सुनहरी खिड़कियों वाली एक नन्ही पीतल की भाप वाली रेलगाड़ी खड़ी थी!",
+      "textHinglish": "Ek dhundh bhari chaandni shaam ko Riya aur Dev ko bageeche ki baad ke peeche se dheemi 'Chhuk-chhuk!' sunaai di. Wahan sunahri khidkiyon wali ek nanhi peetal ki bhaap wali railgaadi khadi thi!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "As soon as they stepped aboard, silver starlight tracks unrolled into the sky! With a puff of lavender steam, the little train climbed smoothly up into the moonlit clouds.",
+      "textHi": "जैसे ही दोनों उसमें चढ़े, आसमान में चाँदी जैसी तारों की पटरियाँ बिछ गईं! बैंगनी भाप के साथ नन्ही रेलगाड़ी चाँदनी बादलों के ऊपर उड़ चली।",
+      "textHinglish": "Jaise hi dono usmein chadhe, aasmaan mein chaandi jaisi taaron ki patriyan bichh gayin! Baingani bhaap ke saath nanhi railgaadi chaandni baadalon ke upar ud chali."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Soon they arrived at Floating Lantern Island—a dreamy cloud-garden where hundreds of colorful paper lanterns drifted above wooden bridges. Yet the tallest tower at the center stood dark!",
+      "textHi": "जल्द ही वे उड़ते लालटेन द्वीप पर पहुँचे—बादलों का एक सुंदर बगीचा जहाँ लकड़ी के पुलों के ऊपर सैकड़ों रंग-बिरंगे कागज़ के लालटेन तैर रहे थे। पर बीच की सबसे ऊँची मीनार अंधेरी थी!",
+      "textHinglish": "Jald hi weh Udte Lalten Dweep par pahunche—baadalon ka ek sundar bageecha jahan lakdi ke pulon ke upar saikdon rang-birange kaagaz ke lalten tair rahe the. Par beech ki sabse oonchi meenaar andheri thi!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "At the tower steps sat Grandpa Noor, the old lantern-maker, looking worried. 'A gust of wind blew out the Sky Beacon!' he sighed. 'Without it, wandering fireflies and night birds can't find their way home!'",
+      "textHi": "मीनार की सीढ़ियों पर बूढ़े लालटेन बनाने वाले नूर दादा चिंतित बैठे थे। 'तेज़ हवा ने आसमानी दीप बुझा दिया!' उन्होंने कहा। 'इसके बिना भटके हुए जुगनू और रात के पक्षी घर नहीं लौट पाएंगे!'",
+      "textHinglish": "Meenaar ki seedhiyon par boodhe lalten banaane waale Noor Dada chintit baithe the. 'Tez hawa ne aasmaani deep bujha diya!' unhone kaha. 'Iske bina bhatke hue jugnu aur raat ke pakshi ghar nahin laut paayenge!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "'We'll help you relight it!' smiled Riya and Dev. Together, they climbed the winding spiral staircase inside the tower, carrying small glowing paper lanterns to light every step.",
+      "textHi": "'हम इसे फिर से जलाने में मदद करेंगे!' रिया और देव ने मुस्कुराकर कहा। वे छोटे चमकते लालटेन लेकर मीनार की घुमावदार सीढ़ियाँ चढ़ते हुए ऊपर गए।",
+      "textHinglish": "'Hum ise phir se jalaane mein madad karenge!' Riya aur Dev ne muskurakar kaha. Weh chhote chamakte lalten lekar meenaar ki ghumaavdaar seedhiyan chadhte hue upar gaye."
+    },
+    {
+      "sceneId": 6,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "At the top, the crystal Sky Beacon had three missing colored glass panes! Dev spotted them resting safely in a cloud-nest nearby, and Riya carefully fitted each glowing pane back into its brass frame.",
+      "textHi": "ऊपर पहुँचकर देखा कि काँच के आसमानी दीप के तीन रंगीन शीशे गायब थे! देव ने उन्हें पास के बादल-घोंसले में ढूँढ निकाला, और रिया ने हर शीशे को वापस पीतल के फ्रेम में जड़ दिया।",
+      "textHinglish": "Upar pahunchkar dekha ki kaanch ke aasmaani deep ke teen rangeen sheeshe gayab the! Dev ne unhein paas ke baadal-ghonsle mein dhoondh nikaala, aur Riya ne har sheeshe ko wapas peetal ke frame mein jad diya."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "When Grandpa Noor touched his spark-wand to the wick—WHOOSH! The Sky Beacon blazed like a warm golden sun, guiding hundreds of grateful fireflies and white owls safely across the clouds!",
+      "textHi": "जैसे ही नूर दादा ने बाती पर चिंगारी छुआई—फुर्र! आसमानी दीप सुनहरे सूरज की तरह चमक उठा, जिससे सैकड़ों जुगनू और सफ़ेद उल्लू सुरक्षित अपने घर लौट आए!",
+      "textHinglish": "Jaise hi Noor Dada ne baati par chingaari chhuaai—phurr! Aasmaani deep sunahre suraj ki tarah chamak utha, jisse saikdon jugnu aur safed ullu surakshit apne ghar laut aaye!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Grandpa Noor gifted Riya and Dev two pocket-sized star lanterns before the brass train carried them gently back to their garden—just in time for a cozy bedtime.",
+      "textHi": "नूर दादा ने रिया और देव को दो जेब में रखने वाले तारा-लालटेन उपहार में दिए, और पीतल की रेलगाड़ी उन्हें धीरे से उनके बगीचे में वापस ले आई—सोने के ठीक समय पर!",
+      "textHinglish": "Noor Dada ne Riya aur Dev ko do jeb mein rakhne waale taara-lalten uphaar mein diye, aur peetal ki railgaadi unhein dheere se unke bageeche mein wapas le aayi—sone ke theek samay par!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What carried Riya and Dev up into the moonlit clouds?",
+      "questionHi": "रिया और देव को चाँदनी बादलों के ऊपर कौन ले गया?",
+      "optionsEn": [
+        "A miniature brass steam train",
+        "A giant eagle",
+        "A magic carpet"
+      ],
+      "optionsHi": [
+        "नन्ही पीतल की भाप वाली रेलगाड़ी",
+        "एक बड़ा गरुड़",
+        "एक जादुई कालीन"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why was Grandpa Noor worried?",
+      "questionHi": "नूर दादा क्यों चिंतित थे?",
+      "optionsEn": [
+        "The Sky Beacon had gone dark",
+        "He lost his glasses",
+        "It started snowing"
+      ],
+      "optionsHi": [
+        "आसमानी दीप बुझ गया था",
+        "उनका चश्मा खो गया था",
+        "बर्फ़ गिरने लगी थी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What was missing from the crystal Sky Beacon?",
+      "questionHi": "आसमानी दीप में से क्या गायब था?",
+      "optionsEn": [
+        "Three colored glass panes",
+        "The brass roof",
+        "A wooden ladder"
+      ],
+      "optionsHi": [
+        "तीन रंगीन काँच के शीशे",
+        "पीतल की छत",
+        "लकड़ी की सीढ़ी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who found their way home once the Sky Beacon was relit?",
+      "questionHi": "आसमानी दीप जलने पर कौन सुरक्षित घर लौट पाया?",
+      "optionsEn": [
+        "Wandering fireflies and night birds",
+        "Lost pirate ships",
+        "Mountain goats"
+      ],
+      "optionsHi": [
+        "भटके हुए जुगनू और रात के पक्षी",
+        "खोए समुद्री जहाज़",
+        "पहाड़ी बकरियाँ"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "canOpen": false
+}

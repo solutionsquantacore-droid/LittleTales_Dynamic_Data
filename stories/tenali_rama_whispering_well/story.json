@@ -107,30 +107,63 @@
     {
       "questionEn": "What did Makhan ask villagers to drop into the well?",
       "questionHi": "माखन ने गाँव वालों से कुएँ में क्या डालने को कहा?",
-      "optionsEn": ["Two silver coins", "Fresh flowers", "Sweet mangoes"],
-      "optionsHi": ["दो चाँदी के सिक्के", "ताज़े फूल", "मीठे आम"],
+      "optionsEn": [
+        "Two silver coins",
+        "Fresh flowers",
+        "Sweet mangoes"
+      ],
+      "optionsHi": [
+        "दो चाँदी के सिक्के",
+        "ताज़े फूल",
+        "मीठे आम"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What clue did Tenali Rama notice near the bushes?",
       "questionHi": "तेनाली रामा ने झाड़ियों के पास क्या सुराग देखा?",
-      "optionsEn": ["Fresh muddy footprints leading to a tunnel", "A pile of gold bricks", "A broken ladder"],
-      "optionsHi": ["सुरंग की ओर जाते ताज़ा मिट्टी के पैरों के निशान", "सोने की ईंटें", "टूटी हुई सीढ़ी"],
+      "optionsEn": [
+        "Fresh muddy footprints leading to a tunnel",
+        "A pile of gold bricks",
+        "A broken ladder"
+      ],
+      "optionsHi": [
+        "सुरंग की ओर जाते ताज़ा मिट्टी के पैरों के निशान",
+        "सोने की ईंटें",
+        "टूटी हुई सीढ़ी"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Where was the 'Spirit of the Well' really hiding?",
       "questionHi": "'कुएँ की आत्मा' असल में कहाँ छिपी थी?",
-      "optionsEn": ["At the bottom of the dry well via a secret tunnel", "Up in a coconut tree", "Inside the royal palace"],
-      "optionsHi": ["एक गुप्त सुरंग के ज़रिए सूखे कुएँ के नीचे", "नारियल के पेड़ पर", "शाही महल के अंदर"],
+      "optionsEn": [
+        "At the bottom of the dry well via a secret tunnel",
+        "Up in a coconut tree",
+        "Inside the royal palace"
+      ],
+      "optionsHi": [
+        "एक गुप्त सुरंग के ज़रिए सूखे कुएँ के नीचे",
+        "नारियल के पेड़ पर",
+        "शाही महल के अंदर"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What happened to the villagers' silver coins?",
       "questionHi": "गाँव वालों के चाँदी के सिक्कों का क्या हुआ?",
-      "optionsEn": ["Every coin was returned safely", "They fell into the river", "Makhan kept them"],
-      "optionsHi": ["सभी सिक्के सुरक्षित वापस मिल गए", "वे नदी में गिर गए", "माखन ने रख लिए"],
+      "optionsEn": [
+        "Every coin was returned safely",
+        "They fell into the river",
+        "Makhan kept them"
+      ],
+      "optionsHi": [
+        "सभी सिक्के सुरक्षित वापस मिल गए",
+        "वे नदी में गिर गए",
+        "माखन ने रख लिए"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

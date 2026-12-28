@@ -85,23 +85,48 @@
     {
       "questionEn": "What went missing after the summer rain?",
       "questionHi": "गर्मियों की बारिश के बाद क्या गायब हो गया था?",
-      "optionsEn": ["The sky's rainbow", "Bunny's carrots", "The moon"],
-      "optionsHi": ["आसमान का इंद्रधनुष", "बन्नी की गाजर", "चाँद"],
+      "optionsEn": [
+        "The sky's rainbow",
+        "Bunny's carrots",
+        "The moon"
+      ],
+      "optionsHi": [
+        "आसमान का इंद्रधनुष",
+        "बन्नी की गाजर",
+        "चाँद"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Who had the yellow and orange rainbow colors?",
       "questionHi": "पीला और नारंगी रंग किसके पास था?",
-      "optionsEn": ["Sunny Sunflower", "A sleeping bear", "A gray rock"],
-      "optionsHi": ["सूरजमुखी के फूल के पास", "सोते हुए भालू के पास", "एक पत्थर के पास"],
+      "optionsEn": [
+        "Sunny Sunflower",
+        "A sleeping bear",
+        "A gray rock"
+      ],
+      "optionsHi": [
+        "सूरजमुखी के फूल के पास",
+        "सोते हुए भालू के पास",
+        "एक पत्थर के पास"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How did the rainbow return to the sky?",
       "questionHi": "इंद्रधनुष वापस आसमान में कैसे आया?",
-      "optionsEn": ["Everyone worked together to bounce the colors back", "They painted the clouds with mud", "They waited until winter"],
-      "optionsHi": ["सबने मिलकर रंगों को वापस उछाला", "मिट्टी से बादल रंगे", "सर्दियों तक इंतज़ार किया"],
+      "optionsEn": [
+        "Everyone worked together to bounce the colors back",
+        "They painted the clouds with mud",
+        "They waited until winter"
+      ],
+      "optionsHi": [
+        "सबने मिलकर रंगों को वापस उछाला",
+        "मिट्टी से बादल रंगे",
+        "सर्दियों तक इंतज़ार किया"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }

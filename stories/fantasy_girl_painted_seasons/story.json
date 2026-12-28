@@ -107,30 +107,63 @@
     {
       "questionEn": "Why did Tara climb Misty Mountain?",
       "questionHi": "तारा धुंध भरे पहाड़ पर क्यों चढ़ी?",
-      "optionsEn": ["Because Winter stayed too long and Spring hadn't arrived", "To find a lost puppy", "To pick apples"],
-      "optionsHi": ["क्योंकि सर्दी बहुत ज़्यादा ठहर गई थी और वसंत नहीं आया था", "खोए पिल्ले को ढूँढने", "सेब तोड़ने"],
+      "optionsEn": [
+        "Because Winter stayed too long and Spring hadn't arrived",
+        "To find a lost puppy",
+        "To pick apples"
+      ],
+      "optionsHi": [
+        "क्योंकि सर्दी बहुत ज़्यादा ठहर गई थी और वसंत नहीं आया था",
+        "खोए पिल्ले को ढूँढने",
+        "सेब तोड़ने"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "Why was King Winter refusing to leave?",
       "questionHi": "सर्दी राजा जाने से मना क्यों कर रहे थे?",
-      "optionsEn": ["He felt sad thinking nobody wanted him", "He lost his sleigh", "He was stuck in mud"],
-      "optionsHi": ["उन्हें लगा कि कोई उन्हें पसंद नहीं करता", "उनकी गाड़ी खो गई थी", "वे कीचड़ में फंसे थे"],
+      "optionsEn": [
+        "He felt sad thinking nobody wanted him",
+        "He lost his sleigh",
+        "He was stuck in mud"
+      ],
+      "optionsHi": [
+        "उन्हें लगा कि कोई उन्हें पसंद नहीं करता",
+        "उनकी गाड़ी खो गई थी",
+        "वे कीचड़ में फंसे थे"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "How did Tara cheer up King Winter?",
       "questionHi": "तारा ने सर्दी राजा को खुश कैसे किया?",
-      "optionsEn": ["She painted the good things Winter brings, like cozy rest for seeds", "She gave him ice cream", "She shouted at him"],
-      "optionsHi": ["उसने सर्दी की अच्छी बातें और बीजों के आराम का महत्व दिखाया", "उन्हें आइसक्रीम दी", "उन पर चिल्लाई"],
+      "optionsEn": [
+        "She painted the good things Winter brings, like cozy rest for seeds",
+        "She gave him ice cream",
+        "She shouted at him"
+      ],
+      "optionsHi": [
+        "उसने सर्दी की अच्छी बातें और बीजों के आराम का महत्व दिखाया",
+        "उन्हें आइसक्रीम दी",
+        "उन पर चिल्लाई"
+      ],
       "correctIndex": 0
     },
     {
       "questionEn": "What do the four seasons do together at the end?",
       "questionHi": "अंत में चारों मौसम मिलकर क्या करते हैं?",
-      "optionsEn": ["Take turns in balance to keep Earth alive", "Stay frozen forever", "Have a race"],
-      "optionsHi": ["अपनी बारी से आकर धरती को खुशहाल रखते हैं", "हमेशा के लिए जम जाते हैं", "दौड़ लगाते हैं"],
+      "optionsEn": [
+        "Take turns in balance to keep Earth alive",
+        "Stay frozen forever",
+        "Have a race"
+      ],
+      "optionsHi": [
+        "अपनी बारी से आकर धरती को खुशहाल रखते हैं",
+        "हमेशा के लिए जम जाते हैं",
+        "दौड़ लगाते हैं"
+      ],
       "correctIndex": 0
     }
-  ]
+  ],
+  "canOpen": false
 }
