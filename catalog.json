@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -15,7 +15,7 @@
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_clever_rabbit/story.json",
-      "canOpen": true
+      "canOpen": false
     },
     {
       "id": "panchatantra_monkey_crocodile",
@@ -31,7 +31,7 @@
       "version": 4,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_crocodile/story.json",
-      "canOpen": true
+      "canOpen": false
     },
     {
       "id": "panchatantra_blue_jackal",
@@ -47,7 +47,7 @@
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_blue_jackal/story.json",
-      "canOpen": true
+      "canOpen": false
     },
     {
       "id": "mystery_whispering_banyan",
@@ -63,7 +63,7 @@
       "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_whispering_banyan/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_whispering_banyan/story.json",
-      "canOpen": true
+      "canOpen": false
     },
     {
       "id": "festival_cheeku_midnight_laddu",
@@ -79,7 +79,7 @@
       "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/festival_cheeku_midnight_laddu/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/festival_cheeku_midnight_laddu/story.json",
-      "canOpen": true
+      "canOpen": false
     },
     {
       "id": "adventure_detective_bunny_rainbow",
@@ -143,7 +143,7 @@
       "version": 2,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_clockmakers_mechanical_bird/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_clockmakers_mechanical_bird/story.json",
-      "canOpen": true
+      "canOpen": false
     },
     {
       "id": "animal_jungle_music_festival",
@@ -223,7 +223,7 @@
       "version": 1,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/akbar_birbal_vanishing_palace_gold/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/akbar_birbal_vanishing_palace_gold/story.json",
-      "canOpen": true
+      "canOpen": false
     },
     {
       "id": "adventure_floating_lantern_island",
