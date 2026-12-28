@@ -1,0 +1,108 @@
+{
+  "id": "humor_chintus_playful_shadow",
+  "category": "Humor",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "Chintu’s Playful Shadow",
+  "titleHi": "चिंटू की शरारती परछाईं",
+  "titleHinglish": "Chintu ki Sharaarati Parchhaai",
+  "moralEn": "A playful attitude turns even silly surprises into laughter and fun.",
+  "moralHi": "हँसमुख स्वभाव से मज़ेदार अनोखी बातें भी खेल और खुशी बन जाती हैं।",
+  "moralHinglish": "Hansmukh swabhaav se mazedaar anokhi baatein bhi khel aur khushi ban jaati hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "One bright sunny morning, six-year-old Chintu stepped into the courtyard to stretch—and noticed his dark shadow on the yellow wall wasn't copying him at all!",
+      "textHi": "एक चमकीली सुबह छह साल का चिंटू आँगन में आया—और उसने देखा कि पीली दीवार पर उसकी परछाईं उसकी नकल ही नहीं कर रही थी!",
+      "textHinglish": "Ek chamkeeli subah chhah saal ka Chintu aangan mein aaya—aur usne dekha ki peeli deewar par uski parchhaai uski nakal hi nahin kar rahi thi!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "When Chintu stood still with hands on his hips, his mischievous shadow stretched out long rabbit ears and hopped sideways across the bricks!",
+      "textHi": "जब चिंटू कमर पर हाथ रखकर सीधा खड़ा हुआ, तो उसकी शरारती परछाईं ने खरगोश जैसे लंबे कान बना लिए और दीवार पर कूदने लगी!",
+      "textHinglish": "Jab Chintu kamar par haath rakhkar seedha khada hua, toh uski sharaarati parchhaai ne khargosh jaise lambe kaan bana liye aur deewar par koodne lagi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Hey! Come back here!' giggled Chintu, trying to step on his shadow's toes. WHOOSH! The shadow ducked behind a flower pot and waved with three silly arms!",
+      "textHi": "'अरे! इधर आओ!' चिंटू खिलखिलाकर परछाईं को पकड़ने दौड़ा। फुर्र! परछाईं गमले के पीछे छिप गई और हाथ हिलाकर चिढ़ाने लगी!",
+      "textHinglish": "'Are! Idhar aao!' Chintu khilkhilaakar parchhaai ko pakadne dauda. Phurr! Parchhaai gamla ke peeche chhip gayi aur haath hilaakar chidhaane lagi!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Chintu had a clever idea. He hummed a bouncy tune and started doing a funny penguin waddle and spin!",
+      "textHi": "चिंटू को एक मज़ेदार उपाय सूझा। उसने एक प्यारी धुन गुनगुनाई और खुद पेंगुइन की तरह मजे से नाचने लगा!",
+      "textHinglish": "Chintu ko ek mazedaar upaay soojha. Usne ek pyaari dhun gungunaai aur khud penguin ki tarah maze se naachne laga!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "The shadow couldn't resist! Out it popped, twirling and clapping in perfect sync with Chintu's dance steps while Grandma clapped from the doorway!",
+      "textHi": "परछाईं खुद को रोक नहीं पाई! वह भी बाहर आकर चिंटू के साथ ताल मिलाकर नाचने लगी और दादी दरवाज़े से तालियाँ बजाने लगीं!",
+      "textHinglish": "Parchhaai khud ko rok nahin paai! Woh bhi baahar aakar Chintu ke saath taal milaakar naachne lagi aur Dadi darwaze se taaliyan bajaane lagin!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "From that morning on, Chintu and his shadow were best dance partners—making shadow-birds and shadow-elephants on the wall every sunny afternoon!",
+      "textHi": "उस सुबह के बाद से चिंटू और उसकी परछाईं सबसे अच्छे दोस्त बन गए—हर धूप भरी दोपहर दीवार पर चिड़िया और हाथी के खेल खेलते हुए!",
+      "textHinglish": "Us subah ke baad se Chintu aur uski parchhaai sabse acche dost ban gaye—har dhoop bhari dopahar deewar par chidiya aur haathi ke khel khelte hue!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Chintu's shadow do on the wall?",
+      "questionHi": "दीवार पर चिंटू की परछाईं ने क्या किया?",
+      "optionsEn": ["Made rabbit ears and hopped playfully", "Fell asleep", "Turned bright green"],
+      "optionsHi": ["खरगोश जैसे कान बनाकर कूदने लगी", "सो गई", "हरी हो गई"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Chintu get his shadow to join him?",
+      "questionHi": "चिंटू ने अपनी परछाईं को साथ खेलने के लिए कैसे मनाया?",
+      "optionsEn": ["He hummed a tune and did a funny dance", "He closed the curtains", "He shouted at the wall"],
+      "optionsHi": ["धुन गुनगुनाकर मज़ेदार नाच किया", "पर्दे बंद कर दिए", "दीवार पर चिल्लाया"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Chintu and his shadow make together afterward?",
+      "questionHi": "इसके बाद चिंटू और उसकी परछाईं ने मिलकर क्या बनाया?",
+      "optionsEn": ["Shadow-birds and shadow-elephants", "Mud pies", "Paper airplanes"],
+      "optionsHi": ["दीवार पर परछाईं से चिड़िया और हाथी", "मिट्टी के लड्डू", "कागज़ के जहाज़"],
+      "correctIndex": 0
+    }
+  ]
+}

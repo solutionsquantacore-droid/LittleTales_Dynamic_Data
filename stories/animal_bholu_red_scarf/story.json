@@ -1,0 +1,108 @@
+{
+  "id": "animal_bholu_red_scarf",
+  "category": "Animals",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "Bholu Bear’s Red Scarf",
+  "titleHi": "भोलू भालू का लाल मफ़लर",
+  "titleHinglish": "Bholu Bhaalu ka Laal Muffler",
+  "moralEn": "Sharing something you love with someone who needs it warms your heart even more.",
+  "moralHi": "अपनी प्यारी चीज़ किसी ज़रूरतमंद के साथ बाँटने से दिल को सबसे ज़्यादा गर्माहट मिलती है।",
+  "moralHinglish": "Apni pyaari cheez kisi zarooratmand ke saath baantne se dil ko sabse zyaada garmaahat milti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "On a chilly winter morning, Bholu Bear reached for his favorite bright red woolen scarf—only to find his coat hook empty! 'Oh dear! Where did my warm scarf go?'",
+      "textHi": "एक ठंडी सुबह भोलू भालू ने अपना पसंदीदा लाल ऊनी मफ़लर पहनने के लिए हाथ बढ़ाया—पर खूँटी खाली थी! 'अरे! मेरा गरम मफ़लर कहाँ चला गया?'",
+      "textHinglish": "Ek thandi subah Bholu Bhaalu ne apna pasandeeda laal ooni muffler pehanne ke liye haath badhaya—par khoonti khaali thi! 'Are! Mera garam muffler kahan chala gaya?'"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Bholu zipped up his cozy coat and walked through the frosty forest searching high and low. He asked Pip Squirrel, 'Have you seen my red scarf?' Pip shook his head.",
+      "textHi": "भोलू ने अपना गरम कोट पहना और बर्फीले जंगल में मफ़लर ढूँढने निकला। उसने पिप गिलहरी से पूछा, पर उसे भी कुछ पता नहीं था।",
+      "textHinglish": "Bholu ne apna garam coat pehna aur barfeele jangal mein muffler dhoondhne nikla. Usne Pip gilhari se poochha, par use bhi kuch pata nahin tha."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Near an old pine tree, Bholu spotted a loose strand of bright red wool fluttering gently in the breeze! Follow, follow—it led right up to a low branch.",
+      "textHi": "एक पुराने देवदार के पेड़ के पास भोलू को हवा में लहराता हुआ लाल ऊन का एक धागा दिखा! वह धीरे-धीरे उसी के पीछे एक नीची डाली के पास पहुँचा।",
+      "textHinglish": "Ek puraane devdaar ke ped ke paas Bholu ko hawa mein lehraata hua laal oon ka ek dhaaga dikha! Weh dheere-dheere usi ke peeche ek neechi daali ke paas pahuncha."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Peeking into a mossy fork in the branches, Bholu gasped softly! His red scarf was curled into a snug, warm nest cradling three tiny shivering baby robins!",
+      "textHi": "डालियों के बीच झाँककर भोलू हैरान रह गया! उसका लाल मफ़लर एक मुलायम घोंसला बन चुका था, जिसमें तीन नन्ही चिड़ियाँ गरमी से बैठी थीं!",
+      "textHinglish": "Daaliyon ke beech jhaankkar Bholu hairaan reh gaya! Uska laal muffler ek mulaayam ghonsla ban chuka tha, jismein teen nanhi chidiyan garmi se baithi thin!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Mama Robin fluttered down worriedly, 'Oh, Mr. Bear! The wind blew our nest away, and yours looked so soft!' Bholu smiled warmly, 'Keep it, little friends—my thick fur keeps me warm!'",
+      "textHi": "माँ चिड़िया घबराकर बोली, 'माफ़ कीजिए भोलू जी! हवा हमारा घोंसला उड़ा ले गई!' भोलू प्यार से मुस्कुराया, 'आप इसे रख लीजिए—मेरा मोटा फर मुझे गरम रखता है!'",
+      "textHinglish": "Maa chidiya ghabraakar boli, 'Maaf kijiye Bholu ji! Hawa hamaara ghonsla uda le gayi!' Bholu pyaar se muskuraya, 'Aap ise rakh lijiye—mera mota fur mujhe garam rakhta hai!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "The three baby robins chirped a happy thank-you song, and Bholu Bear walked home feeling warmer inside than any scarf could ever make him!",
+      "textHi": "तीनों नन्ही चिड़ियों ने खुशी से धन्यवाद का गीत गाया, और भोलू भालू का दिल किसी भी मफ़लर से कहीं ज़्यादा गरम हो उठा!",
+      "textHinglish": "Teeno nanhi chidiyon ne khushi se dhanyavaad ka geet gaaya, aur Bholu Bhaalu ka dil kisi bhi muffler se kahin zyaada garam ho utha!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What was Bholu Bear looking for in the forest?",
+      "questionHi": "भोलू भालू जंगल में क्या ढूँढ रहा था?",
+      "optionsEn": ["His favorite red woolen scarf", "A jar of pickles", "His green boots"],
+      "optionsHi": ["अपना पसंदीदा लाल ऊनी मफ़लर", "अचार का डिब्बा", "हरे जूते"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who was using Bholu's red scarf as a warm nest?",
+      "questionHi": "भोलू के लाल मफ़लर का घोंसला किसने बनाया था?",
+      "optionsEn": ["Three tiny baby robins", "Two playful frogs", "A sleepy fox"],
+      "optionsHi": ["तीन नन्ही चिड़ियों ने", "दो मेंढकों ने", "एक लोमड़ी ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did kind Bholu Bear decide to do?",
+      "questionHi": "दयालु भोलू भालू ने क्या फैसला किया?",
+      "optionsEn": ["He let the baby birds keep the scarf happily", "He took it back right away", "He hid behind a tree"],
+      "optionsHi": ["नन्ही चिड़ियों को मफ़लर खुशी-खुशी रखने दिया", "तुरंत वापस ले लिया", "पेड़ के पीछे छिप गया"],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "bedtime_flicker_firefly_glow",
+  "category": "Bedtime",
+  "ageRange": "3-7",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "Flicker the Firefly’s Gentle Glow",
+  "titleHi": "नन्हे जुगनू की कोमल रोशनी",
+  "titleHinglish": "Nanhe Jugnu ki Komal Roshni",
+  "moralEn": "You don't need to shine the loudest—your gentle gift is special just as it is.",
+  "moralHi": "सबसे तेज़ चमकना ज़रूरी नहीं—आपकी अपनी कोमल खूबी भी बहुत खास है।",
+  "moralHinglish": "Sabse tez chamakna zaroori nahin—aapki apni komal khoobi bhi bahut khaas hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In Whispering Meadow, fireflies lit up the twilight like dancing stars. Little Flicker sighed softly because his lantern glowed much gentler and dimmer than his big brothers'.",
+      "textHi": "शांत मैदान में जुगनू नाचते तारों की तरह चमक रहे थे। नन्हा फ़्लिकर उदास था क्योंकि उसकी रोशनी उसके बड़े भाइयों से बहुत धीमी और कोमल थी।",
+      "textHinglish": "Shaant maidan mein jugnu naachte taaron ki tarah chamak rahe the. Nanha Flicker udaas tha kyonki uski roshni uske bade bhaiyon se bahut dheemi aur komal thi."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "While his brothers zoomed high in bright flashes, Flicker drifted quietly near the mossy ferns, wishing he could shine just as dazzlingly.",
+      "textHi": "जब उसके भाई तेज़ रोशनी से ऊपर उड़ते, फ़्लिकर चुपचाप काई वाली घास के पास उड़ता और सोचता कि काश वह भी तेज़ चमक पाता।",
+      "textHinglish": "Jab uske bhai tez roshni se upar udte, Flicker chupchaap kaai waali ghaas ke paas udta aur sochta ki kaash woh bhi tez chamak paata."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Suddenly, Flicker heard a tiny sniffle beneath a clover leaf. There sat Pippa, a shy baby snail who had lost her way home in the dark!",
+      "textHi": "अचानक फ़्लिकर को एक पत्ते के नीचे रोने की धीमी आवाज़ आई। वहाँ पिप्पा नाम की एक शर्मीली नन्ही घोंघा अंधेरे में रास्ता भटक गई थी!",
+      "textHinglish": "Achanak Flicker ko ek patte ke neeche rone ki dheemi aawaaz aayi. Wahan Pippa naam ki ek sharmeeli nanhi ghongha andhere mein rasta bhatak gayi thi!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "'The big fireflies are too bright—they hurt my sleepy eyes!' whispered Pippa. 'Your soft golden glow feels just right and calm!'",
+      "textHi": "'बड़े जुगनू बहुत तेज़ चमकते हैं—मेरी आँखें चौंधिया जाती हैं!' पिप्पा बोली। 'तुम्हारी हल्की सुनहरी रोशनी बहुत शांत और प्यारी है!'",
+      "textHinglish": "'Bade jugnu bahut tez chamakte hain—meri aankhein chaundhiya jaati hain!' Pippa boli. 'Tumhari halki sunahri roshni bahut shaant aur pyaari hai!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Flicker beamed with quiet pride and floated slowly ahead, guiding little Pippa safely over pebbles and clover paths all the way to her cozy mushroom cottage.",
+      "textHi": "फ़्लिकर गर्व से मुस्कुराया और धीरे-धीरे आगे उड़ते हुए पिप्पा को सुरक्षित उसके आरामदायक मशरूम वाले घर तक छोड़ आया।",
+      "textHinglish": "Flicker garv se muskuraya aur dheere-dheere aage udte hue Pippa ko surakshit uske aaramdayak mushroom waale ghar tak chhod aaya."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Tucking himself onto a soft lavender petal under the crescent moon, Flicker smiled—happy to shine gently in his own sweet way.",
+      "textHi": "चाँदनी रात में एक कोमल फूल की पंखुड़ी पर आराम करते हुए फ़्लिकर खुशी से सो गया—अपनी शांत रोशनी पर गर्व करते हुए।",
+      "textHinglish": "Chaandni raat mein ek komal phool ki pankhudi par aaram karte hue Flicker khushi se so gaya—apni shaant roshni par garv karte hue."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did Flicker feel sad at first?",
+      "questionHi": "शुरू में फ़्लिकर उदास क्यों था?",
+      "optionsEn": ["His light glowed gentler and dimmer than his brothers'", "He lost his wings", "It was raining"],
+      "optionsHi": ["उसकी रोशनी उसके भाइयों से धीमी थी", "उसके पंख खो गए थे", "बारिश हो रही थी"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who needed Flicker's calm, soft light?",
+      "questionHi": "फ़्लिकर की कोमल रोशनी की ज़रूरत किसे थी?",
+      "optionsEn": ["Pippa the shy baby snail", "A roaring tiger", "A speedy hawk"],
+      "optionsHi": ["नन्ही घोंघा पिप्पा को", "एक दहाड़ते बाघ को", "एक तेज़ बाज़ को"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Flicker help Pippa?",
+      "questionHi": "फ़्लिकर ने पिप्पा की मदद कैसे की?",
+      "optionsEn": ["He guided her safely to her mushroom cottage", "He carried her on his back", "He sang loudly"],
+      "optionsHi": ["उसे सुरक्षित मशरूम वाले घर तक रास्ता दिखाकर", "पीठ पर उठाकर", "ज़ोर से गाकर"],
+      "correctIndex": 0
+    }
+  ]
+}

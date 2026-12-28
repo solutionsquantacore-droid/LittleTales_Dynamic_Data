@@ -1,0 +1,108 @@
+{
+  "id": "fantasy_grandmas_singing_teapot",
+  "category": "Fantasy",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "Grandma’s Singing Brass Teapot",
+  "titleHi": "दादी की गाने वाली पीतल की केतली",
+  "titleHinglish": "Dadi ki Gaane Waali Peetal ki Ketli",
+  "moralEn": "Warmth and a cheerful heart can turn even a gloomy afternoon into a happy song.",
+  "moralHi": "प्यार और खुशमिजाज़ दिल उदास दोपहर को भी एक मीठे गीत में बदल सकता है।",
+  "moralHinglish": "Pyaar aur khushmizaaj dil udaas dopahar ko bhi ek meethe geet mein badal sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "On Grandma's cozy wooden kitchen shelf sat a shiny golden brass teapot. Every afternoon at four o'clock, when Grandma poured warm spiced tea, the teapot hummed a gentle tune!",
+      "textHi": "दादी की रसोई में एक चमकदार पीतल की केतली रखी थी। हर शाम चार बजे जब दादी गरम चाय बनातीं, वह केतली एक प्यारी-सी धुन गुनगुनाती थी!",
+      "textHinglish": "Dadi ki rasoi mein ek chamakdaar peetal ki ketli rakhi thi. Har shaam chaar baje jab Dadi garam chai banaatin, woh ketli ek pyaari-si dhun gungunaati thi!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One gray rainy afternoon, little Aarav sat by the window looking glum because he couldn't play cricket outside. Even Mittu the kitten curled up quietly in a corner.",
+      "textHi": "एक बारिश वाली शाम को नन्हा आरव खिड़की के पास उदास बैठा था क्योंकि वह बाहर क्रिकेट नहीं खेल सकता था। बिल्ली मिठू भी चुपचाप कोने में सिमटी थी।",
+      "textHinglish": "Ek baarish waali shaam ko nanha Aarav khidki ke paas udaas baitha tha kyonki woh baahar cricket nahin khel sakta tha. Billi Mithu bhi chupchaap kone mein simti thi."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Grandma smiled, placed the brass teapot on the stove, and poured steaming cardamom tea. Suddenly—HUM-HUM-TWEET!—tiny glowing musical notes floated out of the brass spout!",
+      "textHi": "दादी मुस्कुराईं और उन्होंने पीतल की केतली में इलायची वाली चाय बनाई। अचानक—गुन-गुन-टिन!—केतली की टोंटी से चमकते सुर बाहर तैरने लगे!",
+      "textHinglish": "Dadi muskuraayin aur unhone peetal ki ketli mein ilaaychi waali chai banaai. Achanak—gun-gun-tin!—ketli ki tonti se chamakte sur baahar tairne lage!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Hearing the cheerful melody, Mittu the kitten stretched and danced on her hind paws! Two wet sparrows hopped onto the windowsill and chirped along in rhythm.",
+      "textHi": "मधुर धुन सुनकर मिठू बिल्ली अंगड़ाई लेकर नाचने लगी! खिड़की पर बैठी दो नन्ही चिड़ियाँ भी सुर में सुर मिलाकर चहचहाने लगीं।",
+      "textHinglish": "Madhur dhun sunkar Mithu billi angdaai lekar naachne lagi! Khidki par baithi do nanhi chidiyan bhi sur mein sur milaakar chehchahaane lagin."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Even the grumpy gray rainclouds outside seemed to smile, parting just enough to let a warm golden sunbeam peek into the kitchen!",
+      "textHi": "यहाँ तक कि बाहर के उदास काले बादल भी मुस्कुरा उठे, और थोड़ा-सा हटकर उन्होंने सूरज की सुनहरी किरण को रसोई में आने दिया!",
+      "textHinglish": "Yahan tak ki baahar ke udaas kaale baadal bhi muskura uthe, aur thoda-sa hatkar unhone suraj ki sunahri kiran ko rasoi mein aane diya!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Aarav giggled, sipped his warm sweet milk, and clapped along with Grandma. Rainy evenings were now his favorite concert of the week!",
+      "textHi": "आरव खिलखिलाकर हँसा, उसने गरम मीठा दूध पिया और दादी के साथ तालियाँ बजाईं। अब बारिश की शामें उसका सबसे पसंदीदा समय बन गई थीं!",
+      "textHinglish": "Aarav khilkhilaakar hansa, usne garam meetha doodh piya aur Dadi ke saath taaliyan bajaayin. Ab baarish ki shaamein uska sabse pasandeeda samay ban gayi thin!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why was Aarav feeling glum at first?",
+      "questionHi": "शुरू में आरव उदास क्यों था?",
+      "optionsEn": ["He couldn't play cricket outside in the rain", "He lost his shoes", "He was hungry"],
+      "optionsHi": ["बारिश के कारण वह बाहर क्रिकेट नहीं खेल पा रहा था", "जूते खो गए थे", "भूख लगी थी"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What came out of Grandma's brass teapot?",
+      "questionHi": "दादी की पीतल की केतली से क्या निकला?",
+      "optionsEn": ["Glowing musical notes and a cheerful tune", "Soap bubbles", "Snowflakes"],
+      "optionsHi": ["चमकते सुर और एक प्यारी धुन", "साबुन के बुलबुले", "बर्फ़ के टुकड़े"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who danced and chirped along to the teapot's song?",
+      "questionHi": "केतली के गाने पर किसने नाचा और चहचहाया?",
+      "optionsEn": ["Mittu the kitten and two sparrows", "A big lion", "A green frog"],
+      "optionsHi": ["मिठू बिल्ली और दो चिड़ियों ने", "एक बड़े शेर ने", "एक हरे मेंढक ने"],
+      "correctIndex": 0
+    }
+  ]
+}

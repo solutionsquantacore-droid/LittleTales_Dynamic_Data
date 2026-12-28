@@ -1,0 +1,108 @@
+{
+  "id": "science_diyas_mango_seed",
+  "category": "Science",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "Diya’s Little Mango Seed",
+  "titleHi": "दीया की नन्ही आम की गुठली",
+  "titleHinglish": "Diya ki Nanhi Aam ki Guthli",
+  "moralEn": "With water, sunlight, and daily patience, tiny seeds grow into mighty wonders.",
+  "moralHi": "पानी, धूप और रोज़ाना के धैर्य से एक नन्हा बीज भी विशाल पेड़ बन सकता है।",
+  "moralHinglish": "Paani, dhoop aur rozaana ke dhairya se ek nanha beej bhi vishaal ped ban sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "After eating the sweetest golden mango of summer, seven-year-old Diya washed the smooth oval seed and asked Grandpa, 'Can a whole tree really sleep inside this?'",
+      "textHi": "गर्मियों का सबसे मीठा सुनहरा आम खाने के बाद सात साल की दीया ने गुठली धोकर दादाजी से पूछा, 'क्या सचमुच इसके अंदर पूरा पेड़ सोया हुआ है?'",
+      "textHinglish": "Garmiyon ka sabse meetha sunahra aam khaane ke baad saat saal ki Diya ne guthli dhokar Dadaji se poochha, 'Kya sachmuch iske andar poora ped soya hua hai?'"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Grandpa smiled and helped Diya tuck the mango seed into a sunny clay pot filled with rich dark soil. 'Give it water, sunlight, and patience,' he winked.",
+      "textHi": "दादाजी ने मुस्कुराकर मिट्टी से भरे गमले में गुठली लगवाई। 'इसे पानी, धूप और थोड़ा धैर्य देना,' उन्होंने प्यार से कहा।",
+      "textHinglish": "Dadaji ne muskurakar mitti se bhare gamle mein guthli lagwaai. 'Ise paani, dhoop aur thoda dhairya dena,' unhone pyaar se kaha."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Day one, day five, day ten—nothing happened! Diya felt a little impatient, yet she watered the pot gently every morning before school.",
+      "textHi": "पहला दिन, पाँचवाँ दिन, दसवाँ दिन—कुछ नहीं निकला! दीया थोड़ी बेचैन हुई, फिर भी वह रोज़ स्कूल से पहले गमले में पानी डालती रही।",
+      "textHinglish": "Pehla din, paanchwaan din, daswaan din—kuch nahin nikla! Diya thodi bechain hui, phir bhi woh roz school se pehle gamle mein paani daalti rahi."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Then one rainy morning—PEEK! Two shiny copper-red baby leaves pushed up through the soil! Under the ground, roots drank water while the leaves reached up to drink sunshine.",
+      "textHi": "तभी एक सुबह—झाँक! मिट्टी से दो चमकती लाल-ताँबई पत्तियाँ बाहर निकल आईं! ज़मीन के नीचे जड़ें पानी पीतीं और ऊपर पत्तियाँ धूप सोखतीं।",
+      "textHinglish": "Tabhi ek subah—jhaank! Mitti se do chamakti laal-taambai pattiyan baahar nikal aayin! Zameen ke neeche jadein paani peetin aur upar pattiyan dhoop sokhtin."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "When the sapling grew tall, Grandpa and Diya planted it carefully in the open backyard garden where its branches could stretch wide.",
+      "textHi": "जब पौधा बड़ा हुआ, तो दादाजी और दीया ने उसे बगीचे की खुली ज़मीन में लगा दिया ताकि उसकी डालियाँ आराम से फैल सकें।",
+      "textHinglish": "Jab paudha bada hua, toh Dadaji aur Diya ne use bageeche ki khuli zameen mein laga diya taaki uski daaliyan aaraam se phail sakein."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Seasons passed, and Diya's tiny seed became a shady green mango tree full of sweet golden fruit and singing birds—planted with her own loving hands!",
+      "textHi": "मौसम बीतते गए और दीया की नन्ही गुठली मीठे सुनहरे आमों और चहचहाती चिड़ियों से भरा एक छायादार पेड़ बन गई!",
+      "textHinglish": "Mausam beet-te gaye aur Diya ki nanhi guthli meethe sunahre aamon aur chehchahaati chidiyon se bhara ek chhaayaadaar ped ban gayi!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What three things did Grandpa say the mango seed needed?",
+      "questionHi": "दादाजी ने आम की गुठली के लिए कौन-सी तीन चीज़ें ज़रूरी बताईं?",
+      "optionsEn": ["Water, sunlight, and patience", "Paint, glue, and paper", "Ice and wind"],
+      "optionsHi": ["पानी, धूप और धैर्य", "रंग, गोंद और कागज़", "बर्फ़ और हवा"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What color were the first baby mango leaves?",
+      "questionHi": "सबसे पहली निकली नन्ही पत्तियाँ किस रंग की थीं?",
+      "optionsEn": ["Shiny copper-red", "Bright blue", "Pure white"],
+      "optionsHi": ["चमकती लाल-ताँबई", "गहरी नीली", "बिल्कुल सफ़ेद"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Diya's tiny seed eventually become?",
+      "questionHi": "दीया की नन्ही गुठली आखिर में क्या बनी?",
+      "optionsEn": ["A shady green mango tree with golden fruit", "A small cactus", "A rose bush"],
+      "optionsHi": ["सुनहरे आमों से भरा छायादार पेड़", "एक छोटा कैक्टस", "गुलाब का पौधा"],
+      "correctIndex": 0
+    }
+  ]
+}

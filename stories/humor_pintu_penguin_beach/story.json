@@ -1,0 +1,108 @@
+{
+  "id": "humor_pintu_penguin_beach",
+  "category": "Humor",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "Pintu Penguin’s Sunny Beach Trip",
+  "titleHi": "पिंटू पेंगुइन की धूप भरी समुद्र यात्रा",
+  "titleHinglish": "Pintu Penguin ki Dhoop Bhari Samudra Yatra",
+  "moralEn": "Trying new places with an open mind brings wonderful surprises.",
+  "moralHi": "खुले मन से नई जगहों पर जाने से बहुत ही मज़ेदार अनुभव मिलते हैं।",
+  "moralHinglish": "Khule man se nayi jagahon par jaane se bahut hi mazedaar anubhav milte hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Pintu Penguin lived on a snowy iceberg, but he dreamed of seeing warm golden sand! So he packed his red woolen scarf and silver ice skates into a little suitcase.",
+      "textHi": "पिंटू पेंगुइन बर्फीले पहाड़ पर रहता था, पर उसका सपना सुनहरी रेत देखने का था! उसने अपने छोटे सूटकेस में ऊनी मफ़लर और बर्फ़ वाले स्केट्स पैक किए।",
+      "textHinglish": "Pintu Penguin barfeele pahaad par rehta tha, par uska sapna sunahri ret dekhne ka tha! Usne apne chhote suitcase mein ooni muffler aur barf waale skates pack kiye."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "When Pintu stepped onto Sunny Coconut Beach, he gasped! 'Why is all the snow yellow and warm?' he wondered, blinking under the bright sunshine in his thick winter scarf!",
+      "textHi": "जब पिंटू धूप भरे नारियल तट पर उतरा, तो वह दंग रह गया! 'यहाँ की सारी बर्फ़ पीली और गरम क्यों है?' वह अपने मोटे मफ़लर में आँखें मलते हुए सोचने लगा!",
+      "textHinglish": "Jab Pintu dhoop bhare nariyal tat par utara, toh woh dang reh gaya! 'Yahan ki saari barf peeli aur garam kyon hai?' woh apne mote muffler mein aankhein malte hue sochne laga!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Pintu strapped on his ice skates and tried to glide—THUMP! Skates don't slide on soft sand! A friendly red crab named Koko giggled, 'Try flip-flops instead, buddy!'",
+      "textHi": "पिंटू ने बर्फ़ वाले स्केट्स पहनकर फिसलने की कोशिश की—धड़ाम! मुलायम रेत पर स्केट्स नहीं चलते! पास बैठे कोको केकड़े ने हँसकर कहा, 'दोस्त, चप्पल पहनकर देखो!'",
+      "textHinglish": "Pintu ne barf waale skates pehankar phisalne ki koshish ki—dhadaam! Mulaayam ret par skates nahin chalte! Paas baithe Koko kekde ne hanskar kaha, 'Dost, chappal pehankar dekho!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Soon Pintu traded his scarf for cool star-shaped sunglasses and a straw hat! Koko taught him how to build a tall sandcastle decorated with shiny seashells.",
+      "textHi": "जल्द ही पिंटू ने मफ़लर उतारकर तारे वाला चश्मा और टोपी पहन ली! कोको ने उसे सीपियों से सजा हुआ एक ऊँचा रेत का महल बनाना सिखाया।",
+      "textHinglish": "Jald hi Pintu ne muffler utaarkar taare waala chashma aur topi pehan li! Koko ne use seepiyon se saja hua ek ooncha ret ka mahal banaana sikhaya."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Next, they sipped chilled coconut water with tiny paper umbrellas and splashed playfully in the cool turquoise waves!",
+      "textHi": "फिर दोनों ने नन्ही छतरी वाले नारियल पानी का आनंद लिया और नीली समुद्री लहरों में खूब छपाक-छपाक खेला!",
+      "textHinglish": "Phir dono ne nanhi chhatri waale nariyal paani ka aanand liya aur neeli samudri lehron mein khoob chhapaak-chhapaak khela!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "At golden sunset, Pintu waved goodbye to Koko, promising to visit again next summer—this time with sunscreen instead of snow boots!",
+      "textHi": "सुनहरे सूर्यास्त के समय पिंटू ने कोको को अलविदा कहा और अगली गर्मियों में फिर आने का वादा किया—इस बार बिना बर्फ़ के जूतों के!",
+      "textHinglish": "Sunahre suryast ke samay Pintu ne Koko ko alvida kaha aur agli garmiyon mein phir aane ka vaada kiya—is baar bina barf ke jooton ke!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Pintu pack by mistake for the sunny beach?",
+      "questionHi": "पिंटू ने समुद्र तट के लिए गलती से क्या पैक किया?",
+      "optionsEn": ["A woolen scarf and ice skates", "A surfboard", "Swim fins"],
+      "optionsHi": ["ऊनी मफ़लर और बर्फ़ के स्केट्स", "सर्फ़बोर्ड", "तैराकी के पंख"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who helped Pintu build a sandcastle?",
+      "questionHi": "रेत का महल बनाने में पिंटू की मदद किसने की?",
+      "optionsEn": ["Koko the friendly red crab", "A polar bear", "A sleepy owl"],
+      "optionsHi": ["कोको नाम के लाल केकड़े ने", "ध्रुवीय भालू ने", "उल्लू ने"],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What yummy beach drink did Pintu enjoy?",
+      "questionHi": "पिंटू ने समुद्र तट पर कौन-सा स्वादिष्ट पेय पिया?",
+      "optionsEn": ["Chilled coconut water", "Hot tomato soup", "Melted snow"],
+      "optionsHi": ["ठंडा नारियल पानी", "गरम टमाटर सूप", "पिघली बर्फ़"],
+      "correctIndex": 0
+    }
+  ]
+}
