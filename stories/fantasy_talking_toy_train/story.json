@@ -1,0 +1,132 @@
+{
+  "id": "fantasy_talking_toy_train",
+  "category": "Fantasy",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "The Talking Toy Train",
+  "titleHi": "बोलने वाली खिलौना ट्रेन",
+  "titleHinglish": "Bolne Waali Khilauna Train",
+  "moralEn": "Taking care of our belongings keeps playtime magical.",
+  "moralHi": "अपने खिलौनों की देखभाल करने से खेल की दुनिया हमेशा जादुई बनी रहती है।",
+  "moralHinglish": "Apne khilaunon ki dekhbhaal karne se khel ki duniya hamesha jaadui bani rehti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Every evening at eight o'clock, when Kabir brushed his teeth, his bright red wooden toy train blinked its brass headlight and whispered, 'Chug-chug, all aboard!'",
+      "textHi": "हर शाम आठ बजे जब कबीर ब्रश कर लेता, तो उसकी लाल लकड़ी की खिलौना ट्रेन अपनी पीतल की लाइट जलाकर धीरे से कहती, 'छुक-छुक, सब सवार हो जाओ!'",
+      "textHinglish": "Har shaam aath baje jab Kabir brush kar leta, toh uski laal lakdi ki khilauna train apni peetal ki light jalaakar dheere se kehti, 'Chhuk-chhuk, sab sawaar ho jaao!'"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Off puffed Little Red Express across the cozy blue rug, winding bravely around tall pillow-mountains and under a wooden chair tunnel!",
+      "textHi": "नन्ही लाल ट्रेन मुलायम नीले कालीन पर चल पड़ी—ऊँचे तकिया-पहाड़ों के चारों ओर घूमती और लकड़ी की कुर्सी की सुरंग से गुज़रती हुई!",
+      "textHinglish": "Nanhi laal train mulaayam neele kaaleen par chal padi—oonche takiya-pahaadon ke chaaron or ghoomti aur lakdi ki kursi ki surang se guzarti hui!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "At Pillow Station, sleepy Barnaby Bear climbed into the open carriage, rubbing his fuzzy eyes. 'Take me home to Toy-Box Corner, please!'",
+      "textHi": "तकिया स्टेशन पर नींद में डूबा भालू टेडी डिब्बे में चढ़ गया। 'कृपया मुझे खिलौने वाले कोने तक छोड़ दो!' उसने मीठी आवाज़ में कहा।",
+      "textHinglish": "Takiya station par neend mein dooba bhaalu teddy dibbe mein chadh gaya. 'Kripaya mujhe khilaune waale kone tak chhod do!' usne meethi aawaaz mein kaha."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Near the bookshelf, the train spotted a shiny green glass marble rolled under the curtain. 'Hop in, little marble—no toy gets left behind!'",
+      "textHi": "किताबों की अलमारी के पास ट्रेन को परदे के नीचे लुढ़का हुआ एक हरा कंचा दिखा। 'अंदर आ जाओ नन्हे कंचे—कोई भी खिलौना पीछे नहीं छूटेगा!'",
+      "textHinglish": "Kitaabon ki almaari ke paas train ko parde ke neeche ludhka hua ek hara kancha dikha. 'Andar aa jaao nanhe kanche—koi bhi khilauna peeche nahin chhootega!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "TOOT-TOOT! Gently the red train rolled up to the neat wooden toy shelf, helping every teddy, block, and marble settle safely in place.",
+      "textHi": "पों-पों! धीरे से लाल ट्रेन साफ़-सुथरी खिलौनों की शेल्फ़ तक पहुँची और हर टेडी, ब्लॉक व कंचे को सुरक्षित उनकी जगह पर पहुँचा दिया।",
+      "textHinglish": "Pon-pon! Dheere se laal train saaf-suthri khilaunon ki shelf tak pahunchi aur har teddy, block aur kanche ko surakshit unki jagah par pahuncha diya."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Kabir smiled as he tucked his red train beside his bed—ready for another magical night ride tomorrow!",
+      "textHi": "कबीर ने मुस्कुराते हुए अपनी लाल ट्रेन को बिस्तर के पास रखा—कल की एक और जादुई सवारी के लिए तैयार!",
+      "textHinglish": "Kabir ne muskurate hue apni laal train ko bistar ke paas rakha—kal ki ek aur jaadui sawaari ke liye taiyaar!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What color was Kabir's talking wooden toy train?",
+      "questionHi": "कबीर की बोलने वाली लकड़ी की ट्रेन किस रंग की थी?",
+      "optionsEn": [
+        "Bright red",
+        "Dark purple",
+        "Silver grey"
+      ],
+      "optionsHi": [
+        "चमकीली लाल",
+        "गहरी बैंगनी",
+        "चाँदी जैसी सलेटी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who climbed aboard at Pillow Station?",
+      "questionHi": "तकिया स्टेशन पर ट्रेन में कौन चढ़ा?",
+      "optionsEn": [
+        "Sleepy Barnaby Bear",
+        "A real giraffe",
+        "A school bus"
+      ],
+      "optionsHi": [
+        "नींद में डूबा भालू टेडी",
+        "एक असली जिराफ़",
+        "एक स्कूल बस"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did the train rescue from under the curtain?",
+      "questionHi": "ट्रेन ने परदे के नीचे से किसे बचाया?",
+      "optionsEn": [
+        "A shiny green glass marble",
+        "A golden crown",
+        "A banana peel"
+      ],
+      "optionsHi": [
+        "एक चमकते हरे कंचे को",
+        "एक सोने के मुकुट को",
+        "केले के छिलके को"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "mystery_vanishing_cookies",
+  "category": "Mystery",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "The Case of the Vanishing Cookies",
+  "titleHi": "गायब बिस्कुटों का रहस्य",
+  "titleHinglish": "Gaayab Biscuits ka Rahasya",
+  "moralEn": "Looking closely at small clues helps solve big puzzles.",
+  "moralHi": "छोटे-छोटे सुरागों को ध्यान से देखने से बड़ी से बड़ी पहेली सुलझ जाती है।",
+  "moralHinglish": "Chhote-chhote suraagon ko dhyaan se dekhne se badi se badi paheli sulajh jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Papa baked six warm chocolate-chip cookies and set them on the kitchen counter to cool. Five minutes later—GASP! Three cookies had vanished!",
+      "textHi": "पापा ने छह गरम चॉकलेट-चिप बिस्कुट बनाए और रसोई में ठंडे होने रखे। पाँच मिनट बाद—अरे! तीन बिस्कुट गायब थे!",
+      "textHinglish": "Papa ne chhah garam chocolate-chip biscuit banaaye aur rasoi mein thande hone rakhe. Paanch minute baad—are! Teen biscuit gaayab the!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Eight-year-old Detective Ananya grabbed her magnifying glass! 'Don't worry, Papa—no cookie crumb escapes my super eyes!'",
+      "textHi": "आठ साल की जासूस अनन्या ने अपना आवर्धक लेंस उठाया! 'चिंता मत कीजिए पापा—मेरी तेज़ नज़र से कोई सुराग नहीं बच सकता!'",
+      "textHinglish": "Aath saal ki jaasoos Ananya ne apna magnifying glass uthaaya! 'Chinta mat kijiye Papa—meri tez nazar se koi suraag nahin bach sakta!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Clue number one! Tiny golden cookie crumbs led down the wooden stool—and beside them sat dusty white flour pawprints on the floor!",
+      "textHi": "पहला सुराग! लकड़ी के स्टूल के नीचे सुनहरे बिस्कुट के टुकड़े गिरे थे—और पास ही फ़र्श पर सफ़ेद आटे के छोटे पंजों के निशान थे!",
+      "textHinglish": "Pehla suraag! Lakdi ke stool ke neeche sunahre biscuit ke tukde gire the—aur paas hi farsh par safed aate ke chhote panjon ke nishaan the!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Ananya tiptoed into the living room following the floury trail right behind the sofa—where a round cushion wiggled suspiciously!",
+      "textHi": "अनन्या दबे पाँव बैठक में आटे के निशानों के पीछे-पीछे सोफ़े के पास पहुँची—जहाँ एक गोल गद्दी शक के दायरे में हिल रही थी!",
+      "textHinglish": "Ananya dabe paanv baithak mein aate ke nishaanon ke peeche-peeche sofe ke paas pahunchi—jahan ek gol gaddi hil rahi thi!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "TA-DA! Out peeked Tofu the golden puppy, with cookie crumbs on his nose and a sheepishly wagging tail!",
+      "textHi": "ता-दा! सोफ़े के पीछे से टोफ़ू पिल्ला झाँक रहा था—उसकी नाक पर बिस्कुट के टुकड़े लगे थे और पूँछ ज़ोर से हिल रही थी!",
+      "textHinglish": "Ta-da! Sofe ke peeche se Tofu pilla jhaank raha tha—uski naak par biscuit ke tukde lage the aur poonchh zor se hil rahi thi!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Papa and Ananya burst out laughing! They gave Tofu a healthy doggie biscuit instead, while Detective Ananya enjoyed a warm cookie reward.",
+      "textHi": "पापा और अनन्या खिलखिलाकर हँस पड़े! उन्होंने टोफ़ू को उसका प्यारा डॉगी बिस्कुट दिया, और जासूस अनन्या को इनाम में गरम बिस्कुट मिला।",
+      "textHinglish": "Papa aur Ananya khilkhilaakar hans pade! Unhone Tofu ko uska pyaara doggy biscuit diya, aur jaasoos Ananya ko inaam mein garam biscuit mila."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "How many cookies vanished from the kitchen counter?",
+      "questionHi": "रसोई से कितने बिस्कुट गायब हुए थे?",
+      "optionsEn": [
+        "Three cookies",
+        "Ten cookies",
+        "One pie"
+      ],
+      "optionsHi": [
+        "तीन बिस्कुट",
+        "दस बिस्कुट",
+        "एक केक"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What clues did Detective Ananya find on the floor?",
+      "questionHi": "जासूस अनन्या को फ़र्श पर कौन-से सुराग मिले?",
+      "optionsEn": [
+        "Cookie crumbs and floury pawprints",
+        "Wet mud boots",
+        "Blue paint drops"
+      ],
+      "optionsHi": [
+        "बिस्कुट के टुकड़े और आटे के पंजों के निशान",
+        "गीली मिट्टी के जूते",
+        "नीले रंग की बूँदें"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who was the sneaky cookie thief?",
+      "questionHi": "बिस्कुट किसने चुराए थे?",
+      "optionsEn": [
+        "Tofu the golden puppy",
+        "A sneaky parrot",
+        "Papa"
+      ],
+      "optionsHi": [
+        "टोफ़ू पिल्ले ने",
+        "एक तोते ने",
+        "पापा ने"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

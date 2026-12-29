@@ -1,0 +1,132 @@
+{
+  "id": "space_tias_starlight_telescope",
+  "category": "Space",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "Tia’s Starlight Telescope",
+  "titleHi": "टिया की तारों वाली दूरबीन",
+  "titleHinglish": "Tia ki Taaron Waali Doorbeen",
+  "moralEn": "Looking up at the stars reminds us how big and full of wonder our world is.",
+  "moralHi": "आसमान के तारों को देखने से हमें एहसास होता है कि हमारी दुनिया कितनी बड़ी और अद्भुत है।",
+  "moralHinglish": "Aasmaan ke taaron ko dekhne se humein ehsaas hota hai ki hamaari duniya kitni badi aur adbhut hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "On a clear summer evening, seven-year-old Tia and her big brother Aarav decorated a long cardboard tube with silver stars and two magnifying lenses.",
+      "textHi": "एक साफ़ गर्मी की शाम सात साल की टिया और उसके बड़े भाई आरव ने कार्डबोर्ड की लंबी नली को चाँदी के तारों और दो लेंसों से सजाया।",
+      "textHinglish": "Ek saaf garmi ki shaam saat saal ki Tia aur uske bade bhai Aarav ne cardboard ki lambi nali ko chaandi ke taaron aur do lenson se sajaya."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Up on the breezy rooftop terrace, they aimed their homemade starlight telescope toward the velvety night sky.",
+      "textHi": "ठंडी हवा वाली छत पर आकर दोनों ने अपनी बनाई तारों वाली दूरबीन को मखमली रात के आसमान की ओर साधा।",
+      "textHinglish": "Thandi hawa waali chhat par aakar dono ne apni banaai taaron waali doorbeen ko makhmali raat ke aasmaan ki or saadha."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Ooh!' gasped Tia as she peeked through the eyepiece. The glowing full moon looked huge and round, covered in crater valleys like giant silver footprints!",
+      "textHi": "'ओह!' टिया हैरानी से बोली। दूरबीन से पूरा चाँद बहुत बड़ा और गोल दिख रहा था, मानो उस पर चाँदी के बड़े-बड़े गड्ढे बने हों!",
+      "textHinglish": "'Oh!' Tia hairaani se boli. Doorbeen se poora chaand bahut bada aur gol dikh raha tha, maano us par chaandi ke bade-bade gaddhe bane hon!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Next, Aarav tilted the tube slightly east. 'That steady golden dot isn't twinkling—that's planet Jupiter shining like a giant lantern!'",
+      "textHi": "फिर आरव ने दूरबीन थोड़ा पूरब की ओर घुमाई। 'वह टिमटिमाए बिना चमकता सुनहरा बिंदु बृहस्पति ग्रह है—एक बड़ी लालटेन जैसा!'",
+      "textHinglish": "Phir Aarav ne doorbeen thoda poorab ki or ghumaai. 'Woh timtimaaye bina chamakta sunahra bindu Brihaspati grah hai—ek badi laalten jaisa!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "WHOOSH! Just then, a bright shooting star streaked gracefully across the dark sky, leaving a trail of golden stardust!",
+      "textHi": "सन्न! तभी एक चमकता हुआ टूटता तारा सुनहरी रोशनी की लकीर छोड़ता हुआ काले आसमान के पार निकल गया!",
+      "textHinglish": "Sann! Tabhi ek chamakta hua toot-ta taara sunahri roshni ki lakeer chhodta hua kaale aasmaan ke paar nikal gaya!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Tia hugged her brother happily and whispered a big wish—to build a real rocket one day and say hello to the stars up close!",
+      "textHi": "टिया ने खुशी से अपने भाई को गले लगाया और मन में एक बड़ा सपना बुना—एक दिन असली रॉकेट बनाकर तारों से मिलने जाने का!",
+      "textHinglish": "Tia ne khushi se apne bhai ko gale lagaya aur man mein ek bada sapna buna—ek din asli rocket banaakar taaron se milne jaane ka!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Tia and Aarav use to build their homemade telescope?",
+      "questionHi": "टिया और आरव ने अपनी घर की दूरबीन किससे बनाई?",
+      "optionsEn": [
+        "A cardboard tube and two lenses",
+        "A plastic bucket",
+        "A wooden spoon"
+      ],
+      "optionsHi": [
+        "कार्डबोर्ड की नली और दो लेंसों से",
+        "प्लास्टिक की बाल्टी से",
+        "लकड़ी के चम्मच से"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Which planet did Aarav show Tia shining steadily without twinkling?",
+      "questionHi": "आरव ने टिया को बिना टिमटिमाए चमकता हुआ कौन-सा ग्रह दिखाया?",
+      "optionsEn": [
+        "Jupiter",
+        "Pluto",
+        "Comet"
+      ],
+      "optionsHi": [
+        "बृहस्पति (Jupiter)",
+        "प्लूटो",
+        "धूमकेतु"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What streaked across the sky at the end?",
+      "questionHi": "आखिर में आसमान के पार क्या निकला?",
+      "optionsEn": [
+        "A bright shooting star",
+        "A paper airplane",
+        "A flock of geese"
+      ],
+      "optionsHi": [
+        "एक चमकता टूटता तारा",
+        "एक कागज़ का हवाई जहाज़",
+        "बत्तखों का झुंड"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

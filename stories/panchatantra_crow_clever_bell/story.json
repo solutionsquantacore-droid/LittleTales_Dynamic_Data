@@ -1,0 +1,132 @@
+{
+  "id": "panchatantra_crow_clever_bell",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "The Crow and the Clever Bell",
+  "titleHi": "कौआ और समझदार घंटी",
+  "titleHinglish": "Kauaa aur Samajhdaar Ghanti",
+  "moralEn": "Quick thinking protects friends better than strength alone.",
+  "moralHi": "ताकत से ज़्यादा तेज़ बुद्धि और सूझबूझ से दोस्तों की रक्षा होती है।",
+  "moralHinglish": "Taakat se zyaada tez buddhi aur soojhboojh se doston ki raksha hoti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High in a leafy mango tree lived clever Kalu Crow and a family of tiny chirping sparrows who sang sweetly every morning.",
+      "textHi": "एक हरे-भरे आम के पेड़ पर समझदार कालू कौआ और नन्ही गौरैयों का एक प्यारा परिवार रहता था, जो रोज़ सुबह मीठे गीत गाती थीं।",
+      "textHinglish": "Ek hare-bhare aam ke ped par samajhdaar Kaalu kauaa aur nanhi gauraiyon ka ek pyaara parivaar rehta tha, jo roz subah meethe geet gaati thin."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Down below, a sneaky striped wildcat named Sheru kept tiptoeing quietly up the trunk—trying to surprise the little sparrows when no one looked!",
+      "textHi": "नीचे एक चालाक धारीदार जंगली बिल्ली शेरू चुपचाप तने पर चढ़ने की कोशिश करती थी—ताकि नन्ही गौरैयों को डरा सके!",
+      "textHinglish": "Neeche ek chaalaak dhaari-daar jangli billi Sheru chupchaap tane par chadhne ki koshish karti thi—taaki nanhi gauraiyon ko dara sake!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'We are small, and he is silent!' worried Mama Sparrow. Kalu Crow tapped his beak thoughtfully. 'Then let us make sure he can never tiptoe silently again!'",
+      "textHi": "'हम छोटे हैं और वह बिना आवाज़ किए आता है!' माँ गौरैया चिंतित हुई। कालू कौए ने चोंच थपथपाकर कहा, 'तो चलो उसकी आहट को ही आवाज़ दे देते हैं!'",
+      "textHinglish": "'Hum chhote hain aur woh bina aawaaz kiye aata hai!' Maa gauraiya chintit hui. Kaalu kaue ne chonch thapthapakar kaha, 'Toh chalo uski aahat ko hi aawaaz de dete hain!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Kalu found a small fallen brass temple bell by the village path and tied it neatly with a strong vine to the lowest climbing branch!",
+      "textHi": "कालू को गाँव के रास्ते में एक छोटी गिरी हुई पीतल की घंटी मिली, जिसे उसने मज़बूत बेल से पेड़ की सबसे निचली डाली पर बाँध दिया!",
+      "textHinglish": "Kaalu ko gaanv ke raaste mein ek chhoti giri hui peetal ki ghanti mili, jise usne mazboot bel se ped ki sabse nichli daali par baandh diya!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Next morning, Sheru crept up silently—TING-A-LING! His paw brushed the low branch, ringing the brass bell loud and clear! Up flew every sparrow safe and sound!",
+      "textHi": "अगली सुबह शेरू दबे पाँव चढ़ा—टन-टन! उसका पंजा निचली डाली से टकराया और घंटी ज़ोर से बज उठी! सारी गौरैयां तुरंत सुरक्षित ऊपर उड़ गईं!",
+      "textHinglish": "Agli subah Sheru dabe paanv chadha—tan-tan! Uska panja nichli daali se takraaya aur ghanti zor se baj uthi! Saari gauraiyan turant surakshit upar ud gayin!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Grumbling in defeat, Sheru slunk away for good, while the grateful sparrows sang a cheerful thank-you song for wise Kalu Crow!",
+      "textHi": "हार मानकर शेरू चुपचाप चला गया, और खुश गौरैयों ने बुद्धिमान कालू कौए के लिए धन्यवाद का मधुर गीत गाया!",
+      "textHinglish": "Haar maankar Sheru chupchaap chala gaya, aur khush gauraiyon ne buddhimaan Kaalu kaue ke liye dhanyavaad ka madhur geet gaaya!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Who was trying to sneak up on the little sparrows?",
+      "questionHi": "नन्ही गौरैयों के पास चुपके से कौन चढ़ने की कोशिश कर रहा था?",
+      "optionsEn": [
+        "Sheru the striped wildcat",
+        "A friendly rabbit",
+        "A slow tortoise"
+      ],
+      "optionsHi": [
+        "शेरू धारीदार बिल्ली",
+        "एक प्यारा खरगोश",
+        "एक धीमा कछुआ"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Kalu Crow tie to the lowest branch?",
+      "questionHi": "कालू कौए ने सबसे निचली डाली पर क्या बाँधा?",
+      "optionsEn": [
+        "A small brass temple bell",
+        "A paper kite",
+        "A red balloon"
+      ],
+      "optionsHi": [
+        "एक छोटी पीतल की घंटी",
+        "एक कागज़ की पतंग",
+        "एक लाल गुब्बारा"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened when Sheru's paw brushed the branch?",
+      "questionHi": "जब शेरू का पंजा डाली से टकराया तो क्या हुआ?",
+      "optionsEn": [
+        "The bell rang and warned the sparrows",
+        "It started snowing",
+        "The tree fell asleep"
+      ],
+      "optionsHi": [
+        "घंटी बजी और गौरैयां सावधान हो गईं",
+        "बर्फ़ गिरने लगी",
+        "पेड़ सो गया"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

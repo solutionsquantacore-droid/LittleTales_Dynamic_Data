@@ -1,0 +1,132 @@
+{
+  "id": "animal_kiki_shy_chameleon",
+  "category": "Animals",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "Kiki the Shy Chameleon",
+  "titleHi": "शर्मीली किकी गिरगिट",
+  "titleHinglish": "Sharmeeli Kiki Girgit",
+  "moralEn": "Being yourself and helping others is the brightest way to shine.",
+  "moralHi": "खुद पर भरोसा रखना और दूसरों की मदद करना चमकने का सबसे सुंदर तरीका है।",
+  "moralHinglish": "Khud par bharosa rakhna aur doosron ki madad karna chamakne ka sabse sundar tareeka hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In Sunny Vine Jungle, little Kiki Chameleon was super shy! Whenever new animal friends waved hello, Kiki turned leaf-green and blended right into the branches.",
+      "textHi": "धूप भरे जंगल में नन्ही किकी गिरगिट बहुत शर्मीली थी! जब भी नए दोस्त हैलो कहते, किकी पत्ते जैसी हरी होकर डालियों में छिप जाती थी।",
+      "textHinglish": "Dhoop bhare jangal mein nanhi Kiki girgit bahut sharmeeli thi! Jab bhi naye dost hello kehte, Kiki patte jaisi hari hokar daaliyon mein chhip jaati thi."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Peeking behind a hibiscus flower, Kiki wished she were brave enough to join the monkeys and butterflies playing tag below.",
+      "textHi": "गुड़हल के फूल के पीछे से झाँकते हुए किकी सोचती कि काश वह भी नीचे खेल रहे बंदरों और तितलियों के साथ खेल पाती।",
+      "textHinglish": "Gudhal ke phool ke peeche se jhaankte hue Kiki sochti ki kaash woh bhi neeche khel rahe bandaron aur titliyon ke saath khel paati."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Suddenly—CHIRP! A tiny lost baby parrot perched on a thorny bush, crying softly because his flock couldn't spot his green feathers among the tall trees!",
+      "textHi": "अचानक—चीं-चीं! एक खोया हुआ नन्हा तोता काँटेदार झाड़ी पर बैठा रो रहा था क्योंकि ऊपर उड़ते तोते उसे हरी पत्तियों में देख नहीं पा रहे थे!",
+      "textHinglish": "Achanak—cheen-cheen! Ek khoya hua nanha tota kaantedaar jhaadi par baitha ro raha tha kyonki upar udte tote use hari pattiyon mein dekh nahin paa rahe the!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Kiki forgot all about being shy! She climbed to the highest sunny branch and flashed bright cheerful stripes of mango-yellow, sky-blue, and coral-pink!",
+      "textHi": "किकी अपना सारा संकोच भूल गई! वह सबसे ऊँची धूप वाली डाली पर चढ़ी और उसने आम-पीली, नीली और गुलाबी चमकती धारियाँ बना लीं!",
+      "textHinglish": "Kiki apna saara sankoch bhool gayi! Weh sabse oonchi dhoop waali daali par chadhi aur usne aam-peeli, neeli aur gulaabi chamakti dhaariyan bana lin!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "'Look at that rainbow signal!' squawked Mama Parrot, swooping down straight to her baby with happy flaps!",
+      "textHi": "'देखो वह इंद्रधनुषी इशारा!' माँ तोता खुशी से चहकती हुई सीधे अपने बच्चे के पास नीचे उड़ आई!",
+      "textHinglish": "'Dekho woh indradhanushi ishaara!' Maa tota khushi se chehakti hui seedhe apne bacche ke paas neeche ud aayi!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Everyone cheered for brave Kiki! From that day on, Kiki never hid her bright colors—she wore her rainbow stripes proudly with all her new friends!",
+      "textHi": "सबने बहादुर किकी के लिए तालियाँ बजाईं! उस दिन के बाद किकी ने कभी अपने रंग नहीं छिपाए—वह गर्व से अपने नए दोस्तों के साथ खेलने लगी!",
+      "textHinglish": "Sabne bahaadur Kiki ke liye taaliyan bajaayin! Us din ke baad Kiki ne kabhi apne rang nahin chhipaaye—woh garv se apne naye doston ke saath khelne lagi!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did Kiki blend into the green leaves at first?",
+      "questionHi": "शुरू में किकी हरी पत्तियों में क्यों छिप जाती थी?",
+      "optionsEn": [
+        "She felt very shy",
+        "She was playing hide-and-seek",
+        "She was cold"
+      ],
+      "optionsHi": [
+        "वह बहुत शर्मीली थी",
+        "वह छुपन-छुपाई खेल रही थी",
+        "उसे ठंड लग रही थी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Kiki help Mama Parrot find her baby?",
+      "questionHi": "किकी ने माँ तोते को उसका बच्चा ढूँढने में कैसे मदद की?",
+      "optionsEn": [
+        "Flashed bright rainbow stripes on a high branch",
+        "Rang a bell",
+        "Built a bridge"
+      ],
+      "optionsHi": [
+        "ऊँची डाली पर चमकते इंद्रधनुषी रंग दिखाकर",
+        "घंटी बजाकर",
+        "पुल बनाकर"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Kiki do after helping the baby parrot?",
+      "questionHi": "नन्हे तोते की मदद करने के बाद किकी ने क्या किया?",
+      "optionsEn": [
+        "Wore her bright colors proudly with friends",
+        "Went back into hiding",
+        "Moved to the desert"
+      ],
+      "optionsHi": [
+        "दोस्तों के साथ खुशी से अपने रंग दिखाकर खेली",
+        "फिर से छिप गई",
+        "रेगिस्तान चली गई"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

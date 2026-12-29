@@ -1,0 +1,132 @@
+{
+  "id": "ocean_neels_tiny_submarine",
+  "category": "Ocean",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "Neel’s Tiny Paper Submarine",
+  "titleHi": "नील की नन्ही पनडुब्बी",
+  "titleHinglish": "Neel ki Nanhi Pandubbi",
+  "moralEn": "Imagination can turn bath time into an underwater world of kindness.",
+  "moralHi": "कल्पना की ताकत से नहाने का समय भी दया और रोमांच से भरी समुद्री दुनिया बन सकता है।",
+  "moralHinglish": "Kalpana ki taakat se nahaane ka samay bhi daya aur romaanch se bhari samudri duniya ban sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a tub bubbling with fluffy white soap clouds, five-year-old Neel put on his yellow goggles and imagined his toy yellow boat was a magical submarine!",
+      "textHi": "सफ़ेद झाग से भरे बाथटब में पाँच साल के नील ने अपना पीला चश्मा पहना और अपनी पीली खिलौना नाव को एक जादुई पनडुब्बी मान लिया!",
+      "textHinglish": "Safed jhaag se bhare bathtub mein paanch saal ke Neel ne apna peela chashma pehna aur apni peeli khilauna naav ko ek jaadui pandubbi maan liya!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "BLOOP-BLOOP! Down dived Neel's tiny yellow submarine past glowing bubble-planets and swaying green bath-sponge seaweed!",
+      "textHi": "ब्लूप-ब्लूप! नील की नन्ही पीली पनडुब्बी चमकते बुलबुलों और लहराती हरी समुद्री घास के बीच गहरे पानी में उतर गई!",
+      "textHinglish": "Bloop-bloop! Neel ki nanhi peeli pandubbi chamakte bulbulon aur lehraati hari samudri ghaas ke beech gehre paani mein utar gayi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Suddenly, Neel spotted a tiny pink seahorse looking worried behind a smooth pebble. 'Oh dear, I lost my shiny pearl shell button!' she sighed.",
+      "textHi": "अचानक नील को एक चिकने पत्थर के पीछे उदास बैठा नन्हा गुलाबी समुद्री घोड़ा दिखा। 'हाय, मेरा चमकता मोती वाला बटन खो गया!' वह बोली।",
+      "textHinglish": "Achanak Neel ko ek chikne patthar ke peeche udaas baitha nanha gulaabi samudri ghoda dikha. 'Haay, mera chamakta moti waala button kho gaya!' woh boli."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Neel clicked on his bright submarine headlamp and beamed it gently across the sandy floor—GLINT! Something sparkled inside a spiral shell!",
+      "textHi": "नील ने अपनी पनडुब्बी की चमकीली हेडलाइट जलाई और रेतीले तल पर रोशनी डाली—चमक! एक घुमावदार सीप के अंदर कुछ चमक रहा था!",
+      "textHinglish": "Neel ne apni pandubbi ki chamkeeli headlight jalaai aur reteele tal par roshni daali—chamak! Ek ghumaavdaar seep ke andar kuch chamak raha tha!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "With a gentle scoop, Neel returned the shiny pearl button! The happy seahorse did a joyful tail-twirl while silver fish clapped their fins.",
+      "textHi": "नील ने प्यार से वह चमकता मोती बटन लौटा दिया! खुश होकर समुद्री घोड़े ने पूँछ लहराकर नाच दिखाया और मछलियों ने तालियाँ बजाईं।",
+      "textHinglish": "Neel ne pyaar se woh chamakta moti button lauta diya! Khush hokar samudri ghode ne poonchh lehraakar naach dikhaya aur machhliyon ne taaliyan bajaayin."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "POP! Up surfaced Captain Neel into his warm towel, grinning proudly after his happiest underwater rescue mission!",
+      "textHi": "पॉप! कैप्टन नील खुशी से अपने गरम तौलिये में बाहर आए—अपनी सबसे प्यारी समुद्री मदद की कहानी पर मुस्कुराते हुए!",
+      "textHinglish": "Pop! Captain Neel khushi se apne garam tauliye mein baahar aaye—apni sabse pyaari samudri madad ki kahaani par muskurate hue!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Neel pretend his toy yellow boat was during bath time?",
+      "questionHi": "नहाते समय नील ने अपनी पीली नाव को क्या मान लिया?",
+      "optionsEn": [
+        "A magical submarine",
+        "A fire truck",
+        "A kite"
+      ],
+      "optionsHi": [
+        "एक जादुई पनडुब्बी",
+        "एक दमकल गाड़ी",
+        "एक पतंग"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What had the tiny pink seahorse lost?",
+      "questionHi": "नन्हे गुलाबी समुद्री घोड़े का क्या खो गया था?",
+      "optionsEn": [
+        "Her shiny pearl shell button",
+        "Her bicycle",
+        "Her hat"
+      ],
+      "optionsHi": [
+        "उसका चमकता मोती वाला बटन",
+        "उसकी साइकिल",
+        "उसकी टोपी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Where did Neel find the lost pearl button?",
+      "questionHi": "नील को खोया हुआ मोती बटन कहाँ मिला?",
+      "optionsEn": [
+        "Inside a spiral shell",
+        "On a tree branch",
+        "In a shoe"
+      ],
+      "optionsHi": [
+        "एक घुमावदार सीप के अंदर",
+        "पेड़ की डाली पर",
+        "जूते में"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

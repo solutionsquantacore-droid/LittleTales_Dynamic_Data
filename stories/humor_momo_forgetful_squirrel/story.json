@@ -1,0 +1,132 @@
+{
+  "id": "humor_momo_forgetful_squirrel",
+  "category": "Humor",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "Momo the Forgetful Squirrel",
+  "titleHi": "भुलक्कड़ मोमो गिलहरी",
+  "titleHinglish": "Bhulakkad Momo Gilhari",
+  "moralEn": "Sharing and laughing at our mistakes turns a muddle into magic.",
+  "moralHi": "अपनी गलतियों पर हँसना और दूसरों के साथ बाँटना किसी भी उलझन को मज़ेदार बना देता है।",
+  "moralHinglish": "Apni galtiyon par hansna aur doosron ke saath baantna kisi bhi uljhan ko mazedaar bana deta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Momo Squirrel was the busiest nut-hider in Maple Woods! Every autumn morning he tucked shiny acorns under roots, rocks, and hollow logs.",
+      "textHi": "मेपल जंगल में मोमो गिलहरी सबसे व्यस्त थी! हर सुबह वह चमकते बलूत के दाने जड़ों, पत्थरों और खोखले तनों के नीचे छिपाती थी।",
+      "textHinglish": "Maple jangal mein Momo gilhari sabse vyast thi! Har subah woh chamakte baloot ke daane jadon, pattharon aur khokhle tanon ke neeche chhipaati thi."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "When chilly winter arrived, Momo rubbed his tummy and grinned—then scratched his fluffy head. 'Uh-oh! Where did I hide my acorns?!'",
+      "textHi": "जब ठंडी सर्दी आई, तो मोमो ने पेट पर हाथ फेरकर सोचा—फिर सिर खुजाया! 'अरे बाप रे! मैंने अपने सारे दाने कहाँ छिपाए थे?!'",
+      "textHinglish": "Jab thandi sardi aayi, toh Momo ne pet par haath pherkar socha—phir sir khujaya! 'Are baap re! Maine apne saare daane kahan chhipaaye the?!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'No problem!' chuckled Momo. He grabbed red and yellow crayons and drew a giant silly treasure map with big X marks everywhere he thought he remembered!",
+      "textHi": "'कोई बात नहीं!' मोमो हँसकर बोला। उसने लाल और पीले क्रेयॉन से एक बड़ा सा मज़ेदार खज़ाने का नक्शा बनाया और हर जगह बड़े X निशान लगा दिए!",
+      "textHinglish": "'Koi baat nahin!' Momo hanskar bola. Usne laal aur peele crayon se ek bada sa mazedaar khazaane ka naksha banaya aur har jagah bade X nishaan laga diye!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "He followed his first X under an old oak tree and dug eagerly—POP! Out rolled a plump sweet berry stash belonging to Hedgehog, who blinked in surprise!",
+      "textHi": "उसने पहले X पर पुराने पेड़ के नीचे खुदाई की—पॉप! वहाँ से हाथी-काँटे यानी हेजहॉग की मीठी बेरी निकल आईं, और वह हैरान रह गया!",
+      "textHinglish": "Usne pehle X par puraane ped ke neeche khudaai ki—pop! Wahan se hedgehog ki meethi berry nikal aayin, aur woh hairaan reh gaya!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "At the next X, Momo uncovered lost pinecones for Bluejay, and soon Bunny and Badger joined the funny treasure hunt laughing all the way!",
+      "textHi": "अगले X पर नीली चिड़िया के खोए पाइनकोन मिले, और जल्द ही खरगोश और बैजर भी हँसते-हँसते इस मज़ेदार खज़ाने की खोज में जुड़ गए!",
+      "textHinglish": "Agle X par neeli chidiya ke khoye pinecone mile, aur jald hi khargosh aur badger bhi hanste-hanste is mazedaar khazaane ki khoj mein jud gaye!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Beneath the final X, they found Momo's biggest acorn basket! Everyone shared a cozy forest picnic, thanking Momo for the best treasure map ever.",
+      "textHi": "आखिरी X के नीचे मोमो की सबसे बड़ी बलूत की टोकरी मिल गई! सबने मिलकर जंगल में मज़ेदार दावत खाई और मोमो के नक्शे की खूब तारीफ़ की।",
+      "textHinglish": "Aakhiri X ke neeche Momo ki sabse badi baloot ki tokri mil gayi! Sabne milkar jangal mein mazedaar daawat khaai aur Momo ke nakshe ki khoob taareef ki."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did Momo draw a crayon treasure map?",
+      "questionHi": "मोमो ने क्रेयॉन से खज़ाने का नक्शा क्यों बनाया?",
+      "optionsEn": [
+        "He forgot where he hid his acorns",
+        "He wanted to sail a ship",
+        "He lost his umbrella"
+      ],
+      "optionsHi": [
+        "वह भूल गया था कि दाने कहाँ छिपाए हैं",
+        "वह जहाज़ चलाना चाहता था",
+        "उसकी छतरी खो गई थी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did everyone do when they found the final basket?",
+      "questionHi": "आखिरी टोकरी मिलने पर सबने क्या किया?",
+      "optionsEn": [
+        "Shared a cozy forest picnic together",
+        "Went to sleep immediately",
+        "Hid it again"
+      ],
+      "optionsHi": [
+        "मिलकर जंगल में पिकनिक मनाई",
+        "तुरंत सो गए",
+        "उसे फिर से छिपा दिया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What season was it when Momo looked for his acorns?",
+      "questionHi": "जब मोमो ने अपने दाने ढूँढे तब कौन-सा मौसम था?",
+      "optionsEn": [
+        "Chilly winter",
+        "Hot summer",
+        "Spring"
+      ],
+      "optionsHi": [
+        "ठंडी सर्दी",
+        "तेज़ गर्मी",
+        "वसंत"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "adventure_paper_boats_big_journey",
+  "category": "Adventure",
+  "ageRange": "3-8",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "The Paper Boat’s Big Journey",
+  "titleHi": "कागज़ की नाव की बड़ी यात्रा",
+  "titleHinglish": "Kagaz ki Naav ki Badi Yatra",
+  "moralEn": "Even the smallest explorer can have a big adventure with a little courage.",
+  "moralHi": "थोड़े से साहस से सबसे छोटा यात्री भी बड़ी और मज़ेदार यात्रा कर सकता है।",
+  "moralHinglish": "Thode se saahas se sabse chhota yaatri bhi badi aur mazedaar yatra kar sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "When the first cool monsoon raindrops tapped the window, little Meera folded a crisp blue sheet into a sturdy paper boat and named it Captain Splash.",
+      "textHi": "जब मॉनसून की पहली ठंडी बूँदें खिड़की पर टपकीं, नन्ही मीरा ने नीले कागज़ से एक प्यारी नाव बनाई और उसका नाम रखा कैप्टन छपाक।",
+      "textHinglish": "Jab monsoon ki pehli thandi boondein khidki par tapkin, nanhi Meera ne neele kagaz se ek pyaari naav banaai aur uska naam rakha Captain Chhapaak."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Meera set Captain Splash into a shimmering rainwater stream by the garden gate. Off it sailed, bobbing bravely over tiny pebble waves!",
+      "textHi": "मीरा ने बगीचे के गेट के पास बहते बारिश के पानी में कैप्टन छपाक को छोड़ दिया। वह नन्ही लहरों पर हिम्मत से आगे तैरने लगी!",
+      "textHinglish": "Meera ne bageeche ke gate ke paas behte baarish ke paani mein Captain Chhapaak ko chhod diya. Weh nanhi lehron par himmat se aage tairne lagi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Soon the boat glided past a green lily-pad tollgate where a cheerful little frog tipped his leaf hat and croaked, 'Happy sailing, Captain!'",
+      "textHi": "जल्द ही नाव एक हरे कमल के पत्ते के पास से गुज़री, जहाँ एक खुशमिज़ाज मेंढक ने पत्ते की टोपी हिलाकर कहा, 'शुभ यात्रा, कैप्टन!'",
+      "textHinglish": "Jald hi naav ek hare kamal ke patte ke paas se guzri, jahan ek khushmizaaj mendhak ne patte ki topi hilaakar kaha, 'Shubh yatra, Captain!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Next, a gentle breeze puffed the paper sail as a fluffy yellow duckling paddled alongside, guiding the little boat smoothly around a mossy bend.",
+      "textHi": "आगे मीठी हवा ने नाव को सहारा दिया और एक नन्ही पीली बत्तख उसके साथ तैरते हुए उसे सुरक्षित मोड़ के पार ले गई।",
+      "textHinglish": "Aage meethi hawa ne naav ko sahaara diya aur ek nanhi peeli battakh uske saath tairte hue use surakshit mod ke paar le gayi."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Splash! Captain Splash finally floated out into the wide, sparkling lotus pond where golden sunlight broke through the clearing clouds.",
+      "textHi": "छपाक! आखिरकार कैप्टन छपाक एक बड़े चमकते कमल तालाब में पहुँच गई, जहाँ बादलों के बीच से सुनहरी धूप झिलमिलाने लगी।",
+      "textHinglish": "Chhapaak! Aakhirkaar Captain Chhapaak ek bade chamakte kamal talaab mein pahunch gayi, jahan baadalon ke beech se sunahri dhoop jhilmilaane lagi."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Meera ran up cheering with her yellow umbrella, proud that her tiny paper explorer had sailed all the way to the pond!",
+      "textHi": "मीरा अपनी पीली छतरी लेकर खुशी से दौड़ती आई—उसे गर्व था कि उसकी नन्ही कागज़ की नाव इतनी बड़ी यात्रा जीतकर आई थी!",
+      "textHinglish": "Meera apni peeli chhatri lekar khushi se daudti aayi—use garv tha ki uski nanhi kagaz ki naav itni badi yatra jeetkar aayi thi!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Meera name her blue paper boat?",
+      "questionHi": "मीरा ने अपनी नीली कागज़ की नाव का क्या नाम रखा?",
+      "optionsEn": [
+        "Captain Splash",
+        "Silver Anchor",
+        "Red Rocket"
+      ],
+      "optionsHi": [
+        "कैप्टन छपाक",
+        "सिल्वर एंकर",
+        "लाल रॉकेट"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who helped guide the paper boat around the mossy bend?",
+      "questionHi": "काई वाले मोड़ के पास नाव को रास्ता किसने दिखाया?",
+      "optionsEn": [
+        "A fluffy yellow duckling",
+        "A sleepy turtle",
+        "A big elephant"
+      ],
+      "optionsHi": [
+        "एक नन्ही पीली बत्तख",
+        "एक सोया कछुआ",
+        "एक बड़ा हाथी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Where did Captain Splash finish its journey?",
+      "questionHi": "कैप्टन छपाक की यात्रा कहाँ पूरी हुई?",
+      "optionsEn": [
+        "In the sparkling lotus pond",
+        "Inside a cupboard",
+        "On a snowy mountain"
+      ],
+      "optionsHi": [
+        "चमकते कमल तालाब में",
+        "अलमारी के अंदर",
+        "बर्फीले पहाड़ पर"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "science_rohans_rainbow_prism",
+  "category": "Science",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "Rohan’s Rainbow Prism",
+  "titleHi": "रोहन का इंद्रधनुषी काँच",
+  "titleHinglish": "Rohan ka Indradhanushi Kaanch",
+  "moralEn": "Curiosity turns everyday sunlight into wonderful science discoveries.",
+  "moralHi": "जिज्ञासा रोज़मर्रा की धूप को भी अद्भुत विज्ञान की खोज बना देती है।",
+  "moralHinglish": "Jigyaasa rozmarra ki dhoop ko bhi adbhut vigyaan ki khoj bana deti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "One afternoon, a bright beam of sunlight slanted through Rohan's study window and struck his shiny triangular glass paperweight—WHOA!",
+      "textHi": "एक दोपहर रोहन की खिड़की से आई तेज़ धूप उसके मेज़ पर रखे तिकोने काँच के पेपरवेट से टकराई—वाह!",
+      "textHinglish": "Ek dopahar Rohan ki khidki se aayi tez dhoop uske mez par rakhe tikone kaanch ke paperweight se takraai—waah!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Suddenly, a ribbon of seven glowing colors—violet, indigo, blue, green, yellow, orange, and red—danced across his bedroom wall!",
+      "textHi": "अचानक कमरे की दीवार पर सात चमकते रंगों—बैंगनी, जामुनी, नीला, हरा, पीला, नारंगी और लाल—का सुंदर इंद्रधनुष नाचने लगा!",
+      "textHinglish": "Achanak kamre ki deewar par saat chamakte rangon ka sundar indradhanush naachne laga!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Didi! Look! Where did my white sunlight hide all these colors?' gasped Rohan. His older sister Anya smiled and pulled up a chair.",
+      "textHi": "'दीदी! देखो! सफ़ेद धूप के अंदर ये सारे रंग कहाँ छिपे थे?' रोहन हैरानी से बोला। उसकी बड़ी बहन अन्या मुस्कुराकर पास बैठ गईं।",
+      "textHinglish": "'Didi! Dekho! Safed dhoop ke andar ye saare rang kahan chhipe the?' Rohan hairaani se bola. Uski badi behen Anya muskurakar paas baith gayin."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "'White sunlight is actually a team of seven rainbow colors traveling together!' explained Anya. 'The angled glass prism bends each color differently so we can see them!'",
+      "textHi": "'सफ़ेद धूप असल में सात रंगों की एक टीम है जो साथ चलती है!' अन्या ने समझाया। 'यह तिकोना काँच हर रंग को अलग-अलग मोड़ देता है!'",
+      "textHinglish": "'Safed dhoop asal mein saat rangon ki ek team hai jo saath chalti hai!' Anya ne samjhaaya. 'Yeh tikona kaanch har rang ko alag-alag mod deta hai!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Excited, Rohan held a clear glass of water in the sunbeam too—and tiny sparkling rainbows popped onto his notebook and ceiling!",
+      "textHi": "उत्साहित होकर रोहन ने धूप में पानी से भरा एक साफ़ गिलास भी रखा—और उसकी कॉपी व छत पर भी नन्हे इंद्रधनुष चमक उठे!",
+      "textHinglish": "Utsaahit hokar Rohan ne dhoop mein paani se bhara ek saaf gilaas bhi rakha—aur uski copy aur chhat par bhi nanhe indradhanush chamak uthe!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Now whenever Rohan spots a real rainbow after the rain, he grins—knowing millions of tiny raindrops are acting like sky prisms!",
+      "textHi": "अब जब भी बारिश के बाद रोहन असली इंद्रधनुष देखता है, तो मुस्कुराता है—यह जानकर कि करोड़ों बूँदें आसमान में प्रिज्म का काम करती हैं!",
+      "textHinglish": "Ab jab bhi baarish ke baad Rohan asli indradhanush dekhta hai, toh muskurata hai—yeh jaankar ki karodon boondein aasmaan mein prism ka kaam karti hain!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What object split the sunlight into seven colors on Rohan's wall?",
+      "questionHi": "रोहन की दीवार पर धूप को सात रंगों में किस चीज़ ने बाँटा?",
+      "optionsEn": [
+        "A triangular glass paperweight",
+        "A wooden ruler",
+        "A woolen blanket"
+      ],
+      "optionsHi": [
+        "तिकोने काँच के पेपरवेट ने",
+        "लकड़ी के स्केल ने",
+        "ऊनी कंबल ने"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How many rainbow colors travel together inside white sunlight?",
+      "questionHi": "सफ़ेद धूप के अंदर इंद्रधनुष के कितने रंग साथ चलते हैं?",
+      "optionsEn": [
+        "Seven colors",
+        "Two colors",
+        "Only blue"
+      ],
+      "optionsHi": [
+        "सात रंग",
+        "दो रंग",
+        "सिर्फ़ नीला"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What acts like tiny prisms in the sky after rain?",
+      "questionHi": "बारिश के बाद आसमान में छोटे प्रिज्म की तरह कौन काम करता है?",
+      "optionsEn": [
+        "Raindrops",
+        "Snowflakes",
+        "Dark clouds"
+      ],
+      "optionsHi": [
+        "बारिश की बूँदें",
+        "बर्फ़ के टुकड़े",
+        "काले बादल"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

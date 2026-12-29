@@ -1,0 +1,132 @@
+{
+  "id": "bedtime_moons_missing_lullaby",
+  "category": "Bedtime",
+  "ageRange": "3-7",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "The Moon’s Missing Lullaby",
+  "titleHi": "चाँद की खोई हुई लोरी",
+  "titleHinglish": "Chaand ki Khoyi Hui Lori",
+  "moralEn": "Calmness and kindness can soothe even the biggest worries before sleep.",
+  "moralHi": "शांति और प्यार से सोने से पहले की हर चिंता कोमलता से दूर हो जाती है।",
+  "moralHinglish": "Shaanti aur pyaar se sone se pehle ki har chinta komalta se door ho jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High above the silver rooftops, the sleepy crescent moon yawned softly—but suddenly frowned! It had forgotten the gentle lullaby that tucks the night sky in.",
+      "textHi": "चाँदी जैसी छतों के ऊपर नन्हे चाँद ने मीठी जम्हाई ली—पर अचानक उदास हो गया! वह रात को सुलाने वाली प्यारी लोरी भूल गया था।",
+      "textHinglish": "Chaandi jaisi chhaton ke upar nanhe chaand ne meethi jamhaai li—par achanak udaas ho gaya! Woh raat ko sulaane waali pyaari lori bhool gaya tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Little Tara peeked out from her cozy balcony and whispered, 'Don't worry, dear Moon! Let's collect soft sleepy sounds from the garden!'",
+      "textHi": "नन्ही तारा ने अपनी बालकनी से झाँककर धीरे से कहा, 'चिंता मत करो प्यारे चाँद! चलो बगीचे से मीठी नींद भरी आवाजें इकट्ठी करते हैं!'",
+      "textHinglish": "Nanhi Tara ne apni balcony se jhaankkar dheere se kaha, 'Chinta mat karo pyaare Chaand! Chalo bageeche se meethi neend bhari aawaazein ikatthi karte hain!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "fireflies",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "First, the tiny garden crickets hummed a rhythmic 'chirr-chirr' melody from the moonlit jasmine bushes.",
+      "textHi": "सबसे पहले बगीचे के नन्हे झींगुरों ने चाँदनी में डूबी चमेली की झाड़ियों से धीमी 'झिर्र-झिर्र' धुन सुनाई।",
+      "textHinglish": "Sabse pehle bageeche ke nanhe jheenguron ne chaandni mein doobi chameli ki jhaadiyon se dheemi 'jhirr-jhirr' dhun sunaai."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Next, a cool night breeze swayed the neem leaves—shhh, shhh—adding a peaceful whisper to the moon's new song.",
+      "textHi": "फिर ठंडी रात की हवा ने नीम की पत्तियों को हिलाया—शशश, शशश—जिससे चाँद के नए गीत में शांत सरसराहट जुड़ गई।",
+      "textHinglish": "Phir thandi raat ki hawa ne neem ki pattiyon ko hilaaya—shhh, shhh—jisse chaand ke naye geet mein shaant sarsaraahat jud gayi."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Far away, gentle ocean waves sighed softly onto silver sand, and all three sounds wove together into the sweetest lullaby ever heard!",
+      "textHi": "दूर समुद्र की कोमल लहरों ने भी मीठी लय मिलाई, और तीनों आवाज़ें मिलकर दुनिया की सबसे प्यारी लोरी बन गईं!",
+      "textHinglish": "Door samudra ki komal lehron ne bhi meethi lay milaai, aur teeno aawaazein milkar duniya ki sabse pyaari lori ban gayin!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "The crescent moon smiled brightly and hummed the gentle song across the stars, while little Tara drifted peacefully into sweet dreams.",
+      "textHi": "चाँद खुशी से मुस्कुराया और तारों के बीच वह कोमल लोरी गुनगुनाने लगा, और नन्ही तारा भी मीठे सपनों में सो गई।",
+      "textHinglish": "Chaand khushi se muskuraya aur taaron ke beech woh komal lori gungunaane laga, aur nanhi Tara bhi meethe sapnon mein so gayi."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did the crescent moon forget?",
+      "questionHi": "चाँद क्या भूल गया था?",
+      "optionsEn": [
+        "Its gentle bedtime lullaby",
+        "Its silver shoes",
+        "Its favorite book"
+      ],
+      "optionsHi": [
+        "अपनी मीठी लोरी",
+        "अपने चाँदी के जूते",
+        "अपनी पसंदीदा किताब"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Which tree's leaves whispered 'shhh, shhh' in the breeze?",
+      "questionHi": "हवा में किस पेड़ की पत्तियाँ 'शशश-शशश' कर रही थीं?",
+      "optionsEn": [
+        "Neem leaves",
+        "Cactus thorns",
+        "Pinecones"
+      ],
+      "optionsHi": [
+        "नीम की पत्तियाँ",
+        "कैक्टस के काँटे",
+        "पाइनकोन"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who helped the moon find a new lullaby?",
+      "questionHi": "चाँद को नई लोरी ढूँढने में किसने मदद की?",
+      "optionsEn": [
+        "Little Tara",
+        "A loud rooster",
+        "A racing car"
+      ],
+      "optionsHi": [
+        "नन्ही तारा",
+        "एक तेज़ मुर्गा",
+        "एक तेज़ कार"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
