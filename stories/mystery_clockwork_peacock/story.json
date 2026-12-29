@@ -1,0 +1,169 @@
+{
+  "id": "mystery_clockwork_peacock",
+  "category": "Mystery",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Mystery of the Clockwork Peacock",
+  "titleHi": "चाबी वाले मोर का रहस्य",
+  "titleHinglish": "Chaabi Waale Mor ka Rahasya",
+  "moralEn": "Patience and careful observation help us mend what seems broken.",
+  "moralHi": "धैर्य और ध्यान से देखने की आदत टूटी हुई चीज़ों को भी फिर से ठीक कर सकती है।",
+  "moralHinglish": "Dhairya aur dhyaan se dekhne ki aadat tooti hui cheezon ko bhi phir se theek kar sakti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Lanterns glowed brightly at the annual village puppet fair, where siblings Dev and Riya waited eagerly to see Master Harish's famous dancing wooden Clockwork Peacock!",
+      "textHi": "गाँव के सालाना कठपुतली मेले में रंग-बिरंगी लालटेनें चमक रही थीं, जहाँ भाई-बहन देव और रिया उस्ताद हरीश के प्रसिद्ध नाचते हुए चाबी वाले लकड़ी के मोर को देखने का इंतज़ार कर रहे थे!",
+      "textHinglish": "Gaanv ke saalaana kathputli mele mein Dev aur Riya Ustaad Harish ke prasiddh naachte hue chaabi waale mor ko dekhne ka intezaar kar rahe the!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Suddenly, Master Harish hurried backstage looking worried. 'Oh no! I wound the brass key, yet the peacock's painted tail-feathers won't open at all!'",
+      "textHi": "अचानक उस्ताद हरीश परेशान होकर मंच के पीछे आए। 'हाय रे! मैंने पीतल की चाबी पूरी भरी है, फिर भी मोर के रंगीन पंख खुल ही नहीं रहे!'",
+      "textHinglish": "Achanak Ustaad Harish pareshaan hokar manch ke peeche aaye. 'Haay re! Maine peetal ki chaabi poori bhari hai, phir bhi mor ke rangeen pankh khul hi nahin rahe!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Dev and Riya offered to help look for clues. Behind the velvet stage curtain, Riya spotted a tiny shiny brass gear wheel lying beside a spilled bowl of festival popcorn!",
+      "textHi": "देव और रिया ने सुराग ढूँढने में मदद की पेशकश की। मखमली परदे के पीछे रिया को पॉपकॉर्न के गिरे कटोरे के पास एक नन्हा चमकता पीतल का गियर पड़ा मिला!",
+      "textHinglish": "Dev aur Riya ne suraag dhoondhne mein madad ki. Makhmali parde ke peeche Riya ko popcorn ke paas ek nanha chamakta peetal ka gear pada mila!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "'Look at the wooden base!' whispered Dev, shining his pocket flashlight inside the little door. A tiny dried popcorn kernel and a loose pin had jammed the main wheel!",
+      "textHi": "'लकड़ी के निचले हिस्से में देखो!' देव ने अपनी छोटी टॉर्च अंदर चमकाकर कहा। एक सूखा पॉपकॉर्न दाना और एक ढीली कील मुख्य पहिये में फँस गई थी!",
+      "textHinglish": "'Lakdi ke nichle hisse mein dekho!' Dev ne apni chhoti torch andar chamkaakar kaha. Ek sookha popcorn daana aur dheeli keel mukhya pahiye mein phans gayi thi!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "With Master Harish's tiny wooden tweezers, Riya carefully lifted out the stuck kernel, while Dev slid the missing brass gear neatly back onto its axle.",
+      "textHi": "उस्ताद हरीश की छोटी चिमटी से रिया ने सावधानी से फँसा दाना बाहर निकाला, और देव ने खोए हुए पीतल के गियर को वापस उसकी धुरी पर बैठा दिया।",
+      "textHinglish": "Ustaad Harish ki chhoti chimti se Riya ne saavdhaani se phansa daana baahar nikaala, aur Dev ne peetal ke gear ko waapas uski jagah par baitha diya."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Master Harish gently turned the winding key—CLICK-WHIRR! All the tiny gears spun smoothly in golden harmony!",
+      "textHi": "उस्ताद हरीश ने धीरे से चाबी घुमाई—टिक-टिक-घुर्र! अंदर के सारे नन्हे गियर एक साथ मधुर लय में घूमने लगे!",
+      "textHinglish": "Ustaad Harish ne dheere se chaabi ghumaai—tik-tik-ghurr! Andar ke saare nanhe gear ek saath madhur lay mein ghoomne lage!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Out onto the lit puppet stage stepped the Clockwork Peacock, fanning open its painted emerald-and-gold tail feathers in a graceful dance as the crowd gasped and clapped!",
+      "textHi": "रोशन मंच पर चाबी वाला मोर बाहर आया और उसने अपने पन्ना-सुनहरे पंख फैलाकर सुंदर नृत्य किया—सारी भीड़ खुशी से तालियाँ बजाने लगी!",
+      "textHinglish": "Roshan manch par chaabi waala mor baahar aaya aur usne apne sunahre pankh phailaakar sundar nritya kiya—saari bheed khushi se taaliyan bajaane lagi!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Master Harish gifted Dev and Riya two miniature spinning wooden tops, thanking the young detectives for saving the grand puppet show.",
+      "textHi": "उस्ताद हरीश ने देव और रिया को दो नन्हे घूमने वाले लकड़ी के लट्टू उपहार में दिए और भव्य कठपुतली शो बचाने के लिए धन्यवाद दिया।",
+      "textHinglish": "Ustaad Harish ne Dev aur Riya ko do nanhe ghoomne waale lakdi ke lattu uphaar mein diye aur show bachaane ke liye dhanyavaad diya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Which prized puppet stopped working before the grand show?",
+      "questionHi": "भव्य शो से पहले कौन-सी खास कठपुतली रुक गई थी?",
+      "optionsEn": [
+        "The wooden Clockwork Peacock",
+        "A tin soldier",
+        "A paper dragon"
+      ],
+      "optionsHi": [
+        "चाबी वाला लकड़ी का मोर",
+        "टिन का सिपाही",
+        "कागज़ का ड्रैगन"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What clue did Riya find behind the stage curtain?",
+      "questionHi": "मंच के परदे के पीछे रिया को क्या सुराग मिला?",
+      "optionsEn": [
+        "A tiny shiny brass gear wheel",
+        "A lost shoe",
+        "A red kite"
+      ],
+      "optionsHi": [
+        "एक नन्हा चमकता पीतल का गियर",
+        "एक खोया जूता",
+        "एक लाल पतंग"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What had jammed the main wheel inside the peacock?",
+      "questionHi": "मोर के अंदर मुख्य पहिये में क्या फँस गया था?",
+      "optionsEn": [
+        "A dried popcorn kernel and a loose pin",
+        "A pebble and mud",
+        "Chewing gum"
+      ],
+      "optionsHi": [
+        "एक सूखा पॉपकॉर्न दाना और ढीली कील",
+        "कंकड़ और मिट्टी",
+        "च्युइंग गम"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What gift did Master Harish give Dev and Riya?",
+      "questionHi": "उस्ताद हरीश ने देव और रिया को क्या उपहार दिया?",
+      "optionsEn": [
+        "Two miniature spinning wooden tops",
+        "Two brass bells",
+        "A bag of popcorn"
+      ],
+      "optionsHi": [
+        "दो नन्हे लकड़ी के लट्टू",
+        "दो पीतल की घंटियाँ",
+        "पॉपकॉर्न का पैकेट"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

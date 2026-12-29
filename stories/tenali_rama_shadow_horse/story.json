@@ -1,0 +1,169 @@
+{
+  "id": "tenali_rama_shadow_horse",
+  "category": "Tenali Rama",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "Tenali Rama and the Shadow Horse",
+  "titleHi": "तेनाली रामा और छाया-अश्व",
+  "titleHinglish": "Tenali Rama aur Chhaaya-Ashwa",
+  "moralEn": "True wisdom sees beyond boastful tricks and solves puzzles with calm wit.",
+  "moralHi": "सच्ची बुद्धिमत्ता दिखावे से आगे देखती है और शांत चतुराई से हर पहेली सुलझा लेती है।",
+  "moralHinglish": "Sacchi buddhimatta dikhaawe se aage dekhti hai aur shaant chaturai se har paheli suljha leti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "One sunny morning in Vijayanagara, a boastful visiting horse-trainer rode a sleek midnight-black stallion right into King Krishnadevaraya's royal courtyard.",
+      "textHi": "एक धूप भरी सुबह विजयनगर के राजदरबार में एक घमंडी घुड़सवार अपना चमकता काला घोड़ा लेकर आया।",
+      "textHinglish": "Ek dhoop bhari subah Vijayanagara ke raajdarbaar mein ek ghamandi ghudsawaar apna chamakta kaala ghoda lekar aaya."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "'Your Majesty!' boasted the trainer, twirling his mustache. 'My Shadow Horse runs so fast that not even your wisest courtier can measure its shadow at noon!'",
+      "textHi": "'महाराज!' घुड़सवार ने मूँछों पर ताव देकर कहा। 'मेरा छाया-अश्व इतना तेज़ है कि दोपहर में कोई भी इसकी परछाईं नहीं नाप सकता!'",
+      "textHinglish": "'Maharaaj!' ghudsawaar ne moonchhon par taav dekar kaha. 'Mera Chhaaya-Ashwa itna tez hai ki dopahar mein koi bhi iski parchhaai nahin naap sakta!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "All the ministers whispered nervously. If the horse galloped nonstop, how could anyone lay a measuring tape beside its moving shadow?",
+      "textHi": "सभी दरबारी चिंता से फुसफुसाने लगे। अगर घोड़ा लगातार दौड़ता रहेगा, तो भला कोई उसकी चलती परछाईं को फीते से कैसे नाप पाएगा?",
+      "textHinglish": "Sabhi darbaari chinta se phusphusaane lage. Agar ghoda lagaataar daudta rahega, toh bhala koi uski chalti parchhaai ko kaise naap paayega?"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "King Krishnadevaraya glanced with a hopeful smile toward Tenali Rama. Rama bowed calmly and said, 'Give me one brass mirror, one clay bowl of water, and till midday!'",
+      "textHi": "महाराज कृष्णदेवराय ने मुस्कुराकर तेनाली रामा की ओर देखा। रामा ने शांत भाव से झुककर कहा, 'मुझे बस एक पीतल का आईना, पानी का कटोरा और दोपहर तक का समय दें!'",
+      "textHinglish": "Maharaaj Krishnadevaraya ne muskurakar Tenali Rama ki or dekha. Rama ne shaant bhaav se jhukkar kaha, 'Mujhe bas ek peetal ka aaina, paani ka katora aur dopahar tak ka samay dein!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "At twelve o'clock sharp, the sun climbed straight overhead in the bright sky! The proud trainer galloped his black stallion in circles around the courtyard.",
+      "textHi": "ठीक बारह बजे सूरज बिल्कुल सिर के ऊपर आ गया! घमंडी घुड़सवार अपने काले घोड़े को दरबार के आँगन में गोल-गोल तेज़ी से दौड़ाने लगा।",
+      "textHinglish": "Theek baarah baje suraj bilkul sir ke upar aa gaya! Ghamandi ghudsawaar apne kaale ghode ko darbaar ke aangan mein gol-gol daudaane laga."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Tenali Rama placed the clay bowl of water on the stone floor and held up his brass mirror—calling out, 'Look, Your Majesty! At high noon, the horse's shadow shrinks right beneath its hooves!'",
+      "textHi": "तेनाली रामा ने पानी का कटोरा ज़मीन पर रखा और पीतल का आईना दिखाकर कहा, 'देखिए महाराज! ठीक दोपहर में तो घोड़े की परछाईं उसके पैरों के नीचे सिमट जाती है!'",
+      "textHinglish": "Tenali Rama ne paani ka katora zameen par rakha aur peetal ka aaina dikhakar kaha, 'Dekhiye Maharaaj! Theek dopahar mein toh ghode ki parchhaai uske pairon ke neeche simat jaati hai!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "'And in this still mirror-reflection,' chuckled Rama, 'anyone can see the horse's shadow doesn't even stretch past a single handspan!' The whole court roared with laughter!",
+      "textHi": "'और इस शांत दर्पण में देखिए—परछाईं एक हाथ से भी छोटी है!' रामा की बात सुनकर पूरा दरबार ठहाके लगाकर हँस पड़ा!",
+      "textHinglish": "'Aur is shaant darpan mein dekhiye—parchhaai ek haath se bhi chhoti hai!' Rama ki baat sunkar poora darbaar thahaake lagaakar hans pada!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "The humbled trainer bowed respectfully to Tenali Rama, and King Krishnadevaraya rewarded his witty minister with a garland of marigolds and royal praise.",
+      "textHi": "घमंडी घुड़सवार ने झुककर तेनाली रामा की बुद्धि का सम्मान किया, और महाराज ने खुश होकर रामा को गेंदे की माला और शाबाशी दी।",
+      "textHinglish": "Ghamandi ghudsawaar ne jhukkar Tenali Rama ki buddhi ka sammaan kiya, aur Maharaaj ne khush hokar Rama ko gende ki maala aur shaabaashi di."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did the boastful trainer challenge the court to measure at noon?",
+      "questionHi": "घमंडी घुड़सवार ने दोपहर में क्या नापने की चुनौती दी थी?",
+      "optionsEn": [
+        "His fast horse's shadow",
+        "The height of the palace wall",
+        "A sack of rice"
+      ],
+      "optionsHi": [
+        "अपने तेज़ घोड़े की परछाईं",
+        "महल की दीवार की ऊँचाई",
+        "चावल की बोरी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What two simple items did Tenali Rama ask for?",
+      "questionHi": "तेनाली रामा ने कौन-सी दो साधारण चीज़ें माँगी?",
+      "optionsEn": [
+        "A brass mirror and a clay bowl of water",
+        "A silver sword and a drum",
+        "A rope and a ladder"
+      ],
+      "optionsHi": [
+        "पीतल का आईना और पानी का कटोरा",
+        "चाँदी की तलवार और ढोल",
+        "रस्सी और सीढ़ी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happens to a shadow at high noon when the sun is straight overhead?",
+      "questionHi": "जब सूरज ठीक सिर के ऊपर होता है तो दोपहर में परछाईं कैसी होती है?",
+      "optionsEn": [
+        "It shrinks right beneath the feet/hooves",
+        "It stretches ten miles long",
+        "It turns bright blue"
+      ],
+      "optionsHi": [
+        "वह पैरों के ठीक नीचे बहुत छोटी हो जाती है",
+        "वह दस मील लंबी हो जाती है",
+        "वह नीली हो जाती है"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did King Krishnadevaraya reward Tenali Rama?",
+      "questionHi": "महाराज कृष्णदेवराय ने तेनाली रामा को क्या इनाम दिया?",
+      "optionsEn": [
+        "A garland of marigolds and royal praise",
+        "A wooden cart",
+        "A pair of boots"
+      ],
+      "optionsHi": [
+        "गेंदे की माला और शाबाशी",
+        "लकड़ी की गाड़ी",
+        "जूतों की जोड़ी"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

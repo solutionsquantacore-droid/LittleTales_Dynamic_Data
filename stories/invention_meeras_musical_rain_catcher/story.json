@@ -1,0 +1,169 @@
+{
+  "id": "invention_meeras_musical_rain_catcher",
+  "category": "Invention",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "Meera’s Musical Rain-Catcher",
+  "titleHi": "मीरा का संगीतमय वर्षा-संग्राहक",
+  "titleHinglish": "Meera ka Sangeetmay Varsha-Sangrahak",
+  "moralEn": "Creative thinking can turn everyday nature into something both useful and joyful.",
+  "moralHi": "रचनात्मक सोच प्रकृति की साधारण चीज़ों को भी उपयोगी और आनंददायक बना सकती है।",
+  "moralHinglish": "Rachnaatmak soch prakriti ki saadhaaran cheezon ko bhi upyogi aur aananddayak bana sakti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "During the monsoon, nine-year-old Meera loved listening to raindrops drum *tink-tank-tonk* on the tin porch roof—while watching clean rainwater wash straight into the street drain.",
+      "textHi": "मॉनसून में नौ साल की मीरा को टिन की छत पर बारिश की बूँदों की 'टिन-टान-टोन' आवाज़ बहुत पसंद थी—पर वह सोचती कि इतना साफ़ पानी नाली में बेकार क्यों जा रहा है!",
+      "textHinglish": "Monsoon mein nau saal ki Meera ko tin ki chhat par baarish ki boondon ki 'tin-taan-ton' aawaaz bahut pasand thi—par woh sochti ki itna saaf paani bekaar kyon jaa raha hai!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "'What if we save the rain AND keep the music?' Meera gasped, sketching an invention in her notebook with colored pencils.",
+      "textHi": "'क्या हो अगर हम बारिश का पानी बचाएं भी और उसका संगीत भी सुनें?' मीरा ने रंगीन पेंसिलों से अपनी कॉपी में एक अनोखे आविष्कार का नक्शा बनाया।",
+      "textHinglish": "'Kya ho agar hum baarish ka paani bachaayein bhi aur uska sangeet bhi sunein?' Meera ne apni copy mein ek anokhe aavishkaar ka naksha banaya."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "With Grandpa's help, she collected hollow bamboo pipes, seven copper and brass bowls of different sizes, and three painted clay water pots.",
+      "textHi": "दादाजी की मदद से उसने खोखले बाँस के पाइप, अलग-अलग आकार के सात ताँबे व पीतल के कटोरे और तीन रंग-बिरंगे मिट्टी के घड़े इकट्ठे किए।",
+      "textHinglish": "Dadaji ki madad se usne khokhle baans ke pipe, alag-alag aakaar ke saat taambe aur peetal ke katore aur teen rangeen mitti ke ghade ikatthe kiye."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Meera angled the bamboo gutters from the roof edge so raindrops bounced across the seven metal bowls first—each bowl tuned to a different musical note—before flowing cleanly into the clay pots below!",
+      "textHi": "मीरा ने बाँस की नालियाँ छत से इस तरह जोड़ीं कि बूँदें पहले सात धातु के कटोरों पर गिरें—हर कटोरे से अलग मधुर सुर निकले—और फिर सारा पानी नीचे घड़ों में जमा हो जाए!",
+      "textHinglish": "Meera ne baans ki naaliyan chhat se is tarah jodin ki boondein pehle saat dhaatu ke katoron par girein—har katore se alag madhur sur nikle—aur phir paani ghadon mein jama ho jaaye!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Dark monsoon clouds rolled in, and everyone on the veranda held their breath as the very first fat raindrops fell...",
+      "textHi": "आसमान में काले मॉनसून के बादल घिर आए, और बरामदे में खड़े सभी लोग पहली बूँद गिरने का बेसब्री से इंतज़ार करने लगे...",
+      "textHinglish": "Aasmaan mein kaale monsoon ke baadal ghir aaye, aur baraamde mein khade sabhi log pehli boond girne ka intezaar karne lage..."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "DING-DONG-CHIME! A sparkling water xylophone melody echoed across the courtyard as crystal-clear rainwater danced from bowl to bowl and filled the painted pots!",
+      "textHi": "टिंग-टोंग-झनन! पूरे आँगन में जल-तरंग जैसी मधुर धुन गूँज उठी, और साफ़ बारिश का पानी कटोरों पर नाचता हुआ मिट्टी के घड़ों को भरने लगा!",
+      "textHinglish": "Ting-tong-jhanan! Poore aangan mein jal-tarang jaisi madhur dhun goonj uthi, aur saaf baarish ka paani mitti ke ghadon ko bharne laga!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Neighbors hurried over with umbrellas to smile and listen to the rainy concert—and even Meera's cat tapped her paws to the rhythm!",
+      "textHi": "पड़ोसी भी छतरियाँ लेकर बारिश का यह अनोखा संगीत सुनने दौड़े आए—और मीरा की बिल्ली भी ताल पर पंजे थिरकाने लगी!",
+      "textHinglish": "Padosi bhi chhatriyan lekar baarish ka yeh anokha sangeet sunne daude aaye—aur Meera ki billi bhi taal par panje thirkaane lagi!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "The next sunny morning, Meera watered her thirsty marigold garden with the saved rainwater—proud that her invention made both plants and neighbors happy.",
+      "textHi": "अगली धूप भरी सुबह मीरा ने जमा किए गए बारिश के पानी से अपने गेंदे के बगीचे को सींचा—गर्व से मुस्कुराते हुए कि उसके आविष्कार ने पौधों और पड़ोसियों दोनों को खुश कर दिया।",
+      "textHinglish": "Agli dhoop bhari subah Meera ne jama kiye gaye baarish ke paani se apne gende ke bageeche ko seencha—garv se muskurate hue!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What materials did Meera use to build her musical rain-catcher?",
+      "questionHi": "मीरा ने अपना संगीतमय वर्षा-संग्राहक किन चीज़ों से बनाया?",
+      "optionsEn": [
+        "Bamboo pipes, seven metal bowls, and clay pots",
+        "Plastic straws and paper cups",
+        "Bricks and cement"
+      ],
+      "optionsHi": [
+        "बाँस के पाइप, सात धातु के कटोरे और मिट्टी के घड़े",
+        "प्लास्टिक स्ट्रॉ और कागज़ के कप",
+        "ईंट और सीमेंट"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why were the seven bowls different sizes?",
+      "questionHi": "सात कटोरे अलग-अलग आकार के क्यों थे?",
+      "optionsEn": [
+        "So each bowl played a different musical note",
+        "To hold different soups",
+        "Because she ran out of matching bowls"
+      ],
+      "optionsHi": [
+        "ताकि हर कटोरा अलग मधुर सुर बजाए",
+        "अलग-अलग सूप रखने के लिए",
+        "एक जैसे कटोरे खत्म हो गए थे"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Meera do with the saved rainwater the next morning?",
+      "questionHi": "अगली सुबह मीरा ने बचाए हुए बारिश के पानी से क्या किया?",
+      "optionsEn": [
+        "Watered her marigold garden",
+        "Washed her bicycle",
+        "Filled a swimming pool"
+      ],
+      "optionsHi": [
+        "अपने गेंदे के बगीचे को सींचा",
+        "साइकिल धोई",
+        "स्विमिंग पूल भरा"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who helped Meera gather the materials and build it?",
+      "questionHi": "सामान इकट्ठा करने और बनाने में मीरा की मदद किसने की?",
+      "optionsEn": [
+        "Her Grandpa",
+        "Her school bus driver",
+        "A stray puppy"
+      ],
+      "optionsHi": [
+        "उसके दादाजी ने",
+        "स्कूल बस ड्राइवर ने",
+        "एक पिल्ले ने"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

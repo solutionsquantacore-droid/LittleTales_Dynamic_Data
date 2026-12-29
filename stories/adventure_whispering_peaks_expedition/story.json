@@ -1,0 +1,169 @@
+{
+  "id": "adventure_whispering_peaks_expedition",
+  "category": "Adventure",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Expedition to Whispering Peaks",
+  "titleHi": "बर्फीली चोटियों की साहसी यात्रा",
+  "titleHinglish": "Barfeeli Chotiyon ki Saahasi Yatra",
+  "moralEn": "Teamwork, preparation, and steady steps help us overcome the tallest climbs.",
+  "moralHi": "टीमवर्क, सही तैयारी और सधे हुए कदम हमें सबसे ऊँची चढ़ाई भी पार करा देते हैं।",
+  "moralHinglish": "Teamwork, sahi taiyaari aur sadhe hue kadam humein sabse oonchi chadhaai bhi paar kara dete hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Early one crisp morning, young explorers Kabir and Tara checked their backpacks, compasses, and warm wool caps—ready to hike up misty Whispering Peaks with their loyal mountain dog, Sheru.",
+      "textHi": "एक ठंडी सुबह नन्हे पर्वतारोही कबीर और तारा ने अपने बैग, कम्पास और गरम टोपियाँ जाँचीं—अपने वफ़ादार पहाड़ी कुत्ते शेरू के साथ बर्फीली चोटी की ओर निकलने के लिए तैयार!",
+      "textHinglish": "Ek thandi subah nanhe parvaatarohi Kabir aur Tara ne apne bag, compass aur garam topiyan jaanchin—apne wafaadaar pahaadi kutte Sheru ke saath nikalne ke liye taiyaar!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Their mission was important: the solar weather beacon at Eagle Ridge had stopped blinking, and village hikers needed its warning light before evening snow clouds arrived!",
+      "textHi": "उनका मिशन बहुत ज़रूरी था: ईगल रिज का सोलर मौसम लाइटहाउस बंद हो गया था, और शाम के बर्फीले बादल आने से पहले गाँव के यात्रियों को उसकी रोशनी चाहिए थी!",
+      "textHinglish": "Unka mission bahut zaroori tha: Eagle Ridge ka solar mausam light band ho gaya tha, aur shaam ke barfeele baadal aane se pehle uski roshni chahiye thi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Winding up a pine-scented trail, Sheru barked cheerfully whenever a mountain goat hopped across the mossy rocks.",
+      "textHi": "देवदार की खुशबू वाले रास्ते पर ऊपर चढ़ते हुए जब भी कोई पहाड़ी बकरी पत्थरों पर कूदती, शेरू खुशी से भौंककर रास्ता दिखाता।",
+      "textHinglish": "Devdaar ki khushboo waale raaste par upar chadhte hue jab bhi koi pahaadi bakri pattharon par koodti, Sheru khushi se bhaunkkar rasta dikhata."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Soon they reached a deep misty gorge crossed by a swaying wooden rope bridge. 'One steady step at a time!' Tara encouraged Kabir as they held the side ropes tightly.",
+      "textHi": "जल्द ही वे एक गहरी धुंध भरी खाई के पास पहुँचे, जिस पर लकड़ी का रस्सी वाला पुल झूल रहा था। 'एक बार में एक सधा हुआ कदम!' तारा ने कबीर का हौसला बढ़ाया।",
+      "textHinglish": "Jald hi weh ek gehri dhundh bhari khaai ke paas pahunche, jis par lakdi ka rassi waala pul jhool raha tha. 'Ek baar mein ek sadha hua kadam!' Tara ne Kabir ka hausla badhaya."
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Past the bridge, they sheltered briefly inside a crystal cave where pale-blue alpine crystals glowed softly like frozen stars!",
+      "textHi": "पुल पार करने के बाद वे कुछ देर एक क्रिस्टल गुफा में रुके, जहाँ हल्के नीले पहाड़ी स्फटिक जमे हुए तारों की तरह कोमल रोशनी बिखेर रहे थे!",
+      "textHinglish": "Pul paar karne ke baad weh kuch der ek crystal gufa mein ruke, jahan halke neele pahaadi crystal jame hue taaron ki tarah roshni bikher rahe the!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "At Eagle Ridge, they found the problem right away—heavy pine needles and frost covered the solar panel! Together they brushed it clean and tightened the loose wire.",
+      "textHi": "ईगल रिज पर पहुँचते ही उन्हें कारण मिल गया—सोलर पैनल पर सूखी पत्तियाँ और पाला जमा था! दोनों ने मिलकर उसे साफ़ किया और ढीला तार कस दिया।",
+      "textHinglish": "Eagle Ridge par pahunchte hi unhein kaaran mil gaya—solar panel par sookhi pattiyan aur paala jama tha! Dono ne milkar use saaf kiya aur dheela taar kas diya."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "BLINK! The bright golden weather beacon flashed back to life across the snowy valley, guiding hikers safely home as snowflakes began to drift!",
+      "textHi": "चमक! बर्फीली घाटी के पार सुनहरा मौसम लाइटहाउस फिर से चमक उठा और बर्फ़ गिरने से पहले यात्रियों को सुरक्षित घर का रास्ता दिखाने लगा!",
+      "textHinglish": "Chamak! Barfeeli ghaati ke paar sunahra mausam beacon phir se chamak utha aur barf girne se pehle yaatriyon ko surakshit ghar ka rasta dikhaane laga!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Sipping warm cocoa at the cozy mountain ranger hut below, Kabir, Tara, and Sheru smiled proudly at the glowing beacon high above.",
+      "textHi": "नीचे गरमागरम कोको पीते हुए कबीर, तारा और शेरू ने ऊपर चमकते लाइटहाउस को देखकर गर्व भरी मुस्कान बिखेरी।",
+      "textHinglish": "Neeche garmagaram cocoa peete hue Kabir, Tara aur Sheru ne upar chamakte beacon ko dekhkar garv bhari muskaan bikheri."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Who accompanied Kabir and Tara up Whispering Peaks?",
+      "questionHi": "कबीर और तारा के साथ बर्फीली चोटी पर कौन गया था?",
+      "optionsEn": [
+        "Their loyal mountain dog, Sheru",
+        "A green frog",
+        "A camel"
+      ],
+      "optionsHi": [
+        "उनका वफ़ादार कुत्ता शेरू",
+        "एक हरा मेंढक",
+        "एक ऊँट"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why had the solar weather beacon stopped working?",
+      "questionHi": "सोलर मौसम लाइटहाउस काम करना क्यों बंद कर चुका था?",
+      "optionsEn": [
+        "Pine needles and frost covered the panel and a wire was loose",
+        "It ran out of firewood",
+        "A bear ate it"
+      ],
+      "optionsHi": [
+        "पैनल पर पत्तियाँ व पाला जमा था और तार ढीला था",
+        "लकड़ी खत्म हो गई थी",
+        "भालू खा गया था"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did they see glowing inside the mountain cave?",
+      "questionHi": "पहाड़ी गुफा के अंदर उन्हें क्या चमकता दिखा?",
+      "optionsEn": [
+        "Pale-blue alpine crystals",
+        "Golden coins",
+        "Red balloons"
+      ],
+      "optionsHi": [
+        "हल्के नीले पहाड़ी क्रिस्टल",
+        "सोने के सिक्के",
+        "लाल गुब्बारे"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did the team drink at the ranger hut at the end?",
+      "questionHi": "अंत में रेंजर हट में टीम ने क्या पिया?",
+      "optionsEn": [
+        "Warm cocoa",
+        "Iced lemonade",
+        "Mango shake"
+      ],
+      "optionsHi": [
+        "गरमागरम कोको",
+        "ठंडी शिकंजी",
+        "मैंगो शेक"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "fantasy_secret_starlight_library",
+  "category": "Fantasy",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Secret of the Starlight Library",
+  "titleHi": "तारों वाली लाइब्रेरी का रहस्य",
+  "titleHinglish": "Taaron Waali Library ka Rahasya",
+  "moralEn": "Every story has a place where it belongs, and helping others complete their journey makes ours brighter.",
+  "moralHi": "हर कहानी की अपनी एक सही जगह होती है, और दूसरों की मदद करने से हमारी अपनी यात्रा भी रोशन हो जाती है।",
+  "moralHinglish": "Har kahaani ki apni ek sahi jagah hoti hai, aur doosron ki madad karne se hamaari apni yatra bhi roshan ho jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Behind a quiet corner of her grandfather's cozy bookshop, curious Maya noticed a tiny silver keyhole hidden beneath an old velvet curtain.",
+      "textHi": "अपने दादाजी की प्यारी किताबों की दुकान के एक शांत कोने में जिज्ञासु माया को पुराने मखमली परदे के पीछे एक छोटा चाँदी का ताला दिखा।",
+      "textHinglish": "Apne Dadaji ki pyaari kitaabon ki dukaan ke ek shaant kone mein jigyaasu Maya ko puraane makhmali parde ke peeche ek chhota chaandi ka taala dikha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "When she turned the brass key Dadaji had given her for her birthday, the oak door swung open onto a spiral staircase descending into a glowing underground library!",
+      "textHi": "जब उसने दादाजी की दी हुई पीतल की चाबी घुमाई, तो ओक का दरवाज़ा खुला और नीचे चमकती हुई तारों वाली भूमिगत लाइब्रेरी की घुमावदार सीढ़ियाँ दिखीं!",
+      "textHinglish": "Jab usne Dadaji ki di hui peetal ki chaabi ghumaai, toh oak ka darwaaza khula aur neeche chamakti hui taaron waali library ki seedhiyan dikhin!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Floating lanterns drifted beneath a ceiling painted like the midnight sky, while open storybooks hovered gently like friendly birds!",
+      "textHi": "रात के आसमान जैसी छत के नीचे तैरती लालटेनें चमक रही थीं, और खुली हुई कहानियों की किताबें प्यारे पक्षियों की तरह हवा में मँडरा रही थीं!",
+      "textHinglish": "Raat ke aasmaan jaisi chhat ke neeche tairti laaltenein chamak rahi thin, aur khuli hui kahaaniyon ki kitaabein hawa mein mandraa rahi thin!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Suddenly, a tiny paper knight stepped right out of an illustrated storybook, bowing low with a worried sigh. 'Miss! My final chapter page blew away before midnight!'",
+      "textHi": "तभी एक चित्रों वाली किताब से नन्हा कागज़ का शूरवीर बाहर निकला और उदास होकर बोला, 'कृपया मदद करें! आधी रात से पहले मेरी कहानी का आखिरी पन्ना उड़ गया!'",
+      "textHinglish": "Tabhi ek chitron waali kitaab se nanha kagaz ka shoorveer baahar nikla aur udaas hokar bola, 'Kripaya madad karein! Aadhi raat se pehle meri kahaani ka aakhiri panna ud gaya!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Maya promised to help! Together they tiptoed past tall bookshelves of whispering fairy tales and followed a trail of golden ink sparkles.",
+      "textHi": "माया ने मदद का वादा किया! दोनों ऊँची किताबों की अलमारियों के बीच से होते हुए सुनहरी स्याही के चमकते निशानों के पीछे-पीछे चल पड़े।",
+      "textHinglish": "Maya ne madad ka vaada kiya! Dono oonchi kitaabon ki almaariyon ke beech se hote hue sunahri syaahi ke chamakte nishaanon ke peeche-peeche chal pade."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Up near the highest skylight sat a playful paper owl, guarding the missing glowing page inside its origami nest! Maya offered the owl a folded paper star in trade.",
+      "textHi": "सबसे ऊँचे रोशनदान के पास एक नटखट कागज़ का उल्लू अपने घोंसले में वह चमकता पन्ना दबाए बैठा था! माया ने प्यार से उसे बदले में एक चमकता कागज़ का तारा दिया।",
+      "textHinglish": "Sabse oonche roshandaan ke paas ek natkhat kagaz ka ullu apne ghonsle mein woh chamakta panna dabaaye baitha tha! Maya ne pyaar se use badle mein ek chamakta kagaz ka taara diya."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "The owl hooted happily and dropped the page gently into Maya's hands! As she tucked it back into the storybook, golden fireworks of stardust shimmered around the knight.",
+      "textHi": "उल्लू खुशी से बोला और उसने पन्ना माया के हाथों में रख दिया! जैसे ही माया ने पन्ना किताब में लगाया, शूरवीर के चारों ओर सुनहरी रोशनी की फुहार बिखर गई।",
+      "textHinglish": "Ullu khushi se bola aur usne panna Maya ke haathon mein rakh diya! Jaise hi Maya ne panna kitaab mein lagaaya, shoorveer ke chaaron or sunahri roshni bikhar gayi."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "The paper knight waved gratefully from his completed castle, and Maya climbed back upstairs to the bookshop—knowing every story waited safely for its next reader.",
+      "textHi": "कागज़ के शूरवीर ने अपने पूरे हुए महल से धन्यवाद कहा, और माया मुस्कुराती हुई ऊपर दुकान में लौट आई—यह जानकर कि हर कहानी अपने पाठक का इंतज़ार करती है।",
+      "textHinglish": "Kagaz ke shoorveer ne apne poore hue mahal se dhanyavaad kaha, aur Maya muskurati hui upar dukaan mein laut aayi."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Where did Maya find the hidden spiral staircase?",
+      "questionHi": "माया को छिपी हुई घुमावदार सीढ़ियाँ कहाँ मिलीं?",
+      "optionsEn": [
+        "Behind a velvet curtain in her grandfather's bookshop",
+        "Inside a bakery",
+        "Under a garden swing"
+      ],
+      "optionsHi": [
+        "दादाजी की किताबों की दुकान में परदे के पीछे",
+        "बेकरी के अंदर",
+        "बगीचे के झूले के नीचे"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who stepped out of the storybook asking for help?",
+      "questionHi": "किताब से बाहर निकलकर किसने मदद माँगी?",
+      "optionsEn": [
+        "A tiny paper knight",
+        "A giant dragon",
+        "A wooden clock"
+      ],
+      "optionsHi": [
+        "एक नन्हे कागज़ के शूरवीर ने",
+        "एक बड़े ड्रैगन ने",
+        "लकड़ी की घड़ी ने"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Maya trade with the paper owl to get the missing page?",
+      "questionHi": "माया ने खोया पन्ना लेने के लिए कागज़ के उल्लू को क्या दिया?",
+      "optionsEn": [
+        "A folded paper star",
+        "A silver spoon",
+        "A red apple"
+      ],
+      "optionsHi": [
+        "कागज़ का तारा",
+        "चाँदी का चम्मच",
+        "लाल सेब"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What shimmered around the knight when the final page returned?",
+      "questionHi": "आखिरी पन्ना वापस लगते ही शूरवीर के चारों ओर क्या चमका?",
+      "optionsEn": [
+        "Golden stardust",
+        "Raindrops",
+        "Snowflakes"
+      ],
+      "optionsHi": [
+        "सुनहरी तारों की रोशनी",
+        "बारिश की बूँदें",
+        "बर्फ़ के टुकड़े"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

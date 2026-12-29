@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -704,6 +704,86 @@
       "canOpen": false,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/space_tias_starlight_telescope/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/space_tias_starlight_telescope/story.json"
+    },
+    {
+      "id": "fantasy_secret_starlight_library",
+      "titleEn": "The Secret of the Starlight Library",
+      "titleHi": "तारों वाली लाइब्रेरी का रहस्य",
+      "titleHinglish": "Taaron Waali Library ka Rahasya",
+      "category": "Fantasy",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_secret_starlight_library/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/fantasy_secret_starlight_library/story.json"
+    },
+    {
+      "id": "tenali_rama_shadow_horse",
+      "titleEn": "Tenali Rama and the Shadow Horse",
+      "titleHi": "तेनाली रामा और छाया-अश्व",
+      "titleHinglish": "Tenali Rama aur Chhaaya-Ashwa",
+      "category": "Tenali Rama",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/tenali_rama_shadow_horse/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/tenali_rama_shadow_horse/story.json"
+    },
+    {
+      "id": "adventure_whispering_peaks_expedition",
+      "titleEn": "The Expedition to Whispering Peaks",
+      "titleHi": "बर्फीली चोटियों की साहसी यात्रा",
+      "titleHinglish": "Barfeeli Chotiyon ki Saahasi Yatra",
+      "category": "Adventure",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_whispering_peaks_expedition/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/adventure_whispering_peaks_expedition/story.json"
+    },
+    {
+      "id": "invention_meeras_musical_rain_catcher",
+      "titleEn": "Meera’s Musical Rain-Catcher",
+      "titleHi": "मीरा का संगीतमय वर्षा-संग्राहक",
+      "titleHinglish": "Meera ka Sangeetmay Varsha-Sangrahak",
+      "category": "Invention",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/invention_meeras_musical_rain_catcher/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/invention_meeras_musical_rain_catcher/story.json"
+    },
+    {
+      "id": "mystery_clockwork_peacock",
+      "titleEn": "The Mystery of the Clockwork Peacock",
+      "titleHi": "चाबी वाले मोर का रहस्य",
+      "titleHinglish": "Chaabi Waale Mor ka Rahasya",
+      "category": "Mystery",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_clockwork_peacock/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_clockwork_peacock/story.json"
     }
   ]
 }
