@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_jackal_booming_drum",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "canOpen": false,
+  "titleEn": "The Jackal and the Booming Drum",
+  "titleHi": "सियार और गूँजता ढोल",
+  "titleHinglish": "Siyaar aur Goonjta Dhol",
+  "moralEn": "Checking things calmly with courage clears away unnecessary fear.",
+  "moralHi": "साहस और शांति से किसी बात की जाँच करने पर सारा बेवजह का डर दूर हो जाता है।",
+  "moralHinglish": "Saahas aur shaanti se kisi baat ki jaanch karne par saara bewajah ka dar door ho jaata hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "One breezy afternoon, hungry Gomayu the jackal trotted softly through the autumn woods, sniffing for sweet fallen berries and roots.",
+      "textHi": "एक हवा भरी दोपहर भूखा गोमायु सियार पतझड़ के जंगल में मीठे गिरे हुए फल और जड़ें सूँघता हुआ घूम रहा था।",
+      "textHinglish": "Ek hawa bhari dopahar bhookha Gomayu siyaar patjhad ke jangal mein meethe phal dhoondhta hua ghoom raha tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Suddenly—BOOM! BOOM! A deep, thunderous sound echoed right from a nearby thorny thicket! Gomayu froze with his ears flat and his bushy tail tucked tight.",
+      "textHi": "अचानक—धम! धम! पास की काँटेदार झाड़ियों से एक गहरी और गरजती आवाज़ गूँज उठी! गोमायु डर के मारे वहीं ठिठक गया और उसकी पूँछ सिमट गई।",
+      "textHinglish": "Achanak—dham! dham! Paas ki jhaadiyon se ek gehri aawaaz goonj uthi! Gomayu dar ke maare wahin thithak gaya."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Goodness me! What giant invisible beast is roaring in there?' whispered Gomayu, ready to sprint all the way back to his den!",
+      "textHi": "'हे भगवान! वहाँ कौन-सा विशाल अनदेखा जानवर गरज रहा है?' गोमायु बुदबुदाया और अपनी माँद की ओर भागने ही वाला था!",
+      "textHinglish": "'He Bhagwan! Wahan kaun-sa vishaal jaanwar garaj raha hai?' Gomayu bhaagne hi waala tha!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Then he paused and noticed something curious: the booming only happened whenever a strong gust of wind shook the tall trees! 'Wait—real beasts don't roar only when the wind blows!'",
+      "textHi": "तभी वह रुका और उसने ध्यान दिया: वह गरजती आवाज़ सिर्फ़ तब आती थी जब तेज़ हवा पेड़ों को हिलाती थी! 'रुको—कोई असली जानवर सिर्फ़ हवा चलने पर नहीं गरजता!'",
+      "textHinglish": "Tabhi woh ruka aur usne dhyaan diya: woh aawaaz sirf tab aati thi jab tez hawa pedon ko hilaati thi!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Summoning his courage, Gomayu tiptoed carefully closer and parted the leafy branches to peek inside the clearing...",
+      "textHi": "हिम्मत जुटाकर गोमायु दबे पाँव धीरे-धीरे पास गया और पत्तियों की आड़ हटाकर झाड़ी के अंदर झाँका...",
+      "textHinglish": "Himmat jutaakar Gomayu dabe paanv paas gaya aur pattiyon ko hataakar andar jhaanka..."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "HA-HA! Resting under a tree was a giant forgotten brass-and-wood festival drum! Whenever the wind blew, dry low branches tapped *BOOM-BOOM* right against its tight drumhead!",
+      "textHi": "हा-हा! पेड़ के नीचे एक बड़ा भूला हुआ लकड़ी और पीतल का ढोल पड़ा था! हवा चलने पर सूखी डालियाँ बार-बार उस ढोल पर टकराकर 'धम-धम' बजा रही थीं!",
+      "textHinglish": "Ha-ha! Ped ke neeche ek bada bhoola hua dhol pada tha! Hawa chalne par sookhi daaliyan us par takraakar 'dham-dham' bajaa rahi thin!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Even better—tucked neatly beside the drum was an abandoned traveler's picnic basket filled with crusty bread, sweet figs, and honey cakes!",
+      "textHi": "और सबसे मज़ेदार बात—ढोल के पास ही एक यात्री की भूली हुई पिकनिक टोकरी रखी थी, जिसमें ताज़ी रोटियाँ, मीठे अंजीर और शहद वाले केक थे!",
+      "textHinglish": "Aur sabse mazedaar baat—dhol ke paas hi ek picnic tokri rakhi thi, jismein taazi rotiyan, meethe anjeer aur shahad waale cake the!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Gomayu laughed happily at his earlier fright and enjoyed a peaceful feast—glad he had stayed brave enough to find the truth.",
+      "textHi": "गोमायु अपने पहले के डर पर खुद ही हँस पड़ा और उसने आराम से दावत खाई—खुश होकर कि उसने सच जानने का साहस दिखाया।",
+      "textHinglish": "Gomayu apne pehle ke dar par khud hi hans pada aur usne aaraam se daawat khaai."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What scared Gomayu the jackal in the woods?",
+      "questionHi": "जंगल में गोमायु सियार को किस चीज़ ने डरा दिया?",
+      "optionsEn": [
+        "A loud booming sound from the bushes",
+        "A flash of lightning",
+        "A falling coconut"
+      ],
+      "optionsHi": [
+        "झाड़ियों से आती तेज़ गरजती आवाज़ ने",
+        "बिजली चमकने ने",
+        "गिरते नारियल ने"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What clue made Gomayu stop running away?",
+      "questionHi": "किस बात पर ध्यान देकर गोमायु भागने से रुक गया?",
+      "optionsEn": [
+        "The booming happened only when the wind blew",
+        "A parrot told him a joke",
+        "It started raining"
+      ],
+      "optionsHi": [
+        "आवाज़ सिर्फ़ तेज़ हवा चलने पर आती थी",
+        "तोते ने चुटकुला सुनाया",
+        "बारिश होने लगी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What was actually making the booming sound?",
+      "questionHi": "असल में गरजती आवाज़ किससे आ रही थी?",
+      "optionsEn": [
+        "Dry branches tapping an empty forgotten drum",
+        "A sleeping bear",
+        "Two rocks"
+      ],
+      "optionsHi": [
+        "सूखी डालियाँ एक खाली ढोल से टकरा रही थीं",
+        "एक सोया भालू",
+        "दो पत्थर"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Gomayu find beside the drum?",
+      "questionHi": "गोमायु को ढोल के पास क्या मिला?",
+      "optionsEn": [
+        "A picnic basket with bread, figs, and honey cakes",
+        "A silver trumpet",
+        "A pair of slippers"
+      ],
+      "optionsHi": [
+        "रोटियों, अंजीर और शहद वाले केक की टोकरी",
+        "चाँदी की तुरही",
+        "चप्पल की जोड़ी"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

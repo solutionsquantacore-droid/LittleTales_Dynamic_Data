@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -784,6 +784,86 @@
       "canOpen": false,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_clockwork_peacock/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/mystery_clockwork_peacock/story.json"
+    },
+    {
+      "id": "panchatantra_four_friends_hunter",
+      "titleEn": "The Four Friends and the Hunter",
+      "titleHi": "चार मित्र और शिकारी",
+      "titleHinglish": "Chaar Mitra aur Shikaari",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_four_friends_hunter/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_four_friends_hunter/story.json"
+    },
+    {
+      "id": "panchatantra_dove_flock_hunters_net",
+      "titleEn": "The Dove Flock and the Hunter’s Net",
+      "titleHi": "कबूतरों का झुंड और शिकारी का जाल",
+      "titleHinglish": "Kabootaron ka Jhund aur Shikaari ka Jaal",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_dove_flock_hunters_net/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_dove_flock_hunters_net/story.json"
+    },
+    {
+      "id": "panchatantra_jackal_booming_drum",
+      "titleEn": "The Jackal and the Booming Drum",
+      "titleHi": "सियार और गूँजता ढोल",
+      "titleHinglish": "Siyaar aur Goonjta Dhol",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_jackal_booming_drum/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_jackal_booming_drum/story.json"
+    },
+    {
+      "id": "panchatantra_weaver_birds_monkey",
+      "titleEn": "The Weaver-Birds and the Shivering Monkey",
+      "titleHi": "बया चिड़िया और काँपता बंदर",
+      "titleHinglish": "Baya Chidiya aur Kaanpta Bandar",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_weaver_birds_monkey/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_weaver_birds_monkey/story.json"
+    },
+    {
+      "id": "panchatantra_monkey_carpenters_wedge",
+      "titleEn": "The Curious Monkey and the Carpenter’s Wedge",
+      "titleHi": "चंचल बंदर और बढ़ई की कील",
+      "titleHinglish": "Chanchal Bandar aur Badhai ki Keel",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_carpenters_wedge/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_carpenters_wedge/story.json"
     }
   ]
 }

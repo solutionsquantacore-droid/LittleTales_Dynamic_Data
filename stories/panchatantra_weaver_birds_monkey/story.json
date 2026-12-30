@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_weaver_birds_monkey",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Weaver-Birds and the Shivering Monkey",
+  "titleHi": "बया चिड़िया और काँपता बंदर",
+  "titleHinglish": "Baya Chidiya aur Kaanpta Bandar",
+  "moralEn": "Preparing wisely before trouble arrives keeps us safe and comfortable.",
+  "moralHi": "मुसीबत आने से पहले ही समझदारी से तैयारी कर लेने पर हम सुरक्षित और खुश रहते हैं।",
+  "moralHinglish": "Museebat aane se pehle hi samajhdaari se taiyaari kar lene par hum surakshit aur khush rehte hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High on a leafy babul tree before the monsoon, two hardworking little weaver-birds wove golden grass blades into a snug, teardrop-shaped hanging nest.",
+      "textHi": "मॉनसून आने से पहले बबूल की ऊँची डाली पर दो मेहनती बया चिड़ियाँ सुनहरी घास के तिनकों से एक सुंदर और मज़बूत लटकता घोंसला बुन रही थीं।",
+      "textHinglish": "Monsoon aane se pehle babool ki oonchi daali par do mehnati baya chidiyan sunahri ghaas se ek sundar aur mazboot ghonsla bun rahi thin."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Below on a wide branch stretched lazy Makara the monkey, munching wild bananas and chuckling at the busy birds. 'Why work so hard on such a sunny afternoon?'",
+      "textHi": "नीचे एक मोटी डाली पर आलसी मकर बंदर जंगली केले खाते हुए उन पर हँस रहा था। 'इतनी अच्छी धूप में इतनी मेहनत क्यों कर रहे हो?'",
+      "textHinglish": "Neeche ek moti daali par aalsi Makar bandar kele khaate hue un par hans raha tha. 'Itni acchi dhoop mein itni mehnat kyon kar rahe ho?'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Rainy winds will arrive soon, friend!' chirped the weaver-birds kindly. 'You have strong hands—why not weave yourself a cozy leaf-hut too?' Makara only yawned and napped.",
+      "textHi": "'दोस्त, जल्द ही बारिश और तेज़ हवा आने वाली है!' चिड़िया ने प्यार से कहा। 'तुम्हारे पास मज़बूत हाथ हैं—तुम भी अपने लिए पत्तों की झोपड़ी बना लो!' पर बंदर जम्हाई लेकर सो गया।",
+      "textHinglish": "'Dost, jald hi baarish aur tez hawa aane waali hai!' chidiya ne kaha. 'Tum bhi apne liye patton ki jhopdi bana lo!' Par bandar jamhaai lekar so gaya."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Days later, dark thunderclouds rolled across the sky and cold monsoon rain poured down in sheets! Wind howled through the branches.",
+      "textHi": "कुछ दिनों बाद आसमान में काले बादल छा गए और मूसलाधार ठंडी बारिश शुरू हो गई! डालियों के बीच से तेज़ हवा चलने लगी।",
+      "textHinglish": "Kuch dinon baad aasmaan mein kaale baadal chha gaye aur moosladhaar thandi baarish shuru ho gayi!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Inside their woven hanging home, the two weaver-birds stayed completely dry and warm, listening peacefully to the patter of raindrops.",
+      "textHi": "अपने बुने हुए लटकते घर के अंदर दोनों बया चिड़ियाँ बिल्कुल सूखी और गरम थीं, आराम से बारिश की टप-टप सुनते हुए।",
+      "textHinglish": "Apne bune hue ghar ke andar dono baya chidiyan bilkul sookhi aur garam thin, aaraam se baarish ki tap-tap sunte hue."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Meanwhile, poor Makara sat drenched on the bare branch, shivering from ear to tail! 'Brrr! I wish I had listened and built a roof when the sun was shining!'",
+      "textHi": "वहीं बेचारा मकर बंदर खुली डाली पर भीगता हुआ सिर से पूँछ तक काँप रहा था! 'बुर्र! काश मैंने धूप रहते छत बना ली होती!'",
+      "textHinglish": "Wahin bechaara Makar bandar khuli daali par bheegta hua kaanp raha tha! 'Kaash maine dhoop rehte chhat bana li hoti!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Feeling kind, the little weaver-birds tossed down broad waterproof banana leaves from above so Makara could hold them like an umbrella until the shower passed!",
+      "textHi": "दया दिखाते हुए नन्ही बया चिड़ियों ने ऊपर से बड़े केले के पत्ते नीचे गिराए ताकि बंदर बारिश थमने तक उन्हें छतरी की तरह पकड़ सके!",
+      "textHinglish": "Daya dikhate hue nanhi chidiyon ne upar se bade kele ke patte neeche giraaye taaki bandar unhein chhatri ki tarah pakad sake!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "As soon as the sun peeked back out, Makara thanked the wise birds—and began weaving his very own leafy rain-shelter right away!",
+      "textHi": "जैसे ही धूप वापस निकली, मकर ने समझदार चिड़ियों को धन्यवाद दिया—और तुरंत अपने लिए पत्तों की मज़बूत छत बनाने में जुट गया!",
+      "textHinglish": "Jaise hi dhoop waapas nikli, Makar ne chidiyon ko dhanyavaad diya—aur turant apne liye patton ki chhat banaane mein jut gaya!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did the weaver-birds build before the monsoon arrived?",
+      "questionHi": "मॉनसून आने से पहले बया चिड़ियों ने क्या बनाया?",
+      "optionsEn": [
+        "A snug, teardrop-shaped hanging nest",
+        "A wooden raft",
+        "A stone wall"
+      ],
+      "optionsHi": [
+        "एक सुंदर और मज़बूत लटकता घोंसला",
+        "लकड़ी की नाव",
+        "पत्थर की दीवार"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Makara the monkey do when the birds advised him to build a shelter?",
+      "questionHi": "जब चिड़ियों ने बंदर को झोपड़ी बनाने की सलाह दी तो उसने क्या किया?",
+      "optionsEn": [
+        "He yawned and took a nap",
+        "He built two houses",
+        "He flew south"
+      ],
+      "optionsHi": [
+        "वह जम्हाई लेकर सो गया",
+        "उसने दो घर बनाए",
+        "वह दक्षिण उड़ गया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the weaver-birds help Makara during the heavy rain?",
+      "questionHi": "तेज़ बारिश में बया चिड़ियों ने बंदर की मदद कैसे की?",
+      "optionsEn": [
+        "Tossed down broad banana leaves to use as an umbrella",
+        "Gave him woolen socks",
+        "Built a campfire"
+      ],
+      "optionsHi": [
+        "छतरी की तरह इस्तेमाल करने के लिए केले के बड़े पत्ते दिए",
+        "ऊनी मोज़े दिए",
+        "आग जलाई"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Makara do as soon as the sun came back out?",
+      "questionHi": "धूप निकलते ही मकर बंदर ने क्या किया?",
+      "optionsEn": [
+        "Started weaving his own leafy rain-shelter",
+        "Went back to sleep",
+        "Hid the bananas"
+      ],
+      "optionsHi": [
+        "तुरंत अपने लिए पत्तों की छत बनाने लगा",
+        "फिर से सो गया",
+        "केले छिपा दिए"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

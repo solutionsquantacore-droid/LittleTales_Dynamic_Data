@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_four_friends_hunter",
+  "category": "Panchatantra",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Four Friends and the Hunter",
+  "titleHi": "चार मित्र और शिकारी",
+  "titleHinglish": "Chaar Mitra aur Shikaari",
+  "moralEn": "True friendship and teamwork can overcome any danger.",
+  "moralHi": "सच्ची मित्रता और एकता से किसी भी संकट को आसानी से पार किया जा सकता है।",
+  "moralHinglish": "Sacchi mitrata aur ekta se kisi bhi sankat ko aasaani se paar kiya jaa sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a peaceful green forest beside a sparkling stream lived four inseparable friends: Chitranga the swift deer, Laghupatanaka the clever crow, Hiranyaka the tiny mouse, and Mantharaka the wise tortoise.",
+      "textHi": "एक शांत हरे जंगल में एक चमकते झरने के पास चार पक्के दोस्त रहते थे: तेज़ हिरण चित्रंग, चतुर कौआ लघुपतनक, नन्हा चूहा हिरण्यक और बुद्धिमान कछुआ मंथरक।",
+      "textHinglish": "Ek shaant hare jangal mein char pakke dost rehte the: tez hiran Chitrang, chatur kauaa Laghupatanak, nanha chooha Hiranyak aur buddhimaan kachhua Mantharak."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Every evening they gathered under a shady banyan tree to share berries, forest stories, and happy laughter.",
+      "textHi": "हर शाम चारों एक छायादार बरगद के पेड़ के नीचे मिलकर मीठे फल खाते और जंगल की मज़ेदार बातें करते थे।",
+      "textHinglish": "Har shaam chaaron ek chhaayaadaar bargad ke ped ke neeche milkar meethe phal khaate aur jangal ki mazedaar baatein karte the."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "One afternoon, Chitranga the deer did not return at sunset! Worried, the crow flew high over the treetops and gasped—the deer was trapped in a hunter's strong rope net near the meadow!",
+      "textHi": "एक शाम हिरण समय पर नहीं लौटा! चिंतित होकर कौआ ऊँचे पेड़ों के ऊपर उड़ा और देखा—हिरण मैदान के पास एक शिकारी के मज़बूत जाल में फँसा हुआ था!",
+      "textHinglish": "Ek shaam hiran samay par nahin lauta! Chintit hokar kauaa oonche pedon ke upar uda aur dekha—hiran shikaari ke mazboot jaal mein phansa hua tha!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Quickly, the crow swooped back, scooped Hiranyaka the little mouse gently onto his back, and flew straight to the meadow! Snip-snap went the mouse's sharp teeth, freeing the deer in moments!",
+      "textHi": "फौरन कौआ वापस आया, उसने नन्हे चूहे को अपनी पीठ पर बैठाया और उड़कर हिरण के पास पहुँचा! चूहे ने अपने तेज़ दाँतों से रस्सियाँ काटकर हिरण को आज़ाद कर दिया!",
+      "textHinglish": "Fauran kauaa waapas aaya, usne nanhe choohe ko apni peeth par baithaya aur udkar hiran ke paas pahuncha! Choohe ne rasiyan kaatkar hiran ko aazaad kar diya!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Just then, slow-walking Mantharaka the tortoise arrived to check on his friend—right as the angry hunter marched back and spotted the empty net! He grabbed the tortoise in a woven sack instead!",
+      "textHi": "तभी धीरे-धीरे चलने वाला कछुआ दोस्त का हाल पूछने वहाँ आ पहुँचा—और गुस्साए शिकारी ने खाली जाल देखकर कछुए को ही थैले में बंद कर लिया!",
+      "textHinglish": "Tabhi dheere-dheere chalne waala kachhua wahan aa pahuncha—aur shikaari ne khaali jaal dekhkar kachhue ko hi thaile mein band kar liya!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "'Don't worry!' whispered the deer, thinking fast. Chitranga lay down by the path pretending to be fast asleep while the crow perched nearby pretending to guard him, drawing the greedy hunter away from his sack!",
+      "textHi": "'चिंता मत करो!' हिरण ने तुरंत तरकीब सोची। वह रास्ते के किनारे सोते हुए होने का नाटक करने लगा और कौआ पास बैठ गया, जिससे लालची शिकारी थैला रखकर हिरण की ओर दौड़ा!",
+      "textHinglish": "'Chinta mat karo!' hiran ne tarkeeb sochi. Weh raaste ke kinaare sote hue hone ka naatak karne laga, jisse shikaari thaila rakhkar uski or dauda!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "While the hunter chased the decoy, Hiranyaka the mouse dashed out from the grass, nibbled open the woven sack, and helped Mantharaka slip safely into the river reeds!",
+      "textHi": "जैसे ही शिकारी आगे बढ़ा, नन्हा चूहा घास से निकलकर दौड़ा, उसने थैला कुतरकर खोला और कछुआ सुरक्षित नदी के पानी में सरक गया!",
+      "textHinglish": "Jaise hi shikaari aage badha, nanha chooha dauda, usne thaila kutarkar khola aur kachhua surakshit nadi ke paani mein sarak gaya!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Bound away leaped the clever deer, high soared the crow, and all four true friends reunited safely beneath their beloved banyan tree.",
+      "textHi": "हिरण छलांग लगाकर भाग निकला, कौआ आसमान में उड़ चला, और चारों सच्चे दोस्त फिर से अपने प्यारे बरगद के नीचे सुरक्षित आ मिले।",
+      "textHinglish": "Hiran chhalaang lagaakar bhaag nikla, kauaa ud chala, aur chaaron sacche dost phir se apne pyaare bargad ke neeche surakshit aa mile."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Who were the four inseparable friends in the forest?",
+      "questionHi": "जंगल में चार पक्के दोस्त कौन-कौन थे?",
+      "optionsEn": [
+        "A deer, a crow, a mouse, and a tortoise",
+        "A lion, a tiger, a bear, and a fox",
+        "Two parrots and two ducks"
+      ],
+      "optionsHi": [
+        "हिरण, कौआ, चूहा और कछुआ",
+        "शेर, बाघ, भालू और लोमड़ी",
+        "दो तोते और दो बत्तखें"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Hiranyaka the mouse reach the trapped deer quickly?",
+      "questionHi": "चूहा फँसे हुए हिरण के पास जल्दी कैसे पहुँचा?",
+      "optionsEn": [
+        "The crow carried him on his back",
+        "He rode a bicycle",
+        "He swam across the ocean"
+      ],
+      "optionsHi": [
+        "कौआ उसे अपनी पीठ पर बैठाकर उड़ गया",
+        "वह साइकिल चलाकर गया",
+        "वह तैरकर गया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the deer distract the hunter from the sack?",
+      "questionHi": "हिरण ने शिकारी का ध्यान थैले से कैसे हटाया?",
+      "optionsEn": [
+        "By pretending to be asleep along the path",
+        "By ringing a temple bell",
+        "By throwing coconuts"
+      ],
+      "optionsHi": [
+        "रास्ते के किनारे सोने का नाटक करके",
+        "घंटी बजाकर",
+        "नारियल फेंककर"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Where did the four friends reunite safely at the end?",
+      "questionHi": "अंत में चारों दोस्त सुरक्षित कहाँ मिले?",
+      "optionsEn": [
+        "Beneath their beloved banyan tree",
+        "Inside a dark cave",
+        "On a snowy peak"
+      ],
+      "optionsHi": [
+        "अपने प्यारे बरगद के पेड़ के नीचे",
+        "एक गुफा में",
+        "बर्फीली चोटी पर"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

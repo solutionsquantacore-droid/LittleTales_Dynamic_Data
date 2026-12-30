@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_dove_flock_hunters_net",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Dove Flock and the Hunter’s Net",
+  "titleHi": "कबूतरों का झुंड और शिकारी का जाल",
+  "titleHinglish": "Kabootaron ka Jhund aur Shikaari ka Jaal",
+  "moralEn": "Unity is strength—when we work together, we can lift the heaviest burdens.",
+  "moralHi": "एकता में ही सबसे बड़ी शक्ति है—जब सब मिलकर काम करते हैं तो हर मुश्किल आसान हो जाती है।",
+  "moralHinglish": "Ekta mein hi sabse badi shakti hai—jab sab milkar kaam karte hain toh har mushkil aasaan ho jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High above a lush forest glade flew King Chitragriva and his flock of snowy-winged doves, searching gracefully for morning seeds.",
+      "textHi": "हरे-भरे जंगल के ऊपर राजा चित्रग्रीव और उनके सफ़ेद पंखों वाले कबूतरों का झुंड सुबह के दाने ढूँढते हुए उड़ रहा था।",
+      "textHinglish": "Hare-bhare jangal ke upar Raja Chitragriva aur unke safed pankhon waale kabootaron ka jhund subah ke daane dhoondhte hue ud raha tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Below an old banyan tree, the doves spotted mounds of golden rice grains scattered across the grass! Hungry and delighted, down they fluttered—except wise Chitragriva, who hesitated.",
+      "textHi": "एक पुराने बरगद के नीचे कबूतरों को घास पर बिखरे सुनहरे चावल के दाने दिखे! भूखे होने के कारण वे नीचे उतर आए—बस बुद्धिमान चित्रग्रीव थोड़ा संदेह में रुके।",
+      "textHinglish": "Ek puraane bargad ke neeche kabootaron ko bikhre sunahre chaawal ke daane dikhe! Bhookhe hone ke kaaran weh neeche utar aaye—bas Chitragriva thoda sandeh mein ruke."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "SWISH! No sooner had the flock begun pecking than a wide rope net snapped shut over every single dove! A hunter hiding behind a bush stepped out grinning.",
+      "textHi": "सर्र! दाने चुगते ही एक बड़ा रस्सी का जाल झट से पूरे झुंड पर गिर पड़ा! झाड़ी के पीछे छिपा शिकारी खुश होकर बाहर निकला।",
+      "textHinglish": "Sarr! Daane chugte hi ek bada rassi ka jaal jhat se poore jhund par gir pada! Jhaadi ke peeche chhipa shikaari khush hokar baahar nikla."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "The doves panicked, fluttering wildly left and right—yet pulling against each other only tangled the net tighter!",
+      "textHi": "सारे कबूतर घबराकर इधर-उधर पंख फड़फड़ाने लगे—पर अलग-अलग दिशा में खींचने से जाल और ज़्यादा कसता गया!",
+      "textHinglish": "Saare kabootar ghabraakar idhar-udhar pankh phadphadaane lage—par alag-alag disha mein kheenchne se jaal aur kas gaya!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "'Stop and listen!' called wise Chitragriva calmly. 'No single bird can lift this net, yet ALL of us together can! On my count of three, flap upward as one!'",
+      "textHi": "'रुकिए और मेरी बात सुनिए!' चित्रग्रीव ने शांत आवाज़ में कहा। 'अकेला कोई यह जाल नहीं उठा सकता, पर हम सब एक साथ उठा सकते हैं! तीन गिनने पर एक साथ ऊपर उड़ें!'",
+      "textHinglish": "'Rukiye aur meri baat suniye!' Chitragriva ne shaant aawaaz mein kaha. 'Akela koi yeh jaal nahin utha sakta, par hum sab ek saath utha sakte hain!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "'One... two... THREE!' Upward beat a hundred wings in perfect unison—lifting the entire heavy net right into the sky while the astonished hunter stared up open-mouthed!",
+      "textHi": "'एक... दो... तीन!' सौ पंख एक ही ताल में ऊपर फड़फड़ाए—और पूरा का पूरा भारी जाल हवा में उड़ चला, जबकि हैरान शिकारी मुँह खोले ऊपर देखता रह गया!",
+      "textHinglish": "'Ek... do... teen!' Sau pankh ek hi taal mein upar phadphadaaye—aur poora bhaari jaal hawa mein ud chala!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Chitragriva guided the flying net straight to a sunny hillside burrow where his loyal friend Hiranyaka the mouse lived. Out popped the mouse and swiftly nibbled every knot apart!",
+      "textHi": "चित्रग्रीव जाल को सीधे एक धूप भरी पहाड़ी पर अपने दोस्त चूहे हिरण्यक के बिल के पास ले गए। चूहे ने बाहर आकर फटाफट जाल की सारी गाँठें कुतर डालीं!",
+      "textHinglish": "Chitragriva jaal ko seedhe apne dost choohe Hiranyak ke bil ke paas le gaye. Choohe ne phataaphat jaal ki saari gaanthein kutar daalin!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Free at last, the snowy doves thanked Hiranyaka and soared joyfully into the golden sky—knowing forever that unity makes even the smallest friends mighty.",
+      "textHi": "आखिरकार आज़ाद होकर सफ़ेद कबूतरों ने चूहे को धन्यवाद दिया और सुनहरे आसमान में खुशी से उड़ चले—यह सीखकर कि एकता ही सबसे बड़ी ताकत है।",
+      "textHinglish": "Aakhirkaar aazaad hokar safed kabootaron ne choohe ko dhanyavaad diya aur sunahre aasmaan mein khushi se ud chale."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What drew the dove flock down beneath the banyan tree?",
+      "questionHi": "बरगद के पेड़ के नीचे कबूतरों को किस चीज़ ने आकर्षित किया?",
+      "optionsEn": [
+        "Scattered golden rice grains",
+        "A pile of shiny stones",
+        "A flowing waterfall"
+      ],
+      "optionsHi": [
+        "बिखरे हुए सुनहरे चावल के दाने",
+        "चमकते पत्थरों का ढेर",
+        "बहता झरना"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why couldn't the doves escape at first?",
+      "questionHi": "शुरू में कबूतर जाल से क्यों नहीं निकल पा रहे थे?",
+      "optionsEn": [
+        "They panicked and pulled in different directions",
+        "Their wings were wet",
+        "They were too sleepy"
+      ],
+      "optionsHi": [
+        "वे घबराकर अलग-अलग दिशा में उड़ रहे थे",
+        "उनके पंख गीले थे",
+        "उन्हें नींद आ रही थी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did they lift the heavy net into the sky?",
+      "questionHi": "उन्होंने भारी जाल को आसमान में कैसे उठाया?",
+      "optionsEn": [
+        "Every dove flapped upward together as one",
+        "An eagle pulled it",
+        "The wind blew it away"
+      ],
+      "optionsHi": [
+        "सभी कबूतरों ने एक साथ मिलकर ऊपर उड़ान भरी",
+        "एक चील ने खींचा",
+        "हवा ने उड़ाया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who nibbled the net's knots apart to free the doves?",
+      "questionHi": "कबूतरों को आज़ाद करने के लिए जाल की गाँठें किसने काटीं?",
+      "optionsEn": [
+        "Hiranyaka the mouse",
+        "A friendly squirrel",
+        "A baby parrot"
+      ],
+      "optionsHi": [
+        "हिरण्यक चूहे ने",
+        "एक गिलहरी ने",
+        "एक नन्हे तोते ने"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

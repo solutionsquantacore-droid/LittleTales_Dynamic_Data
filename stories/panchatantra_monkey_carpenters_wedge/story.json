@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_monkey_carpenters_wedge",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "canOpen": false,
+  "titleEn": "The Curious Monkey and the Carpenter’s Wedge",
+  "titleHi": "चंचल बंदर और बढ़ई की कील",
+  "titleHinglish": "Chanchal Bandar aur Badhai ki Keel",
+  "moralEn": "Never meddle with unfamiliar tools or tasks that aren't yours to touch.",
+  "moralHi": "बिना सोचे-समझे अनजान औज़ारों और दूसरों के काम में दखल नहीं देना चाहिए।",
+  "moralHinglish": "Bina soche-samjhe anjaan auzaaron aur doosron ke kaam mein dakhal nahin dena chahiye.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "At the edge of a sunny village stood a busy carpenter's workshop, where skilled Govind was sawing a massive teak log resting across wooden trestles.",
+      "textHi": "एक धूप भरे गाँव के किनारे बढ़ई गोविंद की कार्यशाला थी, जहाँ वह लकड़ी के स्टैंड पर रखे एक बड़े सागौन के लट्ठे को आरी से चीर रहा था।",
+      "textHinglish": "Ek dhoop bhare gaanv ke kinaare badhai Govind ki kaaryashaala thi, jahan woh saagaun ke bade latthe ko aari se cheer raha tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "To keep the split log from pinching his saw blade shut, Govind hammered a sturdy triangular wooden wedge neatly into the gap.",
+      "textHi": "ताकि आरी बीच में फँस न जाए, गोविंद ने लट्ठे की दरार में एक मज़बूत तिकोनी लकड़ी की कील यानी खूँटी ठोंक दी।",
+      "textHinglish": "Taaki aari beech mein phans na jaaye, Govind ne latthe ki daraar mein ek mazboot tikoni lakdi ki keel thonk di."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Up in a nearby mango tree sat mischievous Chotu Monkey, watching every move with bright curious eyes!",
+      "textHi": "पास के आम के पेड़ पर बैठा नटखट छोटू बंदर अपनी चमकती जिज्ञासु आँखों से यह सब बड़े ध्यान से देख रहा था!",
+      "textHinglish": "Paas ke aam ke ped par baitha natkhat Chhotu bandar apni chamakti aankhon se yeh sab dhyaan se dekh raha tha!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "When the lunch bell rang, Govind spotted Chotu peeking and called kindly, 'Little monkey, please don't touch my saw or that wooden wedge while I eat!'",
+      "textHi": "जब दोपहर के खाने की घंटी बजी, गोविंद ने छोटू को झाँकते देखा और प्यार से कहा, 'नन्हे बंदर, मेरे खाने तक मेरी आरी या इस खूँटी को बिल्कुल मत छूना!'",
+      "textHinglish": "Jab dopahar ke khaane ki ghanti baji, Govind ne Chhotu ko dekhkar kaha, 'Nanhe bandar, meri aari ya is khoonti ko bilkul mat chhoona!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "As soon as Govind walked inside, down hopped Chotu right onto the giant log! 'Why shouldn't I touch this funny wooden peg?' he giggled, grabbing the wedge with both paws.",
+      "textHi": "गोविंद के अंदर जाते ही छोटू उछलकर बड़े लट्ठे पर आ बैठा! 'इस मज़ेदार लकड़ी की खूँटी को छूने से क्या होगा?' वह हँसकर दोनों हाथों से कील पकड़ने लगा।",
+      "textHinglish": "Govind ke andar jaate hi Chhotu uchhalkar latthe par aa baitha! 'Is khoonti ko chhoone se kya hoga?' woh hanskar keel pakadne laga."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Chotu tugged left, tugged right—POP! Out slid the wooden wedge! SNAP went the heavy teak log shut—pinching the tip of Chotu's long tail right inside the crack!",
+      "textHi": "छोटू ने दाएँ खींचा, बाएँ खींचा—खटाक! कील बाहर निकल आई! और धड़ाम से भारी लट्ठे की दरार बंद हो गई—जिसमें छोटू की लंबी पूँछ का सिरा फँस गया!",
+      "textHinglish": "Chhotu ne daayein kheencha, baayein kheencha—khataak! Keel baahar nikal aayi! Aur bhaari latthe ki daraar band ho gayi—jismein Chhotu ki poonchh phans gayi!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "'Ooh-ooh! Help!' squeaked Chotu, blushing in embarrassment. Hearing the fuss, kind Govind hurried out, tapped the wedge back in, and gently freed Chotu's tail!",
+      "textHi": "'ऊँ-ऊँ! बचाओ!' छोटू शर्म से लाल होकर चिल्लाया। शोर सुनकर दयालु गोविंद तुरंत बाहर आए, कील वापस ठोंकी और छोटू की पूँछ सुरक्षित बाहर निकाली!",
+      "textHinglish": "'Oon-oon! Bachaao!' Chhotu sharm se chillaaya. Shor sunkar dayalu Govind baahar aaye, keel waapas thonki aur Chhotu ki poonchh surakshit nikaali!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Chotu rubbed his tail sheepishly, bowed a grateful thank-you to Govind, and promised never again to meddle with tools he didn't understand.",
+      "textHi": "छोटू ने झेंपते हुए अपनी पूँछ सहलाई, गोविंद को झुककर धन्यवाद कहा, और वादा किया कि अब कभी बिना समझे किसी के औज़ार नहीं छेड़ेगा।",
+      "textHinglish": "Chhotu ne jhempte hue apni poonchh sehlaai, Govind ko dhanyavaad kaha, aur vaada kiya ki ab kabhi anjaan auzaar nahin chhedega."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did Govind put a wooden wedge into the split teak log?",
+      "questionHi": "गोविंद ने सागौन के लट्ठे की दरार में लकड़ी की कील क्यों लगाई थी?",
+      "optionsEn": [
+        "To keep the log from pinching his saw shut",
+        "To decorate the log",
+        "To hang a lantern"
+      ],
+      "optionsHi": [
+        "ताकि लट्ठा बंद होकर आरी को न दबाए",
+        "लट्ठा सजाने के लिए",
+        "लालटेन लटकाने के लिए"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Govind warn Chotu Monkey before going to lunch?",
+      "questionHi": "खाना खाने जाने से पहले गोविंद ने छोटू बंदर को क्या चेतावनी दी?",
+      "optionsEn": [
+        "Not to touch his saw or wooden wedge",
+        "Not to eat the mangoes",
+        "To sweep the floor"
+      ],
+      "optionsHi": [
+        "कि मेरी आरी या लकड़ी की कील मत छूना",
+        "कि आम मत खाना",
+        "कि झाड़ू लगाना"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened when Chotu pulled out the wedge?",
+      "questionHi": "जब छोटू ने कील बाहर खींची तो क्या हुआ?",
+      "optionsEn": [
+        "The log snapped shut and pinched his tail",
+        "Golden coins fell out",
+        "The log turned into a boat"
+      ],
+      "optionsHi": [
+        "लट्ठा बंद हो गया और उसकी पूँछ फँस गई",
+        "सोने के सिक्के गिरे",
+        "लट्ठा नाव बन गया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Chotu get free?",
+      "questionHi": "छोटू की पूँछ कैसे छूटी?",
+      "optionsEn": [
+        "Kind Govind tapped the wedge back in and freed him",
+        "A rainstorm washed the log away",
+        "He chewed through the log"
+      ],
+      "optionsHi": [
+        "दयालु गोविंद ने कील वापस ठोंककर उसे छुड़ाया",
+        "बारिश ने लट्ठा बहा दिया",
+        "उसने लट्ठा चबा लिया"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
