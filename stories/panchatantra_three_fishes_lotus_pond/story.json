@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_three_fishes_lotus_pond",
+  "category": "Panchatantra",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Three Fishes of Lotus Pond",
+  "titleHi": "कमल तालाब की तीन मछलियाँ",
+  "titleHinglish": "Kamal Talaab ki Teen Machhliyan",
+  "moralEn": "Planning ahead and thinking fast keep us safe in sudden trouble.",
+  "moralHi": "आगे की सोच और तेज़ बुद्धि हमें अचानक आई मुसीबत से बचा लेती है।",
+  "moralHinglish": "Aage ki soch aur tez buddhi humein achanak aayi museebat se bacha leti hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In crystal-clear Lotus Pond lived three silver fish friends with very different habits: Forethought, Quick-Wit, and Wait-and-See.",
+      "textHi": "साफ़-सुथरे कमल तालाब में तीन चाँदी जैसी मछलियाँ रहती थीं, जिनकी आदतें बिल्कुल अलग थीं: दूरदर्शी, हाज़िरजवाब और कल-पर-टालो।",
+      "textHinglish": "Saaf kamal talaab mein teen chaandi jaisi machhliyan rehti thin: Doordarshi, Haazirjawaab aur Kal-par-Taalo."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One evening, two village fishermen walked past the bank with wide nets. 'Look how many fish are here!' said one. 'Let's come back at dawn tomorrow and cast our nets!'",
+      "textHi": "एक शाम दो मछुआरे बड़े जाल लेकर किनारे से गुज़रे। 'देखो यहाँ कितनी मछलियाँ हैं!' एक ने कहा। 'कल सुबह होते ही यहाँ जाल डालेंगे!'",
+      "textHinglish": "Ek shaam do machhuaare bade jaal lekar kinaare se guzre. 'Dekho yahan kitni machhliyan hain! Kal subah hote hi jaal daalenge!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Forethought heard every word! 'Friends, we must swim through the narrow stream to Big Blue Lake tonight!' he urged. Quick-Wit nodded, 'I'll think of something if they come,' while Wait-and-See yawned, 'Maybe they'll forget!'",
+      "textHi": "दूरदर्शी ने सब सुन लिया! 'दोस्तो, हमें आज रात ही छोटी नहर से बड़े नीले तालाब में चले जाना चाहिए!' पर कल-पर-टालो जम्हाई लेकर बोला, 'शायद वे भूल जाएं!'",
+      "textHinglish": "Doordarshi ne sab sun liya! 'Dosto, humein aaj raat hi bade neele talaab mein chale jaana chahiye!' Par Kal-par-Taalo bola, 'Shaayad weh bhool jaayein!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "So Forethought didn't wait—he swam briskly through the moonlit stream into safe, deep Big Blue Lake before sunrise.",
+      "textHi": "इसलिए दूरदर्शी ने इंतज़ार नहीं किया—वह चाँदनी रात में ही छोटी धारा पार कर सुरक्षित बड़े नीले तालाब में पहुँच गया।",
+      "textHinglish": "Isliye Doordarshi ne intezaar nahin kiya—woh chaandni raat mein hi surakshit bade neele talaab mein pahunch gaya."
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Sure enough, at golden dawn the fishermen returned and cast their wide net across Lotus Pond—SCOOP! Both Quick-Wit and Wait-and-See were caught inside!",
+      "textHi": "सुबह होते ही मछुआरे सचमुच लौट आए और उन्होंने पूरे तालाब में बड़ा जाल फैला दिया—छपाक! हाज़िरजवाब और कल-पर-टालो दोनों जाल में फँस गए!",
+      "textHinglish": "Subah hote hi machhuaare laut aaye aur jaal phaila diya—chhapaak! Haazirjawaab aur Kal-par-Taalo dono jaal mein phans gaye!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Quick-Wit didn't panic! He floated upside down as stiff as a wooden stick. 'Oh, this one is already stale!' muttered the fisherman, tossing him onto the wet grassy bank near the stream.",
+      "textHi": "हाज़िरजवाब घबराया नहीं! वह लकड़ी की तरह बिल्कुल शांत होकर उल्टा तैरने लगा। 'अरे, यह तो पहले से बेजान है!' कहकर मछुआरे ने उसे धारा के पास गीली घास पर फेंक दिया।",
+      "textHinglish": "Haazirjawaab ghabraaya nahin! Weh bilkul shaant hokar ulta tairne laga. Machhuaare ne use dhaara ke paas geeli ghaas par phenk diya."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "FLIP-FLOP! The moment the fisherman turned around, Quick-Wit bounced swiftly into the stream and swam straight to join Forethought!",
+      "textHi": "फुदक-फुदक! मछुआरे के मुड़ते ही हाज़िरजवाब तेज़ी से उछलकर धारा में कूदा और तैरकर दूरदर्शी के पास जा पहुँचा!",
+      "textHinglish": "Phudak-phudak! Machhuaare ke mudte hi Haazirjawaab dhaara mein kooda aur tairkar Doordarshi ke paas ja pahuncha!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Meanwhile, Wait-and-See had to wiggle frantically out through a tiny tear in the net at the very last second—promising his friends he would never delay again!",
+      "textHi": "वहीं कल-पर-टालो आखिरी पल में जाल के एक छोटे छेद से मुश्किल से बचकर निकला—और दोस्तों से वादा किया कि अब कभी समय पर काम टालना नहीं!",
+      "textHinglish": "Wahin Kal-par-Taalo aakhiri pal mein jaal ke chhote chhed se mushkil se bachkar nikla—aur waada kiya ki ab kabhi kaam nahin taalega!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Forethought do as soon as he heard the fishermen's plan?",
+      "questionHi": "मछुआरों की बात सुनते ही दूरदर्शी ने क्या किया?",
+      "optionsEn": [
+        "Swam to Big Blue Lake that very night",
+        "Hid under a lotus leaf",
+        "Waited until noon"
+      ],
+      "optionsHi": [
+        "उसी रात तैरकर बड़े नीले तालाब में चला गया",
+        "कमल के पत्ते के नीचे छिप गया",
+        "दोपहर तक इंतज़ार किया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What clever trick did Quick-Wit use to escape the net?",
+      "questionHi": "जाल से बचने के लिए हाज़िरजवाब ने क्या चालाकी की?",
+      "optionsEn": [
+        "He floated stiff and still so the fisherman tossed him aside",
+        "He chewed the rope",
+        "He splashed water in their eyes"
+      ],
+      "optionsHi": [
+        "वह शांत होकर उल्टा तैरने लगा जिससे मछुआरे ने उसे किनारे फेंक दिया",
+        "उसने रस्सी काटी",
+        "उसने पानी उछाला"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why did Wait-and-See get caught in the net?",
+      "questionHi": "कल-पर-टालो जाल में क्यों फँसा?",
+      "optionsEn": [
+        "He kept delaying and hoped the fishermen would forget",
+        "He was lost",
+        "He wanted to see the net"
+      ],
+      "optionsHi": [
+        "वह टालता रहा कि शायद मछुआरे भूल जाएं",
+        "वह रास्ता भटक गया",
+        "वह जाल देखना चाहता था"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Wait-and-See promise at the end?",
+      "questionHi": "अंत में कल-पर-टालो ने क्या वादा किया?",
+      "optionsEn": [
+        "Never to delay acting in time again",
+        "To live on dry land",
+        "To catch fishermen"
+      ],
+      "optionsHi": [
+        "कि अब कभी समय पर काम नहीं टालेगा",
+        "कि ज़मीन पर रहेगा",
+        "कि मछुआरों को पकड़ेगा"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

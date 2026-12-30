@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_owl_wanted_to_be_king",
+  "category": "Panchatantra",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Owl Who Wanted to Be King",
+  "titleHi": "उल्लू जो राजा बनना चाहता था",
+  "titleHinglish": "Ullu jo Raja Banna Chahta Tha",
+  "moralEn": "Never judge someone by looks alone; true leaders are wise in every situation.",
+  "moralHi": "सिर्फ़ बाहरी दिखावे से किसी को नहीं परखना चाहिए; सच्चा नेता हर परिस्थिति में समझदार होता है।",
+  "moralHinglish": "Sirf baahari dikhaawe se kisi ko nahin parakhna chahiye; saccha neta har paristhiti mein samajhdaar hota hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High in the Great Banyan Grove, birds of every feather—peacocks, parrots, cranes, and sparrows—gathered in a grand sunlit council to elect a new Bird King!",
+      "textHi": "विशाल बरगद वन में हर तरह के पक्षी—मोर, तोते, सारस और गौरैया—नए पक्षी-राजा को चुनने के लिए एक भव्य सभा में इकट्ठा हुए!",
+      "textHinglish": "Vishaal bargad van mein har tarah ke pakshi—mor, tote, saaras aur gauraiya—naya pakshi-raja chunne ke liye sabha mein ikattha hue!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "'Who looks the most dignified and serious?' asked the crane. Everyone looked up at Ullu the big brown owl, sitting still as a statue with huge round eyes!",
+      "textHi": "'सबसे गंभीर और शांत कौन दिखता है?' सारस ने पूछा। सबने ऊपर देखा—बड़ा भूरा उल्लू बड़ी-बड़ी गोल आँखों के साथ मूर्ति की तरह शांत बैठा था!",
+      "textHinglish": "'Sabse gambheer aur shaant kaun dikhta hai?' saaras ne poochha. Sabne upar dekha—bada bhoora ullu moorti ki tarah shaant baitha tha!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Impressed by his solemn face, the birds cheered! They wove a royal lotus-petal crown and prepared a golden wooden throne for Ullu's coronation.",
+      "textHi": "उसके गंभीर चेहरे से प्रभावित होकर सारे पक्षी खुश हो गए! उन्होंने कमल की पंखुड़ियों का मुकुट बनाया और उल्लू के राज्याभिषेक के लिए सुनहरा सिंहासन सजाया।",
+      "textHinglish": "Uske gambheer chehre se prabhavit hokar saare pakshi khush ho gaye! Unhone kamal ka mukut aur sunahra sinhaasan sajaya."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Just before the crown touched his head, a thoughtful black crow flew forward. 'Friends, pause a moment! How will a king who cannot see in bright daylight protect us during the day?'",
+      "textHi": "मुकुट पहनाने से ठीक पहले एक समझदार काला कौआ आगे आया। 'मित्रो, ज़रा सोचो! जो राजा दिन की तेज़ धूप में देख ही नहीं सकता, वह दिन में हमारी रक्षा कैसे करेगा?'",
+      "textHinglish": "Mukut pehnaane se theek pehle ek samajhdaar kaala kauaa aage aaya. 'Mitro, zara socho! Jo raja din ki dhoop mein dekh hi nahin sakta, woh hamaari raksha kaise karega?'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "'Look at him in the noon sun right now!' pointed the crow. As a bright sunbeam fell on Ullu's face, the owl squinted, frowned grumpily, and stumbled sideways off the throne!",
+      "textHi": "'अभी दोपहर की धूप में उसे देखो!' कौए ने कहा। जैसे ही तेज़ धूप उल्लू के चेहरे पर पड़ी, वह आँखें सिकोड़कर चिड़चिड़ा हो गया और सिंहासन से लड़खड़ा गया!",
+      "textHinglish": "'Abhi dopahar ki dhoop mein use dekho!' kaue ne kaha. Jaise hi tez dhoop ullu par padi, woh aankhein sikodkar ladkhada gaya!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "'Hmph! Too bright! Turn off that sun!' snapped Ullu crossly, flapping into the shady leaves! All the birds gasped in surprise.",
+      "textHi": "'हूँह! बहुत तेज़ रोशनी है! इस सूरज को बंद करो!' उल्लू गुस्से से झल्लाकर छायादार पत्तियों में जा छिपा! सारे पक्षी दंग रह गए।",
+      "textHinglish": "'Hoonh! Bahut tez roshni hai! Is suraj ko band karo!' ullu gusse se chhaayaadaar pattiyon mein chhip gaya! Saare pakshi dang reh gaye."
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "'Thank goodness you spoke up!' chirped the parrots and sparrows to the wise crow. 'Quiet looks don't make a wise ruler!'",
+      "textHi": "'अच्छा हुआ तुमने समय पर बता दिया!' तोतों और गौरैयों ने समझदार कौए से कहा। 'सिर्फ़ गंभीर दिखने से कोई अच्छा राजा नहीं बन जाता!'",
+      "textHinglish": "'Accha hua tumne samay par bata diya!' toton aur gauraiyon ne kaue se kaha. 'Sirf gambheer dikhne se koi accha raja nahin ban jaata!'"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Instead of rushing, the birds held a fair test of kindness and wisdom—and chose a gentle golden swan who cared for every bird night and day.",
+      "textHi": "जल्दबाज़ी करने के बजाय पक्षियों ने दया और बुद्धि की सही परीक्षा ली—और एक शांत सुनहरे हंस को चुना जो दिन-रात सबकी देखभाल करता था।",
+      "textHinglish": "Jaldbaazi ke bajaay pakshiyon ne daya aur buddhi ki pariksha li—aur ek sunahre hans ko chuna jo din-raat sabki dekhbhaal karta tha."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Why did the birds first want to make Ullu the owl their king?",
+      "questionHi": "शुरू में पक्षी उल्लू को राजा क्यों बनाना चाहते थे?",
+      "optionsEn": [
+        "He looked very solemn and dignified",
+        "He sang the sweetest songs",
+        "He could swim underwater"
+      ],
+      "optionsHi": [
+        "वह बहुत गंभीर और शांत दिखता था",
+        "वह सबसे मीठा गाता था",
+        "वह पानी में तैर सकता था"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who asked the birds to pause and think before crowning Ullu?",
+      "questionHi": "राज्याभिषेक से पहले पक्षियों को सोचने के लिए किसने कहा?",
+      "optionsEn": [
+        "A thoughtful black crow",
+        "A green frog",
+        "A sleepy tortoise"
+      ],
+      "optionsHi": [
+        "एक समझदार काले कौए ने",
+        "हरे मेंढक ने",
+        "कछुए ने"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened when bright noon sunlight shone on Ullu?",
+      "questionHi": "तेज़ दोपहर की धूप पड़ने पर उल्लू के साथ क्या हुआ?",
+      "optionsEn": [
+        "He squinted grumpily and stumbled off the throne",
+        "He danced happily",
+        "He flew to the sun"
+      ],
+      "optionsHi": [
+        "वह आँखें सिकोड़कर चिड़चिड़ा हो गया और लड़खड़ा गया",
+        "वह खुशी से नाचने लगा",
+        "वह सूरज की ओर उड़ गया"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who did the birds finally choose after a fair test?",
+      "questionHi": "सही परीक्षा के बाद पक्षियों ने आखिर में किसे चुना?",
+      "optionsEn": [
+        "A gentle golden swan",
+        "A noisy peacock",
+        "A lazy bat"
+      ],
+      "optionsHi": [
+        "एक शांत सुनहरे हंस को",
+        "शोर मचाने वाले मोर को",
+        "चमगादड़ को"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

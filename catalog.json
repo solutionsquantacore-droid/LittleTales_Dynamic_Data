@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -864,6 +864,86 @@
       "canOpen": false,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_carpenters_wedge/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_monkey_carpenters_wedge/story.json"
+    },
+    {
+      "id": "panchatantra_crows_and_cobra",
+      "titleEn": "The Crows and the Cobra",
+      "titleHi": "कौआ और काला नाग",
+      "titleHinglish": "Kauaa aur Kaala Naag",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_crows_and_cobra/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_crows_and_cobra/story.json"
+    },
+    {
+      "id": "panchatantra_owl_wanted_to_be_king",
+      "titleEn": "The Owl Who Wanted to Be King",
+      "titleHi": "उल्लू जो राजा बनना चाहता था",
+      "titleHinglish": "Ullu jo Raja Banna Chahta Tha",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_owl_wanted_to_be_king/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_owl_wanted_to_be_king/story.json"
+    },
+    {
+      "id": "panchatantra_potter_daydreaming_pot",
+      "titleEn": "The Potter and His Daydreaming Pot",
+      "titleHi": "कुम्हार और सपनों वाला घड़ा",
+      "titleHinglish": "Kumhaar aur Sapnon Waala Ghada",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "4-9",
+      "durationMinutes": 6,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_potter_daydreaming_pot/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_potter_daydreaming_pot/story.json"
+    },
+    {
+      "id": "panchatantra_three_fishes_lotus_pond",
+      "titleEn": "The Three Fishes of Lotus Pond",
+      "titleHi": "कमल तालाब की तीन मछलियाँ",
+      "titleHinglish": "Kamal Talaab ki Teen Machhliyan",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_three_fishes_lotus_pond/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_three_fishes_lotus_pond/story.json"
+    },
+    {
+      "id": "panchatantra_wise_gander_tiny_vine",
+      "titleEn": "The Wise Gander and the Tiny Vine",
+      "titleHi": "बुद्धिमान हंस और नन्ही बेल",
+      "titleHinglish": "Buddhimaan Hans aur Nanhi Bel",
+      "category": "Panchatantra",
+      "lengthType": "long",
+      "ageRange": "5-10",
+      "durationMinutes": 7,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_wise_gander_tiny_vine/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_wise_gander_tiny_vine/story.json"
     }
   ]
 }

@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_potter_daydreaming_pot",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 6,
+  "canOpen": false,
+  "titleEn": "The Potter and His Daydreaming Pot",
+  "titleHi": "कुम्हार और सपनों वाला घड़ा",
+  "titleHinglish": "Kumhaar aur Sapnon Waala Ghada",
+  "moralEn": "Don't count your castles in the air before taking the first real step.",
+  "moralHi": "पहला असली कदम उठाए बिना हवा में बड़े-बड़े महल नहीं बनाने चाहिए।",
+  "moralHinglish": "Pehla asli kadam uthaaye bina hawa mein bade-bade mahal nahin banaane chahiye.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a cheerful mud-brick cottage lived Bhola, a kindhearted village potter who loved making smooth clay pots—and loved big daydreams even more!",
+      "textHi": "एक प्यारी सी मिट्टी की झोपड़ी में भोला नाम का एक नेकदिल कुम्हार रहता था, जिसे घड़े बनाना पसंद था—और बड़े-बड़े सपने देखना उससे भी ज़्यादा!",
+      "textHinglish": "Ek pyaari si jhopdi mein Bhola naam ka ek nekdil kumhaar rehta tha, jise ghade banaana pasand tha—aur bade sapne dekhna usse bhi zyaada!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One afternoon, after selling his bowls, Bhola filled a large earthen pot with fine white rice flour and hung it safely from a ceiling hook right above his cot.",
+      "textHi": "एक दोपहर अपने बर्तन बेचने के बाद भोला ने एक बड़ा मिट्टी का घड़ा सफ़ेद चावल के आटे से भरा और उसे अपनी चारपाई के ऊपर छत की खूँटी से टाँग दिया।",
+      "textHinglish": "Ek dopahar Bhola ne ek bada mitti ka ghada chaawal ke aate se bhara aur apni chaarpai ke upar khunti se taang diya."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Stretching out on his cot, Bhola gazed up at the hanging pot and began to daydream! 'When flour prices rise next month, I'll sell this pot for ten silver coins!'",
+      "textHi": "चारपाई पर लेटकर भोला ऊपर टँगे घड़े को देखते हुए सपने बुनने लगा! 'अगले महीने जब दाम बढ़ेंगे, तो मैं यह घड़ा दस चाँदी के सिक्कों में बेचूँगा!'",
+      "textHinglish": "Chaarpai par letkar Bhola ghade ko dekhte hue sapne bunne laga! 'Agle mahine main yeh ghada das chaandi ke sikkon mein bechoonga!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "In his glowing daydream bubble, Bhola bought two fluffy white goats—and soon they grew into a whole herd of happy goats and gentle cows!",
+      "textHi": "उसके चमकते सपनों के बुलबुले में भोला ने दो सफ़ेद बकरियाँ खरीदीं—और जल्द ही उसके पास ढेर सारी बकरियाँ और गायें हो गईं!",
+      "textHinglish": "Uske sapnon ke bulbule mein Bhola ne do safed bakriyan khareedin—aur jald hi uske paas dher saari bakriyan aur gaayein ho gayin!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "'Then I'll trade the milk for a grand mansion with marble pillars, shiny silk robes, and a proud white horse!' grinned Bhola with his eyes squeezed shut.",
+      "textHi": "'फिर दूध बेचकर मैं संगमरमर के खंभों वाला बड़ा महल, रेशमी कपड़े और एक सुंदर सफ़ेद घोड़ा खरीदूँगा!' भोला आँखें बंद किए मुस्कुरा रहा था।",
+      "textHinglish": "'Phir doodh bechkar main bada mahal, reshmi kapde aur ek sundar safed ghoda khareedoonga!' Bhola aankhein band kiye muskura raha tha."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "In his dream, a mischievous colt wouldn't step aside—so Bhola shouted, 'Move, horse!' and gave a huge real-life KICK straight up into the air!",
+      "textHi": "सपने में एक नटखट बछेड़ा रास्ते से हट नहीं रहा था—तो भोला चिल्लाया, 'हटो!' और उसने असली में हवा में ज़ोर से लात चला दी!",
+      "textHinglish": "Sapne mein ek natkhat bachheda raaste se hat nahin raha tha—toh Bhola chillaaya, 'Hato!' aur usne asli mein hawa mein zor se laat chala di!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "CRASH! THUMP! Bhola's foot struck the hanging earthen pot! Down poured a snowy cloud of white rice flour, covering Bhola from turban to toes!",
+      "textHi": "धड़ाम! खटाक! भोला का पैर ऊपर लटकते मिट्टी के घड़े से टकरा गया! सारा सफ़ेद आटा बर्फ़ के बादल की तरह पगड़ी से पैर तक भोला के ऊपर गिर पड़ा!",
+      "textHinglish": "Dhadaam! Bhola ka pair upar latakte ghade se takra gaya! Saara safed aata pagdi se pair tak Bhola ke upar gir pada!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "Looking in the mirror covered in white flour, Bhola burst out laughing at himself—then picked up a broom, ready to work step by step for real.",
+      "textHi": "आटे से सना अपना चेहरा आईने में देखकर भोला खुद पर ही ठहाके लगाकर हँस पड़ा—और झाड़ू उठाकर असली मेहनत से एक-एक कदम आगे बढ़ने का फ़ैसला किया।",
+      "textHinglish": "Aate se sana apna chehra dekhkar Bhola khud par hi hans pada—aur jhaadoo uthaakar asli mehnat karne ka faisla kiya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did Bhola hang from a ceiling hook above his cot?",
+      "questionHi": "भोला ने चारपाई के ऊपर छत से क्या टाँगा था?",
+      "optionsEn": [
+        "An earthen pot filled with white rice flour",
+        "A basket of mangoes",
+        "A brass trumpet"
+      ],
+      "optionsHi": [
+        "चावल के आटे से भरा मिट्टी का घड़ा",
+        "आमों की टोकरी",
+        "पीतल की तुरही"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What animals did Bhola imagine buying in his daydream?",
+      "questionHi": "सपने में भोला ने कौन-से जानवर खरीदने की सोची?",
+      "optionsEn": [
+        "Goats, cows, and a white horse",
+        "Elephants and lions",
+        "Penguins and seals"
+      ],
+      "optionsHi": [
+        "बकरियाँ, गायें और सफ़ेद घोड़ा",
+        "हाथी और शेर",
+        "पेंगुइन और सील"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the pot break?",
+      "questionHi": "घड़ा कैसे टूटा?",
+      "optionsEn": [
+        "Bhola kicked upward during his daydream",
+        "A cat knocked it down",
+        "The wind blew it"
+      ],
+      "optionsHi": [
+        "सपने में भोला ने ऊपर लात चला दी",
+        "बिल्ली ने गिराया",
+        "हवा से गिरा"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Bhola react when covered in white flour?",
+      "questionHi": "सफ़ेद आटे से सन जाने पर भोला ने क्या किया?",
+      "optionsEn": [
+        "He laughed at himself and picked up a broom",
+        "He cried all day",
+        "He moved to another village"
+      ],
+      "optionsHi": [
+        "वह खुद पर हँसा और झाड़ू उठाई",
+        "वह दिन भर रोया",
+        "वह गाँव छोड़कर चला गया"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

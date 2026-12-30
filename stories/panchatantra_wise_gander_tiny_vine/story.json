@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_wise_gander_tiny_vine",
+  "category": "Panchatantra",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Wise Gander and the Tiny Vine",
+  "titleHi": "बुद्धिमान हंस और नन्ही बेल",
+  "titleHinglish": "Buddhimaan Hans aur Nanhi Bel",
+  "moralEn": "Solving small problems early prevents big trouble later.",
+  "moralHi": "छोटी समस्या को शुरू में ही सुलझा लेने से बाद की बड़ी मुसीबत टल जाती है।",
+  "moralHinglish": "Chhoti samasya ko shuru mein hi suljha lene se baad ki badi museebat tal jaati hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High in the leafy crown of a towering forest banyan tree lived a cheerful flock of wild geese, guided by a gentle, wise old gander.",
+      "textHi": "जंगल के एक बहुत ऊँचे बरगद के पेड़ की हरी डालियों में जंगली हंसों का एक प्यारा झुंड रहता था, जिनका मार्गदर्शन एक बुद्धिमान बूढ़ा हंस करता था।",
+      "textHinglish": "Jangal ke ek bahut oonche bargad ke ped mein jangli hanson ka jhund rehta tha, jinka maargdarshan ek buddhimaan boodha hans karta tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One morning, the wise gander spotted a tiny green creeper vine sprouting at the base of the trunk. 'Pull it out today while it's small!' he warned. 'Or it will grow thick like a ladder!'",
+      "textHi": "एक सुबह बूढ़े हंस ने तने के पास एक नन्ही हरी बेल उगती देखी। 'इसे आज ही उखाड़ दो जब यह छोटी है!' उसने चेतावनी दी। 'वरना यह सीढ़ी की तरह मोटी हो जाएगी!'",
+      "textHinglish": "Ek subah boodhe hans ne tane ke paas ek nanhi hari bel ugti dekhi. 'Ise aaj hi ukhaad do! Warna yeh seedhi ki tarah moti ho jaayegi!'"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "The younger geese chuckled, 'Oh, that little sprout is harmless! We'll pull it tomorrow!' Tomorrow became next month, and soon they forgot all about it.",
+      "textHi": "जवान हंस हँसकर बोले, 'अरे, यह नन्हा पौधा तो बिल्कुल सीधा-सादा है! कल उखाड़ देंगे!' कल से महीना बीत गया और वे सब भूल गए।",
+      "textHinglish": "Jawaan hans hanskar bole, 'Are, yeh nanha paudha toh harmless hai! Kal ukhaad denge!' Aur weh sab bhool gaye."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Season after season, the tiny vine wound round and round the trunk until it grew as thick and strong as a braided rope!",
+      "textHi": "मौसम बीतते गए और वह नन्ही बेल पेड़ के तने से लिपट-लिपटकर एक मोटी मज़बूत रस्सी जैसी बन गई!",
+      "textHinglish": "Mausam beet-te gaye aur woh nanhi bel ped ke tane se lipatkar ek moti mazboot rassi jaisi ban gayi!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "One evening while the geese were out foraging, a hunter climbed straight up that sturdy creeper-ladder and spread a hidden net over the branches! Returning at dusk, every goose got caught!",
+      "textHi": "एक शाम जब हंस दाना चुगने गए थे, एक शिकारी उसी मज़बूत बेल की सीढ़ी से ऊपर चढ़ा और डालियों पर जाल बिछा दिया! शाम को लौटते ही सारे हंस जाल में फँस गए!",
+      "textHinglish": "Ek shaam ek shikaari usi bel ki seedhi se upar chadha aur daaliyon par jaal bichha diya! Shaam ko laut-te hi saare hans jaal mein phans gaye!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "'Forgive us—you were right!' cried the geese. 'Stay calm!' whispered the wise gander. 'Tomorrow morning when the hunter climbs up, lie perfectly still and pretend to be fast asleep!'",
+      "textHi": "'हमें माफ़ कर दें—आप सही थे!' सारे हंस रोने लगे। 'शांत रहो!' बूढ़े हंस ने धीमे से कहा। 'कल सुबह जब शिकारी आए, तो बिल्कुल बिना हिले सोए होने का नाटक करना!'",
+      "textHinglish": "'Humein maaf kar dein—aap sahi the!' hans bole. 'Shaant raho!' boodhe hans ne kaha. 'Kal subah bilkul bina hile sone ka naatak karna!'"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Next morning the hunter climbed up, saw every goose lying limp and still, and sighed, 'Oh dear!' One by one he untangled them and tossed each goose gently onto the soft bushes below—waiting to throw the last one before climbing down.",
+      "textHi": "अगली सुबह शिकारी ऊपर चढ़ा, सब हंसों को शांत पड़ा देख उसने एक-एक कर उन्हें जाल से निकालकर नीचे मुलायम झाड़ियों पर रख दिया—जब तक आखिरी हंस भी नीचे न आ जाए!",
+      "textHinglish": "Agli subah shikaari ne sab hanson ko shaant pada dekh ek-ek kar jaal se nikaalkar neeche mulaayam jhaadiyon par rakh diya."
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "WHOOSH! The instant the last goose touched the bushes, the entire flock sprang up together and soared high into the sky—free and wiser forever!",
+      "textHi": "फुर्र! जैसे ही आखिरी हंस नीचे आया, पूरा झुंड एक साथ पंख फड़फड़ाकर आसमान में उड़ चला—आज़ाद और हमेशा के लिए समझदार बनकर!",
+      "textHinglish": "Phurr! Jaise hi aakhiri hans neeche aaya, poora jhund ek saath aasmaan mein ud chala—aazaad aur samajhdaar bankar!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What did the wise old gander spot at the base of the banyan tree?",
+      "questionHi": "बूढ़े बुद्धिमान हंस ने बरगद के पेड़ के नीचे क्या देखा?",
+      "optionsEn": [
+        "A tiny green creeper vine sprouting",
+        "A shiny golden crown",
+        "A sleeping bear"
+      ],
+      "optionsHi": [
+        "एक नन्ही हरी बेल उगती हुई",
+        "सोने का मुकुट",
+        "एक सोया भालू"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the hunter reach the high branches?",
+      "questionHi": "शिकारी ऊँची डालियों तक कैसे पहुँचा?",
+      "optionsEn": [
+        "He climbed up the thick creeper vine like a ladder",
+        "He used a hot-air balloon",
+        "He jumped from a cloud"
+      ],
+      "optionsHi": [
+        "वह मोटी बेल को सीढ़ी बनाकर चढ़ गया",
+        "हॉट एयर बलून से",
+        "बादल से कूदकर"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What plan did the wise gander whisper to the trapped geese?",
+      "questionHi": "जाल में फँसे हंसों को बूढ़े हंस ने क्या तरकीब बताई?",
+      "optionsEn": [
+        "Lie perfectly still and pretend to be fast asleep",
+        "Bite the hunter's boots",
+        "Sing very loudly"
+      ],
+      "optionsHi": [
+        "बिल्कुल बिना हिले सोए होने का नाटक करें",
+        "शिकारी के जूते काटें",
+        "ज़ोर से गाना गाएं"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "When did the geese fly away together?",
+      "questionHi": "सारे हंस एक साथ कब उड़े?",
+      "optionsEn": [
+        "As soon as the last goose was tossed onto the bushes",
+        "At midnight",
+        "Two weeks later"
+      ],
+      "optionsHi": [
+        "जैसे ही आखिरी हंस को नीचे झाड़ियों पर रखा गया",
+        "आधी रात को",
+        "दो हफ्ते बाद"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "panchatantra_crows_and_cobra",
+  "category": "Panchatantra",
+  "ageRange": "5-10",
+  "bedtimeSafe": true,
+  "durationMinutes": 7,
+  "canOpen": false,
+  "titleEn": "The Crows and the Cobra",
+  "titleHi": "कौआ और काला नाग",
+  "titleHinglish": "Kauaa aur Kaala Naag",
+  "moralEn": "Calm intelligence can overcome even the biggest bully.",
+  "moralHi": "शांत बुद्धि और सूझबूझ से सबसे बड़ी मुसीबत को भी हराया जा सकता है।",
+  "moralHinglish": "Shaant buddhi aur soojhboojh se sabse badi museebat ko bhi haraaya jaa sakta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "High in the sunlit branches of an ancient banyan tree lived two kind crows, Kala and Kali, in a cozy twig nest.",
+      "textHi": "एक पुराने बरगद के पेड़ की ऊँची डाली पर काला और काली नाम के दो प्यारे कौए अपने आरामदायक घोंसले में रहते थे।",
+      "textHinglish": "Ek puraane bargad ke ped ki oonchi daali par Kaala aur Kaali naam ke do pyaare kauwe apne ghonsle mein rehte the."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "One day, a grumpy black cobra slithered into the hollow trunk at the base of their tree and hissed loudly whenever the crows flew down!",
+      "textHi": "एक दिन एक गुस्सैल काला नाग उनके पेड़ के नीचे खोखले तने में आकर बस गया और कौओं के नीचे उतरते ही ज़ोर से फुफकारने लगा!",
+      "textHinglish": "Ek din ek gussail kaala naag unke ped ke neeche khokhle tane mein aakar bas gaya aur unke neeche utarte hi phuphkaarne laga!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'How can we make our home safe again?' worried Kali. 'We are small, and he is strong!' Kala flew straight to his wise friend, Lomadi the fox, for advice.",
+      "textHi": "'हम अपना घर फिर से सुरक्षित कैसे बनाएं?' काली ने चिंता से कहा। 'हम छोटे हैं और वह ताकतवर!' काला तुरंत अपने बुद्धिमान दोस्त लोमड़ी के पास सलाह लेने उड़ा।",
+      "textHinglish": "'Hum apna ghar phir se surakshit kaise banaayein?' Kaali ne chinta se kaha. Kaala turant apne buddhimaan dost lomdi ke paas salaah lene uda."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Wise Lomadi smiled and whispered a clever plan: 'Where strength cannot win, cleverness shines! Look near the royal bathing river tomorrow morning.'",
+      "textHi": "बुद्धिमान लोमड़ी ने मुस्कुराकर एक चतुर उपाय बताया: 'जहाँ ताकत काम न आए, वहाँ अक्ल काम आती है! कल सुबह शाही नदी के किनारे देखना।'",
+      "textHinglish": "Buddhimaan lomdi ne muskurakar ek chatur upaay bataya: 'Jahan taakat kaam na aaye, wahan akl kaam aati hai! Kal subah shaahi nadi ke kinaare dekhna.'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Next morning at the riverbank, royal ladies left their shimmering gold-and-ruby necklaces on a stone bench while splashing in the cool river.",
+      "textHi": "अगली सुबह नदी के किनारे राजकुमारी और सखियाँ अपना चमकता सोने और माणिक का हार पत्थर की बेंच पर रखकर पानी में खेलने लगीं।",
+      "textHinglish": "Agli subah nadi ke kinaare raajkumaari apna chamakta sone ka haar patthar ki bench par rakhkar paani mein khelne lagin."
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "SWOOP! Kala gently lifted one shiny golden necklace in his beak and flew slowly enough for the royal guards to spot him and chase right behind!",
+      "textHi": "झपट्टा! काला ने चोंच में वह चमकता सुनहरा हार उठाया और जानबूझकर थोड़ा धीरे उड़ा ताकि शाही पहरेदार उसे देखकर पीछे-पीछे दौड़ें!",
+      "textHinglish": "Jhapta! Kaala ne chonch mein woh chamakta sunahra haar uthaya aur jaanboojhkar thoda dheere uda taaki shaahi pehredaar peeche daudein!"
+    },
+    {
+      "sceneId": 7,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_7.jpg",
+      "audioEnFile": "audio/en/scene_7.m4a",
+      "audioHiFile": "audio/hi/scene_7.m4a",
+      "textEn": "Straight to the banyan tree flew Kala—and PLOP! He dropped the gleaming necklace right inside the cobra's dark hollow! When the guards reached in with long sticks, out slithered the startled cobra far away into the deep forest!",
+      "textHi": "काला सीधे बरगद के पेड़ पर पहुँचा—और टप! उसने हार नाग के बिल में गिरा दिया! जब पहरेदारों ने डंडों से बिल टटोला, तो घबराकर काला नाग दूर घने जंगल में भाग गया!",
+      "textHinglish": "Kaala seedhe bargad ke ped par pahuncha—aur tap! Usne haar naag ke bil mein gira diya! Pehredaaron ko dekhkar kaala naag door jangal mein bhaag gaya!"
+    },
+    {
+      "sceneId": 8,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_8.jpg",
+      "audioEnFile": "audio/en/scene_8.m4a",
+      "audioHiFile": "audio/hi/scene_8.m4a",
+      "textEn": "The guards happily returned the necklace to the princess, and Kala and Kali cheered—living peacefully ever after in their sunlit banyan home!",
+      "textHi": "पहरेदार खुशी से हार राजकुमारी को लौटा ले गए, और काला व काली अपने धूप भरे बरगद के घर में फिर से शांति से रहने लगे!",
+      "textHinglish": "Pehredaar khushi se haar raajkumaari ko lauta le gaye, aur Kaala aur Kaali apne bargad ke ghar mein phir se shaanti se rehne lage!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Who moved into the hollow trunk of the crows' banyan tree?",
+      "questionHi": "कौओं के बरगद के खोखले तने में कौन आकर बस गया था?",
+      "optionsEn": [
+        "A grumpy black cobra",
+        "A friendly squirrel",
+        "A baby deer"
+      ],
+      "optionsHi": [
+        "एक गुस्सैल काला नाग",
+        "एक प्यारी गिलहरी",
+        "एक हिरण का बच्चा"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Who gave Kala the crow a clever plan?",
+      "questionHi": "काला कौए को चतुर उपाय किसने बताया?",
+      "optionsEn": [
+        "Lomadi the wise fox",
+        "A sleepy tortoise",
+        "A loud frog"
+      ],
+      "optionsHi": [
+        "बुद्धिमान लोमड़ी ने",
+        "एक सोए कछुए ने",
+        "एक मेंढक ने"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Kala drop into the cobra's hollow?",
+      "questionHi": "काला ने नाग के बिल में क्या गिराया?",
+      "optionsEn": [
+        "A shiny golden royal necklace",
+        "A basket of mangoes",
+        "A brass bell"
+      ],
+      "optionsHi": [
+        "एक चमकता सोने का शाही हार",
+        "आमों की टोकरी",
+        "पीतल की घंटी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What happened when the royal guards reached the hollow?",
+      "questionHi": "जब शाही पहरेदार बिल के पास पहुँचे तो क्या हुआ?",
+      "optionsEn": [
+        "The startled cobra slithered far away into the forest",
+        "They built a campfire",
+        "They fell asleep"
+      ],
+      "optionsHi": [
+        "घबराकर काला नाग दूर जंगल में भाग गया",
+        "उन्होंने आग जलाई",
+        "वे सो गए"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
