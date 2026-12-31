@@ -1,0 +1,132 @@
+{
+  "id": "panchatantra_camel_howling_jackal",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "The Camel and the Howling Jackal",
+  "titleHi": "ऊँट और गाना गाने वाला सियार",
+  "titleHinglish": "Oont aur Gaana Gaane Waala Siyaar",
+  "moralEn": "Selfishness toward a helpful friend always comes back around.",
+  "moralHi": "मददगार दोस्त के साथ स्वार्थ करने का नतीजा हमेशा खुद पर ही भारी पड़ता है।",
+  "moralHinglish": "Madadgaar dost ke saath swaarth karne ka nateeja hamesha khud par hi bhaari padta hai.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Across a wide sparkling river lay a lush green sugarcane field! A kind tall camel agreed to carry his small friend, Jambu the jackal, across on his back for a tasty feast.",
+      "textHi": "एक चौड़ी चमकती नदी के पार हरे-भरे गन्ने का खेत था! एक नेकदिल ऊँचा ऊँट अपने छोटे दोस्त जंबू सियार को पीठ पर बैठाकर नदी पार ले जाने को तैयार हो गया।",
+      "textHinglish": "Ek chaudi nadi ke paar ganne ka khet tha! Ek nekdil oont apne dost Jambu siyaar ko peeth par baithaakar nadi paar le gaya."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "In the field, Jambu gobbled sweet crabs by the water edge in minutes—while the big camel slowly munched tall juicy sugarcane stalks.",
+      "textHi": "खेत में जंबू ने कुछ ही मिनटों में अपना पेट भर लिया—जबकि बड़ा ऊँट अभी भी आराम से मीठे गन्ने चबा रहा था।",
+      "textHinglish": "Khet mein Jambu ne kuch hi minutes mein pet bhar liya—jabki bada oont abhi bhi meethe ganne chaba raha tha."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'I always sing after meals!' grinned Jambu, ignoring the camel's quiet plea to wait! 'AWOOO-OOO!' howled Jambu loudly—waking the sleeping village farmers!",
+      "textHi": "'मैं खाने के बाद हमेशा गाता हूँ!' जंबू ऊँट की विनती अनसुनी करके ज़ोर से 'हुआँ-हुआँ!' चिल्लाने लगा—जिससे सोए हुए किसान जाग गए!",
+      "textHinglish": "'Main khaane ke baad hamesha gaata hoon!' Jambu zor se 'huaan-huaan!' chillaane laga—jisse soye hue kisaan jaag gaye!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "The grumpy farmers hurried out with wooden sticks! Jambu hid swiftly in the tall grass, leaving the poor camel to hurry back into the river to escape.",
+      "textHi": "गुस्साए किसान डंडे लेकर बाहर भागे! जंबू तो फटाफट लंबी घास में छिप गया, और बेचारे ऊँट को तेज़ी से नदी की ओर भागना पड़ा।",
+      "textHinglish": "Gussaaye kisaan dande lekar bhaage! Jambu ghaas mein chhip gaya, aur bechaare oont ko nadi ki or bhaagna pada."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Halfway across the shallow river with Jambu perched back on his hump, the camel stopped and smiled. 'Oh dear! I always take a little bath-roll right after eating sugarcane!'",
+      "textHi": "वापसी में नदी के बीच पहुँचकर जब जंबू उसकी पीठ पर बैठा था, ऊँट रुककर मुस्कुराया। 'अरे दोस्त! गन्ना खाने के बाद मुझे भी पानी में लोट लगाने की आदत है!'",
+      "textHinglish": "Waapsi mein nadi ke beech pahunchkar oont muskuraya. 'Dost! Ganna khaane ke baad mujhe bhi paani mein lot lagaane ki aadat hai!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "SPLASH! Gently dipping into the shallow water, the camel gave Jambu a chilly surprise bath before helping him safely ashore—a fair, splashy lesson Jambu never forgot!",
+      "textHi": "छपाक! उथले पानी में हल्की डुबकी लगाकर ऊँट ने जंबू को ठंडा स्नान कराया और फिर सुरक्षित किनारे पहुँचा दिया—एक मज़ेदार सबक जो जंबू कभी नहीं भूला!",
+      "textHinglish": "Chhapaak! Oont ne Jambu ko thanda snaan karaaya aur phir surakshit kinaare pahuncha diya—ek mazedaar sabak jo Jambu kabhi nahin bhoola!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "How did Jambu the jackal cross the wide river?",
+      "questionHi": "जंबू सियार ने चौड़ी नदी कैसे पार की?",
+      "optionsEn": [
+        "Riding on the kind camel's back",
+        "In a paper boat",
+        "On a wooden log"
+      ],
+      "optionsHi": [
+        "दयालु ऊँट की पीठ पर बैठकर",
+        "कागज़ की नाव में",
+        "लकड़ी के लट्ठे पर"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why did the farmers wake up?",
+      "questionHi": "किसान क्यों जाग गए?",
+      "optionsEn": [
+        "Jambu selfishly howled loudly after eating",
+        "A thunderclap shook the roof",
+        "The camel rang a bell"
+      ],
+      "optionsHi": [
+        "जंबू स्वार्थ में ज़ोर से 'हुआँ-हुआँ' चिल्लाने लगा",
+        "बिजली कड़की",
+        "ऊँट ने घंटी बजाई"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What playful lesson did the camel teach Jambu on the way back?",
+      "questionHi": "वापसी में ऊँट ने जंबू को क्या मज़ेदार सबक सिखाया?",
+      "optionsEn": [
+        "He dipped into the shallow water for a 'bath-roll'",
+        "He left him on an island",
+        "He sang a loud song"
+      ],
+      "optionsHi": [
+        "उसने उथले पानी में डुबकी लगाकर सियार को नहला दिया",
+        "उसे टापू पर छोड़ दिया",
+        "ज़ोर से गाना गाया"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

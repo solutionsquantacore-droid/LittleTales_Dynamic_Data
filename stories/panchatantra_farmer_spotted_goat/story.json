@@ -1,0 +1,132 @@
+{
+  "id": "panchatantra_farmer_spotted_goat",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "The Farmer and the Spotted Goat",
+  "titleHi": "किसान और चित्तीदार बकरी",
+  "titleHinglish": "Kisaan aur Chitteedaar Bakri",
+  "moralEn": "Trust your own clear eyes and common sense instead of believing rumors.",
+  "moralHi": "अफ़वाहों पर भरोसा करने के बजाय अपनी आँखों और समझदारी पर विश्वास करना चाहिए।",
+  "moralHinglish": "Afwaahon par bharosa karne ke bajaay apni aankhon aur samajhdaari par vishwaas karna chahiye.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "On a sunny afternoon, kind farmer Hari bought a cute white-and-brown spotted goat at the village fair and carried it gently across his shoulders toward home.",
+      "textHi": "एक धूप भरी दोपहर नेकदिल किसान हरि गाँव के मेले से एक प्यारी चित्तीदार बकरी खरीदकर लाया और उसे प्यार से कंधे पर बैठाकर घर चल पड़ा।",
+      "textHinglish": "Ek dhoop bhari dopahar kisaan Hari mele se ek pyaari chitteedaar bakri khareedkar kandhe par baithaakar ghar chal pada."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "Hiding behind a mango grove, three sneaky tricksters spotted Hari and whispered a silly prank to fool him into dropping his goat!",
+      "textHi": "आम के बगीचे के पीछे छिपे तीन नटखट ठगों ने हरि को देखा और उसे बेवकूफ़ बनाकर बकरी लेने की एक शरारती योजना बनाई!",
+      "textHinglish": "Aam ke bageeche ke peeche chhipe teen thagon ne Hari ko dekha aur use behkaane ki ek sharaarati yojana banaai!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Around the first bend stepped Trickster One, pretending to gasp! 'Oh, Hari! Why are you carrying a stray puppy on your shoulders?' Hari blinked—'A puppy? Surely not!'",
+      "textHi": "पहले मोड़ पर पहला ठग मिला और हैरानी का नाटक करते हुए बोला, 'अरे हरि! कंधे पर पिल्ला क्यों उठाए घूम रहे हो?' हरि चौंका—'पिल्ला? अरे नहीं!'",
+      "textHinglish": "Pehle mod par pehla thag bola, 'Are Hari! Kandhe par pilla kyon uthaaye ho?' Hari chaunka—'Pilla? Are nahin!'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "A little farther, Trickster Two bowed politely and laughed, 'Haha! What a funny little donkey-foal you have there!' Hari paused, scratching his turban in confusion.",
+      "textHi": "थोड़ा आगे दूसरा ठग मिला और हँसकर बोला, 'हा-हा! कैसा मज़ेदार गधे का बच्चा लादे हो!' हरि रुककर उलझन में अपनी पगड़ी खुजाने लगा।",
+      "textHinglish": "Thoda aage doosra thag hanskar bola, 'Kaisa mazedaar gadhe ka baccha laade ho!' Hari uljhan mein apni pagdi khujane laga."
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "At the third turn, Trickster Three exclaimed, 'My word, a muddy baby calf!' Hari nearly set the goat down—then stopped and set it gently on the grass to look with his own eyes!",
+      "textHi": "तीसरे मोड़ पर तीसरा ठग बोला, 'अरे बाप रे, मिट्टी से सना बछड़ा!' हरि बकरी को छोड़ने ही वाला था—तभी वह रुका और उसने खुद अपनी आँखों से जाँचने के लिए उसे नीचे उतारा!",
+      "textHinglish": "Teesre mod par teesra thag bola, 'Are, yeh toh bachhda hai!' Hari ruka aur khud apni aankhon se jaanchne ke liye use neeche utaara!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Two curved horns, four neat hooves, and a cheerful *MAA-MAA!* 'Nice try!' laughed Hari, hoisting his spotted goat happily back onto his shoulders and walking home.",
+      "textHi": "दो छोटे सींग, चार खुर और मीठी 'मैं-मैं!' की आवाज़! 'अच्छा मज़ाक था!' हरि हँसकर बोला और अपनी बकरी को फिर से कंधे पर उठाकर खुशी-खुशी घर चल पड़ा।",
+      "textHinglish": "Do chhote seeng, chaar khur aur meethi 'main-main!' 'Accha mazaak tha!' Hari hanskar apni bakri ko kandhe par uthakar ghar chal pada."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What animal did farmer Hari actually buy at the fair?",
+      "questionHi": "किसान हरि ने मेले से असल में क्या खरीदा था?",
+      "optionsEn": [
+        "A cute spotted goat",
+        "A stray puppy",
+        "A baby donkey"
+      ],
+      "optionsHi": [
+        "एक प्यारी चित्तीदार बकरी",
+        "एक पिल्ला",
+        "गधे का बच्चा"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did the three tricksters try to make Hari believe?",
+      "questionHi": "तीनों ठगों ने हरि को क्या यकीन दिलाने की कोशिश की?",
+      "optionsEn": [
+        "That his goat was a puppy, donkey, or calf",
+        "That it was going to snow",
+        "That the fair was closed"
+      ],
+      "optionsHi": [
+        "कि उसकी बकरी पिल्ला, गधा या बछड़ा है",
+        "कि बर्फ़ गिरने वाली है",
+        "कि मेला बंद हो गया है"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did Hari discover the truth?",
+      "questionHi": "हरि ने सच का पता कैसे लगाया?",
+      "optionsEn": [
+        "He set the goat down and checked it with his own eyes",
+        "He asked a passing crow",
+        "He called his dog"
+      ],
+      "optionsHi": [
+        "उसने बकरी को नीचे उतारकर खुद अपनी आँखों से देखा",
+        "कौए से पूछा",
+        "कुत्ते को बुलाया"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "panchatantra_sparrow_careless_elephant",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "The Little Sparrow and the Careless Elephant",
+  "titleHi": "नन्ही गौरैया और लापरवाह हाथी",
+  "titleHinglish": "Nanhi Gauraiya aur Laaparwaah Haathi",
+  "moralEn": "Even the tiniest friends united together can teach a giant to be kind.",
+  "moralHi": "सबसे छोटे दोस्त भी मिलकर एक विशाल हाथी को दया और विनम्रता सिखा सकते हैं।",
+  "moralHinglish": "Sabse chhote dost bhi milkar ek vishaal haathi ko daya aur vinamrata sikha sakte hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "In a sunny forest glade, a cheerful little sparrow built a soft twig nest on a low branch—until a careless wild elephant shook the tree to scratch his back and knocked the nest down!",
+      "textHi": "एक धूप भरे जंगल में नन्ही गौरैया ने नीची डाली पर प्यारा घोंसला बनाया—तभी एक लापरवाह हाथी ने पीठ खुजाने के लिए पेड़ हिलाया और घोंसला नीचे गिर गया!",
+      "textHinglish": "Ek dhoop bhare jangal mein nanhi gauraiya ne ghonsla banaya—tabhi ek laaparwaah haathi ne ped hilaaya aur ghonsla neeche gir gaya!"
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "'Please watch out, big brother!' chirped the sad sparrow, yet the proud elephant only trumpeted and strolled away! So the sparrow asked her friends—Woodpecker, Buzzing Fly, and Clever Frog—for help.",
+      "textHi": "'कृपया ध्यान रखें बड़े भैया!' गौरैया ने उदास होकर कहा, पर घमंडी हाथी सूँड़ हिलाकर आगे बढ़ गया! तब गौरैया ने अपने दोस्तों—कठफोड़वा, मक्खी और मेंढक—से मदद माँगी।",
+      "textHinglish": "'Kripaya dhyaan rakhein!' gauraiya boli, par ghamandi haathi aage badh gaya! Tab gauraiya ne kathphodwa, makkhi aur mendhak se madad maangi."
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "First, little Buzzing Fly hummed a tickly tune right inside the elephant's big floppy ear—making him shake his head and close his eyes!",
+      "textHi": "सबसे पहले नन्ही मक्खी ने हाथी के बड़े कान के पास गुदगुदी करने वाली भिनभिनाहट की—जिससे वह सिर हिलाकर आँखें मूँदने लगा!",
+      "textHinglish": "Sabse pehle nanhi makkhi ne haathi ke bade kaan ke paas bhinbhinaahat ki—jisse woh aankhein moondne laga!"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Next, Woodpecker tapped a gentle *rat-a-tat* on a hollow branch ahead, leading the thirsty elephant toward a deep muddy marsh!",
+      "textHi": "फिर कठफोड़वे ने आगे की डाली पर 'टक-टक' आवाज़ करके प्यासे हाथी को एक गहरे कीचड़ भरे दलदल की ओर मोड़ दिया!",
+      "textHinglish": "Phir kathphodwe ne aage ki daali par 'tak-tak' karke pyaase haathi ko ek kichad bhare daldal ki or mod diya!"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Clever Frog croaked *CROAK-CROAK* from the marsh! Thinking it was a cool pond, the elephant stepped right in—SQUELCH!—and got his heavy feet stuck in thick mud!",
+      "textHi": "चतुर मेंढक ने दलदल से 'टर्र-टर्र' की आवाज़ लगाई! ठंडा तालाब समझकर जैसे ही हाथी ने पैर रखा—धँस!—उसके भारी पैर मोटे कीचड़ में फँस गए!",
+      "textHinglish": "Chatur mendhak ne daldal se 'tarr-tarr' aawaaz lagaai! Thanda talaab samajhkar haathi ne pair rakha aur uske pair kichad mein phans gaye!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "'I'm sorry, little friends!' said the humbled elephant softly. Together they showed him firm dry stones to step out—and the grateful elephant gently lifted the sparrow's branch back into place!",
+      "textHi": "'मुझे माफ़ कर दो छोटे दोस्तो!' हाथी ने विनम्रता से कहा। सबने मिलकर उसे बाहर निकलने के सूखे पत्थर दिखाए—और हाथी ने प्यार से गौरैया का घोंसला वापस डाली पर रख दिया!",
+      "textHinglish": "'Mujhe maaf kar do chhote dosto!' haathi ne kaha. Sabne use baahar nikaala—aur haathi ne pyaar se gauraiya ka ghonsla waapas daali par rakh diya!"
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "Which three friends teamed up with the little sparrow?",
+      "questionHi": "नन्ही गौरैया की मदद के लिए कौन-से तीन दोस्त साथ आए?",
+      "optionsEn": [
+        "A woodpecker, a buzzing fly, and a frog",
+        "A tiger, a bear, and a wolf",
+        "Three ducks"
+      ],
+      "optionsHi": [
+        "कठफोड़वा, मक्खी और मेंढक",
+        "बाघ, भालू और भेड़िया",
+        "तीन बत्तखें"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why did the elephant step into the muddy marsh?",
+      "questionHi": "हाथी कीचड़ भरे दलदल में क्यों उतर गया?",
+      "optionsEn": [
+        "He heard the frog croaking and thought it was a pond",
+        "He wanted to paint his feet",
+        "He dropped his hat"
+      ],
+      "optionsHi": [
+        "मेंढक की आवाज़ सुनकर उसे लगा कि वहाँ तालाब है",
+        "वह पैर रंगना चाहता था",
+        "उसकी टोपी गिर गई थी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "How did the elephant make up for his mistake at the end?",
+      "questionHi": "अंत में हाथी ने अपनी गलती कैसे सुधारी?",
+      "optionsEn": [
+        "He apologized and gently lifted the sparrow's nest back up",
+        "He ran away",
+        "He shook another tree"
+      ],
+      "optionsHi": [
+        "माफ़ी माँगी और प्यार से घोंसला वापस डाली पर रखा",
+        "भाग गया",
+        "दूसरा पेड़ हिलाया"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

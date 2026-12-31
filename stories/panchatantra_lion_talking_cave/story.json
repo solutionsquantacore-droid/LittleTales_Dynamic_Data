@@ -1,0 +1,132 @@
+{
+  "id": "panchatantra_lion_talking_cave",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 3,
+  "canOpen": false,
+  "titleEn": "The Lion and the Talking Cave",
+  "titleHi": "शेर और बोलने वाली गुफा",
+  "titleHinglish": "Sher aur Bolne Waali Gufa",
+  "moralEn": "Observing small clues carefully keeps us safe from hidden traps.",
+  "moralHi": "छोटे-छोटे सुरागों को ध्यान से देखने से हम छिपे हुए खतरों से बच सकते हैं।",
+  "moralHinglish": "Chhote-chhote suraagon ko dhyaan se dekhne se hum chhipe hue khatron se bach sakte hain.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "One afternoon, a hungry lion wandered into an empty rocky mountain cave and hid quietly inside—waiting for whoever lived there to return.",
+      "textHi": "एक दोपहर एक भूखा शेर जंगल में घूमते हुए एक खाली पहाड़ी गुफा के अंदर छिपकर बैठ गया—यह सोचकर कि जो यहाँ रहता है, उसके लौटते ही उसे पकड़ लेगा।",
+      "textHinglish": "Ek dopahar ek bhookha sher ek khaali pahaadi gufa ke andar chhipkar baith gaya."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "At dusk, Dadhikarna the clever jackal trotted home toward his cave—and stopped right at the sandy entrance! Big lion pawprints led INTO the cave, and none came OUT!",
+      "textHi": "शाम को चतुर सियार दधिकर्ण अपनी गुफा के पास पहुँचा—और रेत पर रुक गया! शेर के बड़े पंजों के निशान अंदर जाते हुए दिख रहे थे, पर बाहर आते हुए नहीं!",
+      "textHinglish": "Shaam ko chatur siyaar Dadhikarna apni gufa ke paas pahuncha—aur ret par ruk gaya! Sher ke panjon ke nishaan andar jaate dikh rahe the, par baahar aate nahin!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "'Aha! Let me test this politely!' smiled Dadhikarna. Cupping his paws, he called warmly, 'Hello, dear Cave! Why aren't you greeting me welcome today like you always do?'",
+      "textHi": "'अच्छा! चलो एक तरकीब से जाँच करता हूँ!' दधिकर्ण मुस्कुराया। उसने ज़ोर से आवाज़ लगाई, 'नमस्ते प्यारी गुफा! आज रोज़ की तरह मेरा स्वागत क्यों नहीं कर रही हो?'",
+      "textHinglish": "'Chalo ek tarkeeb se jaanch karta hoon!' Dadhikarna muskuraya. Usne aawaaz lagaai, 'Namaste pyaari gufa! Aaj mera swaagat kyon nahin kar rahi ho?'"
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "Inside the dark cave, the foolish lion thought, 'Oh! This cave must usually greet him—if I stay quiet, he'll leave!'",
+      "textHi": "अँधेरी गुफा के अंदर बैठा मूर्ख शेर सोचने लगा, 'अरे! लगता है यह गुफा रोज़ इसका स्वागत करती होगी—अगर मैं चुप रहा, तो यह चला जाएगा!'",
+      "textHinglish": "Andheri gufa ke andar baitha moorkh sher sochne laga, 'Lagta hai yeh gufa roz iska swaagat karti hogi—agar main chup raha, toh yeh chala jaayega!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "So the lion boomed out in his deepest voice, 'WELCOME HOME, DEAR JACKAL!'—echoing loudly down the rocky valley!",
+      "textHi": "तो शेर ने अपनी भारी आवाज़ में गुफा के अंदर से दहाड़कर कहा, 'स्वागत है मेरे प्यारे सियार!'—जिसकी गूँज पूरी पहाड़ी घाटी में फैल गई!",
+      "textHinglish": "Toh sher ne apni bhaari aawaaz mein gufa ke andar se dahaadkar kaha, 'Swaagat hai mere pyaare siyaar!'"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "Dadhikarna burst out laughing! 'Since when do stone caves talk?' he chuckled, trotting swiftly to safety while the embarrassed lion blinked inside.",
+      "textHi": "दधिकर्ण खिलखिलाकर हँस पड़ा! 'भला पत्थर की गुफा कब से बोलने लगी?' कहकर वह सुरक्षित दूर निकल गया, और शेर अंदर ही झेंपता रह गया।",
+      "textHinglish": "Dadhikarna khilkhilaakar hans pada! 'Patthar ki gufa kab se bolne lagi?' kehkar woh surakshit door nikal gaya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What clue did Dadhikarna spot at the entrance of his cave?",
+      "questionHi": "दधिकर्ण ने गुफा के बाहर रेत पर क्या सुराग देखा?",
+      "optionsEn": [
+        "Lion pawprints going in, and none coming out",
+        "A basket of berries",
+        "A shiny brass bell"
+      ],
+      "optionsHi": [
+        "शेर के पंजों के निशान अंदर जाते हुए, बाहर आते नहीं",
+        "फलों की टोकरी",
+        "पीतल की घंटी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why did the lion roar 'Welcome home!' from inside?",
+      "questionHi": "शेर ने गुफा के अंदर से 'स्वागत है!' क्यों कहा?",
+      "optionsEn": [
+        "He thought the cave usually greeted the jackal",
+        "He wanted to sing a song",
+        "He saw a mouse"
+      ],
+      "optionsHi": [
+        "उसे लगा कि गुफा रोज़ सियार का स्वागत करती होगी",
+        "वह गाना गाना चाहता था",
+        "उसने चूहा देखा"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What did Dadhikarna do when the cave 'spoke'?",
+      "questionHi": "गुफा के बोलने पर दधिकर्ण ने क्या किया?",
+      "optionsEn": [
+        "Laughed and trotted safely away",
+        "Walked straight inside",
+        "Fell asleep"
+      ],
+      "optionsHi": [
+        "हँसकर सुरक्षित दूर चला गया",
+        "सीधे अंदर चला गया",
+        "सो गया"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

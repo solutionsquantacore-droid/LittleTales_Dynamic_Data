@@ -1,0 +1,132 @@
+{
+  "id": "panchatantra_cat_pretended_judge",
+  "category": "Panchatantra",
+  "ageRange": "4-9",
+  "bedtimeSafe": true,
+  "durationMinutes": 4,
+  "canOpen": false,
+  "titleEn": "The Cat Who Pretended to Be a Judge",
+  "titleHi": "बिल्ली जो जज बनी",
+  "titleHinglish": "Billi jo Judge Bani",
+  "moralEn": "Always watch actions closely, not just sweet words.",
+  "moralHi": "सिर्फ़ मीठी बातों पर नहीं, बल्कि किसी के कामों और इरादों पर भी ध्यान देना चाहिए।",
+  "moralHinglish": "Sirf meethi baaton par nahin, balki kisi ke kaamon par bhi dhyaan dena chahiye.",
+  "moralAudioEnFile": "audio/en/moral.m4a",
+  "moralAudioHiFile": "audio/hi/moral.m4a",
+  "coverImage": "images/scene_1.jpg",
+  "scenes": [
+    {
+      "sceneId": 1,
+      "motion": "zoom_in",
+      "lottieOverlay": "falling_leaves",
+      "imageFile": "images/scene_1.jpg",
+      "audioEnFile": "audio/en/scene_1.m4a",
+      "audioHiFile": "audio/hi/scene_1.m4a",
+      "textEn": "Beneath an old banyan tree, a little sparrow and a fluffy brown rabbit argued politely over who had found the cozy root-hollow first.",
+      "textHi": "एक पुराने बरगद के पेड़ के नीचे नन्ही गौरैया और भूरे खरगोश में इस बात पर बहस हो रही थी कि जड़ों के बीच वाला आरामदायक बिल पहले किसका था।",
+      "textHinglish": "Ek puraane bargad ke neeche nanhi gauraiya aur bhoore khargosh mein behas ho rahi thi ki bill pehle kiska tha."
+    },
+    {
+      "sceneId": 2,
+      "motion": "pan_right",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_2.jpg",
+      "audioEnFile": "audio/en/scene_2.m4a",
+      "audioHiFile": "audio/hi/scene_2.m4a",
+      "textEn": "'Let us find a fair, peaceful judge!' agreed the sparrow. Near the riverbank, they spotted Dadhikarna the old cat sitting calmly with closed eyes and wooden prayer beads!",
+      "textHi": "'चलो किसी शांत और निष्पक्ष जज से पूछते हैं!' गौरैया बोली। नदी के किनारे उन्हें एक बूढ़ी बिल्ली आँखें बंद किए माला जपती हुई शांत बैठी दिखी!",
+      "textHinglish": "'Chalo kisi shaant judge se poochhte hain!' gauraiya boli. Nadi ke kinaare unhein ek boodhi billi aankhein band kiye shaant baithi dikhi!"
+    },
+    {
+      "sceneId": 3,
+      "motion": "pan_left",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_3.jpg",
+      "audioEnFile": "audio/en/scene_3.m4a",
+      "audioHiFile": "audio/hi/scene_3.m4a",
+      "textEn": "Holding his breath, the little sparrow hopped closer, while the watchful rabbit stayed a step back, keeping his long ears perked.",
+      "textHi": "गौरैया थोड़ा पास फुदककर गई, जबकि सावधान खरगोश एक कदम पीछे ही रुककर ध्यान से सब कुछ देखने लगा।",
+      "textHinglish": "Gauraiya thoda paas phudakkar gayi, jabki saavdhaan khargosh ek kadam peeche hi rukkar sab dekhne laga."
+    },
+    {
+      "sceneId": 4,
+      "motion": "zoom_in",
+      "lottieOverlay": "none",
+      "imageFile": "images/scene_4.jpg",
+      "audioEnFile": "audio/en/scene_4.m4a",
+      "audioHiFile": "audio/hi/scene_4.m4a",
+      "textEn": "'Speak softly, little friends,' purred the cat in his sweetest voice, keeping his eyes shut. 'I am old and my hearing is weak—come right up beside my paws so I can judge fairly!'",
+      "textHi": "'धीरे बोलो नन्हे मित्रो,' बिल्ली ने सबसे मीठी आवाज़ में आँखें बंद रखे ही कहा। 'मैं बूढ़ी हो गई हूँ और कम सुनती हूँ—बिल्कुल मेरे पंजों के पास आ जाओ!'",
+      "textHinglish": "'Dheere bolo nanhe mitro,' billi ne meethi aawaaz mein kaha. 'Main kam sunti hoon—bilkul mere panjon ke paas aa jaao!'"
+    },
+    {
+      "sceneId": 5,
+      "motion": "zoom_out",
+      "lottieOverlay": "sparkles",
+      "imageFile": "images/scene_5.jpg",
+      "audioEnFile": "audio/en/scene_5.m4a",
+      "audioHiFile": "audio/hi/scene_5.m4a",
+      "textEn": "Just as the sparrow leaned closer, the watchful rabbit gasped! Beneath the cat's soft fur, his sharp claws were twitching and his whiskers were poised to pounce!",
+      "textHi": "जैसे ही गौरैया पास झुकी, सावधान खरगोश ने देख लिया! बिल्ली के नरम पंजों के नीचे उसके तेज़ नाखून धीरे-धीरे बाहर निकल रहे थे!",
+      "textHinglish": "Jaise hi gauraiya paas jhuki, khargosh ne dekh liya! Billi ke panjon ke neeche uske tez naakhoon baahar nikal rahe the!"
+    },
+    {
+      "sceneId": 6,
+      "motion": "zoom_in",
+      "lottieOverlay": "twinkling_stars",
+      "imageFile": "images/scene_6.jpg",
+      "audioEnFile": "audio/en/scene_6.m4a",
+      "audioHiFile": "audio/hi/scene_6.m4a",
+      "textEn": "'Fly up, friend!' cried the rabbit, tugging the sparrow safely away in a flash! Back at the banyan tree, they happily agreed to share the cozy hollow together.",
+      "textHi": "'उड़ जाओ दोस्त!' खरगोश ने तुरंत चिल्लाकर गौरैया को सुरक्षित बचा लिया! बरगद के पास लौटकर दोनों ने खुशी-खुशी उस आरामदायक बिल को आपस में बाँट लिया।",
+      "textHinglish": "'Ud jaao dost!' khargosh ne turant gauraiya ko surakshit bacha liya! Lautkar dono ne khushi-khushi bill ko aapas mein baant liya."
+    }
+  ],
+  "quiz": [
+    {
+      "questionEn": "What were the sparrow and the rabbit arguing about?",
+      "questionHi": "गौरैया और खरगोश किस बात पर बहस कर रहे थे?",
+      "optionsEn": [
+        "Who owned the cozy banyan root-hollow",
+        "Who could jump higher",
+        "Who had bigger ears"
+      ],
+      "optionsHi": [
+        "कि बरगद की जड़ों वाला बिल किसका है",
+        "कौन ज़्यादा ऊँचा कूद सकता है",
+        "किसके कान बड़े हैं"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "Why did the cat ask them to come right up beside his paws?",
+      "questionHi": "बिल्ली ने उन्हें अपने पंजों के बिल्कुल पास आने को क्यों कहा?",
+      "optionsEn": [
+        "He pretended his hearing was weak so he could pounce",
+        "He wanted to share berries",
+        "He was cold"
+      ],
+      "optionsHi": [
+        "उसने कम सुनने का बहाना बनाया ताकि झपट्टा मार सके",
+        "वह फल बाँटना चाहती थी",
+        "उसे ठंड लग रही थी"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "questionEn": "What clue warned the rabbit just in time?",
+      "questionHi": "खरगोश को समय रहते किस बात से शक हुआ?",
+      "optionsEn": [
+        "He saw the cat's sharp claws twitching",
+        "The cat sneezed",
+        "It started raining"
+      ],
+      "optionsHi": [
+        "उसने बिल्ली के तेज़ नाखून बाहर निकलते देख लिए",
+        "बिल्ली को छींक आई",
+        "बारिश होने लगी"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

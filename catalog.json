@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "stories": [
     {
       "id": "panchatantra_clever_rabbit",
@@ -944,6 +944,86 @@
       "canOpen": false,
       "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_wise_gander_tiny_vine/images/scene_1.jpg",
       "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_wise_gander_tiny_vine/story.json"
+    },
+    {
+      "id": "panchatantra_lion_talking_cave",
+      "titleEn": "The Lion and the Talking Cave",
+      "titleHi": "शेर और बोलने वाली गुफा",
+      "titleHinglish": "Sher aur Bolne Waali Gufa",
+      "category": "Panchatantra",
+      "lengthType": "short",
+      "ageRange": "4-9",
+      "durationMinutes": 3,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_lion_talking_cave/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_lion_talking_cave/story.json"
+    },
+    {
+      "id": "panchatantra_sparrow_careless_elephant",
+      "titleEn": "The Little Sparrow and the Careless Elephant",
+      "titleHi": "नन्ही गौरैया और लापरवाह हाथी",
+      "titleHinglish": "Nanhi Gauraiya aur Laaparwaah Haathi",
+      "category": "Panchatantra",
+      "lengthType": "short",
+      "ageRange": "4-9",
+      "durationMinutes": 4,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_sparrow_careless_elephant/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_sparrow_careless_elephant/story.json"
+    },
+    {
+      "id": "panchatantra_farmer_spotted_goat",
+      "titleEn": "The Farmer and the Spotted Goat",
+      "titleHi": "किसान और चित्तीदार बकरी",
+      "titleHinglish": "Kisaan aur Chitteedaar Bakri",
+      "category": "Panchatantra",
+      "lengthType": "short",
+      "ageRange": "4-9",
+      "durationMinutes": 4,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_farmer_spotted_goat/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_farmer_spotted_goat/story.json"
+    },
+    {
+      "id": "panchatantra_camel_howling_jackal",
+      "titleEn": "The Camel and the Howling Jackal",
+      "titleHi": "ऊँट और गाना गाने वाला सियार",
+      "titleHinglish": "Oont aur Gaana Gaane Waala Siyaar",
+      "category": "Panchatantra",
+      "lengthType": "short",
+      "ageRange": "4-9",
+      "durationMinutes": 4,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_camel_howling_jackal/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_camel_howling_jackal/story.json"
+    },
+    {
+      "id": "panchatantra_cat_pretended_judge",
+      "titleEn": "The Cat Who Pretended to Be a Judge",
+      "titleHi": "बिल्ली जो जज बनी",
+      "titleHinglish": "Billi jo Judge Bani",
+      "category": "Panchatantra",
+      "lengthType": "short",
+      "ageRange": "4-9",
+      "durationMinutes": 4,
+      "bedtimeSafe": true,
+      "isPremium": false,
+      "version": 1,
+      "canOpen": false,
+      "coverImageUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_cat_pretended_judge/images/scene_1.jpg",
+      "storyJsonUrl": "https://cdn.jsdelivr.net/gh/solutionsquantacore-droid/LittleTales_Dynamic_Data@main/stories/panchatantra_cat_pretended_judge/story.json"
     }
   ]
 }
